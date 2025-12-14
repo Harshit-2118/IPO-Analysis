@@ -1,0 +1,31 @@
+INDIAN IPO ANALYSIS REPORT
+==================================================
+
+Report Date: 2025-12-15 00:10:45
+Total IPOs Analyzed: 750
+Years Covered: 2006 to 2025
+Unique Years: 20
+
+PERFORMANCE METRICS:
+  Average Listing Gain: 19.65%
+  Median Listing Gain: 8.76%
+  Success Rate: 67.1%
+  Maximum Gain: 300.4%
+  Minimum Gain: -69.0%
+
+KEY FINDINGS:
+------------------------------
+• Strong positive correlation between subscription and gains (r=0.59)
+• Best performing year: 2020 (avg gain: 39.6%)
+• Worst performing year: 2009 (avg gain: -0.3%)
+
+DATA QUALITY:
+------------------------------
+Missing values per column:
+  Listing_Open: 2 missing (0.3%)
+  Listing_Close: 2 missing (0.3%)
+  QIB_Subscription: 36 missing (4.8%)
+  NII_Subscription: 27 missing (3.6%)
+  RII_Subscription: 40 missing (5.3%)
+  Total_Subscription: 27 missing (3.6%)
+  Listing_Day_Change: 2 missing (0.3%)

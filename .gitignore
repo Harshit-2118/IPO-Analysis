@@ -1,0 +1,6 @@
+data/01_interim/ 
+data/02_processed/ 
+data/03_live/ 
+models/ 
+__pycache__/ 
+*.pyc 
