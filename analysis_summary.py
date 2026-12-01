@@ -4,6 +4,9 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 from scipy.stats import spearmanr
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
 
 ROOT = Path(__file__).resolve().parent
 INPUT = ROOT / "OUTPUT" / "IPO_MASTER_DATABASE.csv"
@@ -48,6 +51,17 @@ def main():
             "spearman": group["Total_Subscription"].corr(group["Listing_Gain_Pct"], method="spearman"),
         })
     pd.DataFrame(rows, columns=["year", "complete_pairs", "pearson", "spearman"]).to_csv(OUTPUT, index=False)
+    chart = pairs.loc[pairs["Total_Subscription"] > 0]
+    fig, ax = plt.subplots(figsize=(9, 4.4))
+    ax.scatter(chart["Total_Subscription"], chart["Listing_Gain_Pct"], color="#315f8c", alpha=.5, s=18)
+    ax.set_xscale("log")
+    ax.axhline(0, color="#a4aeb9", linewidth=.8)
+    ax.set(title=f"IPO subscription and listing-day gains | {int(pairs['Data_Year'].min())}-{int(pairs['Data_Year'].max())}",
+           xlabel="Total subscription (times, logarithmic scale)", ylabel="Listing gain (%)")
+    ax.spines[["top", "right"]].set_visible(False)
+    fig.tight_layout()
+    fig.savefig(ROOT / "OUTPUT" / "subscription-gains.svg", bbox_inches="tight")
+    plt.close(fig)
     print(f"Yearly correlations saved to {OUTPUT}")
     print("Associations are descriptive. Bootstrap interval resamples IPOs, not years.")
 
