@@ -1,0 +1,7 @@
+symbol,isin,listing_date,field,legacy_value,official_value,difference,source_url,source_sha256
+HYUNDAI,INE0V6F01027,2024-10-22,Listing_Open,1934.0,1934.0,0.0,https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20241022_F_0000.csv.zip,7c1a8f7930268522dbea1dc6290ee497e0674513f1bb8ad7fb0fb7f5429057bb
+HYUNDAI,INE0V6F01027,2024-10-22,Listing_Close,1819.6,1819.6,0.0,https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20241022_F_0000.csv.zip,7c1a8f7930268522dbea1dc6290ee497e0674513f1bb8ad7fb0fb7f5429057bb
+HYUNDAI,INE0V6F01027,2024-10-22,Issue_Price,1960.0,1960.0,0.0,https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20241022_F_0000.csv.zip,7c1a8f7930268522dbea1dc6290ee497e0674513f1bb8ad7fb0fb7f5429057bb
+UNIMECH,INE0U3I01011,2024-12-31,Listing_Open,1460.0,1460.0,0.0,https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20241231_F_0000.csv.zip,ce708924888c4ba8310c4f057e6135876275b99f08ab5e365ca0ebce8c4dcce6
+UNIMECH,INE0U3I01011,2024-12-31,Listing_Close,1376.25,1376.25,0.0,https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20241231_F_0000.csv.zip,ce708924888c4ba8310c4f057e6135876275b99f08ab5e365ca0ebce8c4dcce6
+UNIMECH,INE0U3I01011,2024-12-31,Issue_Price,785.0,785.0,0.0,https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20241231_F_0000.csv.zip,ce708924888c4ba8310c4f057e6135876275b99f08ab5e365ca0ebce8c4dcce6
