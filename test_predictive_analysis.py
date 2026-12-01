@@ -11,7 +11,7 @@ from predictive_analysis import FEATURES, TARGET, evaluate, temporal_split, load
 class TemporalValidationTests(unittest.TestCase):
     def setUp(self):
         self.data = pd.DataFrame({"Company": [f"IPO {i}" for i in range(42)],
-                                  "Opening Date": pd.to_datetime(["2021-01-01"] * 40 + ["2022-12-23"] * 2),
+                                  "Opening Date": pd.to_datetime(["2021-01-01"] * 39 + ["2022-12-01"] + ["2022-12-23"] * 2),
                                   "Listing Date": pd.to_datetime(["2021-01-10"] * 39 + ["2022-12-24"] + ["2023-01-05"] * 2),
                                   TARGET: np.arange(42, dtype=float)})
         for column in FEATURES:
@@ -50,6 +50,16 @@ class TemporalValidationTests(unittest.TestCase):
             pd.concat([self.data, conflict]).to_csv(path, index=False)
             with self.assertRaisesRegex(ValueError, "conflicting"):
                 load_data(path)
+
+    def test_long_listing_lag_is_flagged_for_exclusion(self):
+        data = self.data.copy()
+        data.loc[0, "Opening Date"] = pd.Timestamp("2010-01-01")
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "data.csv"
+            data.to_csv(path, index=False)
+            cleaned, excluded = load_data(path)
+        self.assertEqual(excluded, 1)
+        self.assertEqual(len(cleaned), 41)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,748 @@
+Company,Opening Date,Listing Date,Source_File,nse_company,nse_symbol,nse_listing_date,status
+Gulshan Sugars & Chemicals Ltd.,2006-11-22,2006-12-28,ipo_report_listing_day_gain2006.csv,,,,unmatched_name
+KLRF Ltd.,2006-11-27,2006-12-26,ipo_report_listing_day_gain2006.csv,,,,unmatched_name
+Sobha Developers Ltd.,2006-11-23,2006-12-20,ipo_report_listing_day_gain2006.csv,,,,unmatched_name
+Ruchira Papers Ltd.,2006-11-23,2006-12-20,ipo_report_listing_day_gain2006.csv,Ruchira Papers Limited,RUCHIRA,2006-12-20,date_match
+LT Overseas Ltd.,2006-11-27,2006-12-18,ipo_report_listing_day_gain2006.csv,,,,unmatched_name
+Parsvnath Developers Ltd.,2006-11-06,2006-11-30,ipo_report_listing_day_gain2006.csv,Parsvnath Developers Limited,PARSVNATH,2006-11-30,date_match
+Info Edge (India) Ltd.,2006-10-30,2006-11-21,ipo_report_listing_day_gain2006.csv,Info Edge (India) Limited,NAUKRI,2006-11-21,date_match
+Zenith Birla (India) Ltd.,2006-10-16,2006-11-20,ipo_report_listing_day_gain2006.csv,,,,unmatched_name
+Accel Frontline Ltd.,2006-09-28,2006-10-30,ipo_report_listing_day_gain2006.csv,,,,unmatched_name
+Development Credit Bank Ltd.,2006-09-29,2006-10-27,ipo_report_listing_day_gain2006.csv,,,,unmatched_name
+Global Vectra Helicorp Ltd.,2006-09-29,2006-10-27,ipo_report_listing_day_gain2006.csv,Global Vectra Helicorp Limited,GLOBALVECT,2006-10-27,date_match
+JHS Svendgaard Laboratories Ltd.,2006-09-26,2006-10-21,ipo_report_listing_day_gain2006.csv,JHS Svendgaard Laboratories Limited,JHS,2006-10-21,date_match
+Fiem Industries Ltd.,2006-09-21,2006-10-19,ipo_report_listing_day_gain2006.csv,Fiem Industries Limited,FIEMIND,2006-10-19,date_match
+Gayatri Projects Ltd.,2006-09-26,2006-10-17,ipo_report_listing_day_gain2006.csv,Gayatri Projects Limited,GAYAPROJ,2011-08-22,date_conflict
+Richa Knits Ltd.,2006-09-13,2006-10-12,ipo_report_listing_day_gain2006.csv,,,,unmatched_name
+Gwalior Chemical Industries Ltd.,2006-09-11,2006-10-04,ipo_report_listing_day_gain2006.csv,,,,unmatched_name
+HOV Services Ltd.,2006-09-04,2006-09-27,ipo_report_listing_day_gain2006.csv,,,,unmatched_name
+Action Construction Equipment Ltd.,2006-09-01,2006-09-26,ipo_report_listing_day_gain2006.csv,Action Construction Equipment Limited,ACE,2006-09-26,date_match
+Deep Industries Ltd.,2006-08-29,2006-09-25,ipo_report_listing_day_gain2006.csv,Deep Industries Limited,DEEPINDS,2021-04-27,date_conflict
+Atlanta Ltd.,2006-09-01,2006-09-25,ipo_report_listing_day_gain2006.csv,,,,unmatched_name
+Voltamp Transformers Ltd.,2006-08-24,2006-09-20,ipo_report_listing_day_gain2006.csv,Voltamp Transformers Limited,VOLTAMP,2006-09-20,date_match
+Brigade Enterprises Ltd.,2007-12-10,2007-12-31,ipo_report_listing_day_gain2007.csv,Brigade Enterprises Limited,BRIGADE,2007-12-31,date_match
+eClerx Services Ltd.,2007-12-04,2007-12-31,ipo_report_listing_day_gain2007.csv,eClerx Services Limited,ECLERX,2007-12-31,date_match
+Transformers & Rectifiers (India) Ltd.,2007-12-07,2007-12-28,ipo_report_listing_day_gain2007.csv,Transformers And Rectifiers (India) Limited,TARIL,2007-12-28,date_match
+Jyothy Laboratories Ltd.,2007-11-22,2007-12-19,ipo_report_listing_day_gain2007.csv,,,,unmatched_name
+Kaushalya Infrastructure Development Corp.Ltd.,2007-11-20,2007-12-14,ipo_report_listing_day_gain2007.csv,,,,unmatched_name
+Kolte-Patil Developers Ltd.,2007-11-19,2007-12-13,ipo_report_listing_day_gain2007.csv,Kolte - Patil Developers Limited,KOLTEPATIL,2007-12-13,date_match
+Edelweiss Capital Ltd.,2007-11-15,2007-12-12,ipo_report_listing_day_gain2007.csv,,,,unmatched_name
+Renaissance Jewellery Ltd.,2007-11-19,2007-12-12,ipo_report_listing_day_gain2007.csv,,,,unmatched_name
+Mundra Port & Special Economic Zone Ltd.,2007-11-01,2007-11-27,ipo_report_listing_day_gain2007.csv,,,,unmatched_name
+Empee Distilleries Ltd.,2007-11-01,2007-11-26,ipo_report_listing_day_gain2007.csv,,,,unmatched_name
+Rathi Bars Ltd.,2007-10-18,2007-11-23,ipo_report_listing_day_gain2007.csv,,,,unmatched_name
+Religare Enterprises Ltd.,2007-10-29,2007-11-21,ipo_report_listing_day_gain2007.csv,Religare Enterprises Limited,RELIGARE,2007-11-21,date_match
+Maytas Infra Ltd.,2007-09-27,2007-10-25,ipo_report_listing_day_gain2007.csv,,,,unmatched_name
+Supreme Infrastructure India Ltd.,2007-09-21,2007-10-18,ipo_report_listing_day_gain2007.csv,Supreme Infrastructure India Limited,SUPREMEINF,2007-10-18,date_match
+Consolidated Construction Consortium Ltd.,2007-09-18,2007-10-15,ipo_report_listing_day_gain2007.csv,Consolidated Construction Consortium Limited,CCCL,2007-10-15,date_match
+Power Grid Corp.of India Ltd.,2007-09-10,2007-10-05,ipo_report_listing_day_gain2007.csv,,,,unmatched_name
+Kaveri Seed Co.Ltd.,2007-09-06,2007-10-04,ipo_report_listing_day_gain2007.csv,,,,unmatched_name
+Magnum Ventures Ltd.,2007-08-27,2007-09-20,ipo_report_listing_day_gain2007.csv,Magnum Ventures Limited,MAGNUM,2007-09-20,date_match
+Indowind Energy Ltd.,2007-08-21,2007-09-14,ipo_report_listing_day_gain2007.csv,Indowind Energy Limited,INDOWIND,2007-09-14,date_match
+Motilal Oswal Financial Services Ltd.,2007-08-20,2007-09-11,ipo_report_listing_day_gain2007.csv,Motilal Oswal Financial Services Limited,MOTILALOFS,2007-09-11,date_match
+Puravankara Projects Ltd.,2007-07-31,2007-08-30,ipo_report_listing_day_gain2007.csv,,,,unmatched_name
+K.P.R.Mill Ltd.,2007-08-02,2007-08-28,ipo_report_listing_day_gain2007.csv,K.P.R. Mill Limited,KPRMILL,2007-08-28,date_match
+TAKE Solutions Ltd.,2007-08-01,2007-08-27,ipo_report_listing_day_gain2007.csv,,,,unmatched_name
+Asian Granito India Ltd.,2007-07-26,2007-08-23,ipo_report_listing_day_gain2007.csv,Asian Granito India Limited,ASIANTILES,2007-08-23,date_match
+Central Bank of India,2007-07-24,2007-08-21,ipo_report_listing_day_gain2007.csv,Central Bank of India,CENTRALBK,2007-08-21,date_match
+SEL Manufacturing Co.Ltd.,2007-07-26,2007-08-21,ipo_report_listing_day_gain2007.csv,,,,unmatched_name
+Refex Refrigerants Ltd.,2007-07-23,2007-08-20,ipo_report_listing_day_gain2007.csv,,,,unmatched_name
+Omaxe Ltd.,2007-07-17,2007-08-09,ipo_report_listing_day_gain2007.csv,Omaxe Limited,OMAXE,2007-08-09,date_match
+Alpa Laboratories Ltd.,2007-07-12,2007-08-06,ipo_report_listing_day_gain2007.csv,Alpa Laboratories Limited,ALPA,2007-08-06,date_match
+Allied Digital Services Ltd.,2007-07-02,2007-07-25,ipo_report_listing_day_gain2007.csv,Allied Digital Services Limited,ADSL,2007-07-25,date_match
+Housing Development & Infrastructure Ltd.,2007-06-28,2007-07-24,ipo_report_listing_day_gain2007.csv,Housing Development and Infrastructure Limited,HDIL,2007-07-24,date_match
+Suryachakra Power Corp.Ltd.,2007-06-25,2007-07-23,ipo_report_listing_day_gain2007.csv,,,,unmatched_name
+Bharat Earth Movers Ltd.,2007-06-27,2007-07-17,ipo_report_listing_day_gain2007.csv,,,,unmatched_name
+Ankit Metal & Power Ltd.,2007-06-18,2007-07-10,ipo_report_listing_day_gain2007.csv,Ankit Metal & Power Limited,ANKITMETAL,2013-03-14,date_conflict
+Roman Tarmat Ltd.,2007-06-12,2007-07-09,ipo_report_listing_day_gain2007.csv,,,,unmatched_name
+ICICI Bank Ltd.,2007-06-19,2007-07-06,ipo_report_listing_day_gain2007.csv,ICICI Bank Limited,ICICIBANK,1997-09-17,date_conflict
+DLF Ltd.,2007-06-11,2007-07-05,ipo_report_listing_day_gain2007.csv,DLF Limited,DLF,2007-07-05,date_match
+Vishal Retail Ltd.,2007-06-11,2007-07-04,ipo_report_listing_day_gain2007.csv,,,,unmatched_name
+Meghmani Organics Ltd.,2007-06-04,2007-06-28,ipo_report_listing_day_gain2007.csv,Meghmani Organics Limited,MOL,2021-08-18,date_conflict
+Nelcast Ltd.,2007-06-04,2007-06-27,ipo_report_listing_day_gain2007.csv,Nelcast Limited,NELCAST,2007-06-27,date_match
+Time Technoplast Ltd.,2007-05-18,2007-06-13,ipo_report_listing_day_gain2007.csv,Time Technoplast Limited,TIMETECHNO,2007-06-13,date_match
+Nitin Fire Protection Industries Ltd.,2007-05-15,2007-06-05,ipo_report_listing_day_gain2007.csv,,,,unmatched_name
+Asahi Songwon Colors Ltd.,2007-05-09,2007-06-04,ipo_report_listing_day_gain2007.csv,Asahi Songwon Colors Limited,ASAHISONG,2011-08-29,date_conflict
+MIC Electronics Ltd.,2007-04-30,2007-05-30,ipo_report_listing_day_gain2007.csv,MIC Electronics Limited,MICEL,2021-12-17,date_conflict
+Insecticides (India) Ltd.,2007-05-07,2007-05-30,ipo_report_listing_day_gain2007.csv,Insecticides (India) Limited,INSECTICID,2007-05-30,date_match
+Hilton Metal Forging Ltd.,2007-04-18,2007-05-24,ipo_report_listing_day_gain2007.csv,Hilton Metal Forging Limited,HILTON,2007-05-24,date_match
+Bhagwati Banquets & Hotels Ltd.,2007-04-18,2007-05-17,ipo_report_listing_day_gain2007.csv,,,,unmatched_name
+Fortis Healthcare Ltd.,2007-04-16,2007-05-09,ipo_report_listing_day_gain2007.csv,Fortis Healthcare Limited,FORTIS,2007-05-09,date_match
+ICRA Ltd.,2007-03-20,2007-04-13,ipo_report_listing_day_gain2007.csv,ICRA Limited,ICRA,2007-04-13,date_match
+Astral Poly Technik Ltd.,2007-02-14,2007-03-20,ipo_report_listing_day_gain2007.csv,,,,unmatched_name
+Lawreshwar Polymers Ltd.,2007-02-05,2007-03-19,ipo_report_listing_day_gain2007.csv,,,,unmatched_name
+Jagjanani Textiles Ltd.,2007-02-15,2007-03-19,ipo_report_listing_day_gain2007.csv,,,,unmatched_name
+AMD Metplast Ltd.,2007-02-15,2007-03-19,ipo_report_listing_day_gain2007.csv,,,,unmatched_name
+Raj Television Network Ltd.,2007-02-14,2007-03-16,ipo_report_listing_day_gain2007.csv,Raj Television Network Limited,RAJTV,2007-03-16,date_match
+Page Industries Ltd.,2007-02-23,2007-03-16,ipo_report_listing_day_gain2007.csv,Page Industries Limited,PAGEIND,2007-03-16,date_match
+Mudra Lifestyle Ltd.,2007-02-08,2007-03-09,ipo_report_listing_day_gain2007.csv,,,,unmatched_name
+Idea Cellular Ltd.,2007-02-12,2007-03-09,ipo_report_listing_day_gain2007.csv,,,,unmatched_name
+Oriental Trimex Ltd.,2007-02-08,2007-03-07,ipo_report_listing_day_gain2007.csv,Oriental Trimex Limited,ORIENTALTL,2007-03-07,date_match
+MindTree Consulting Ltd.,2007-02-09,2007-03-07,ipo_report_listing_day_gain2007.csv,,,,unmatched_name
+Indian Bank,2007-02-05,2007-03-01,ipo_report_listing_day_gain2007.csv,Indian Bank,INDIANB,2007-03-01,date_match
+SMS Pharmaceuticals Ltd.,2007-02-05,2007-02-28,ipo_report_listing_day_gain2007.csv,SMS Pharmaceuticals Limited,SMSPHARMA,2007-02-28,date_match
+Transwarranty Finance Ltd.,2007-01-23,2007-02-26,ipo_report_listing_day_gain2007.csv,Transwarranty Finance Limited,TFL,2007-02-26,date_match
+C & C Constructions Ltd.,2007-02-05,2007-02-26,ipo_report_listing_day_gain2007.csv,,,,unmatched_name
+Power Finance Corp.Ltd.,2007-01-31,2007-02-23,ipo_report_listing_day_gain2007.csv,,,,unmatched_name
+Firstsource Solutions Ltd.,2007-01-29,2007-02-22,ipo_report_listing_day_gain2007.csv,Firstsource Solutions Limited,FSL,2007-02-22,date_match
+House of Pearl Fashions Ltd.,2007-01-16,2007-02-15,ipo_report_listing_day_gain2007.csv,,,,unmatched_name
+Redington (India) Ltd.,2007-01-22,2007-02-15,ipo_report_listing_day_gain2007.csv,,,,unmatched_name
+Cinemax India Ltd.,2007-01-18,2007-02-14,ipo_report_listing_day_gain2007.csv,,,,unmatched_name
+Technocraft Industries (India) Ltd.,2007-01-18,2007-02-12,ipo_report_listing_day_gain2007.csv,Technocraft Industries (India) Limited,TIIL,2007-02-12,date_match
+Global Broadcast News Ltd.,2007-01-15,2007-02-08,ipo_report_listing_day_gain2007.csv,,,,unmatched_name
+Cambridge Technology Enterprises Ltd.,2006-12-29,2007-02-07,ipo_report_listing_day_gain2007.csv,Cambridge Technology Enterprises Limited,CTE,2007-02-07,date_match
+Akruti Nirman Ltd.,2007-01-15,2007-02-07,ipo_report_listing_day_gain2007.csv,,,,unmatched_name
+Autoline Industries Ltd.,2007-01-08,2007-01-31,ipo_report_listing_day_gain2007.csv,Autoline Industries Limited,AUTOIND,2007-01-31,date_match
+Lumax Auto Technologies Ltd.,2006-12-14,2007-01-16,ipo_report_listing_day_gain2007.csv,Lumax Auto Technologies Limited,LUMAXTECH,2007-01-16,date_match
+Tanla Solutions Ltd.,2006-12-11,2007-01-05,ipo_report_listing_day_gain2007.csv,,,,unmatched_name
+Alkali Metals Ltd.,2008-10-07,2008-11-06,ipo_report_listing_day_gain2008.csv,Alkali Metals Limited,ALKALI,2008-11-06,date_match
+20 Microns Ltd.,2008-09-08,2008-09-06,ipo_report_listing_day_gain2008.csv,20 Microns Limited,20MICRONS,2008-10-06,date_conflict
+Birla Cotsyn (India) Ltd.,2008-06-30,2008-07-30,ipo_report_listing_day_gain2008.csv,,,,unmatched_name
+Somi Conveyor Beltings Ltd.,2008-06-24,2008-07-24,ipo_report_listing_day_gain2008.csv,Somi Conveyor Beltings Limited,SOMICONVEY,2016-07-18,date_conflict
+Lotus Eye Care Hospital Ltd.,2008-06-12,2008-07-11,ipo_report_listing_day_gain2008.csv,,,,unmatched_name
+Archidply Industries Ltd.,2008-06-11,2008-07-04,ipo_report_listing_day_gain2008.csv,Archidply Industries Limited,ARCHIDPLY,2008-07-04,date_match
+Sejal Architectural Glass Ltd.,2008-06-09,2008-07-01,ipo_report_listing_day_gain2008.csv,,,,unmatched_name
+Bafna Pharmaceuticals Ltd.,2008-05-27,2008-06-27,ipo_report_listing_day_gain2008.csv,Bafna Pharmaceuticals Limited,BAFNAPH,2020-02-27,date_conflict
+Niraj Cement Structurals Ltd.,2008-05-26,2008-06-19,ipo_report_listing_day_gain2008.csv,Niraj Cement Structurals Limited,NIRAJ,2020-10-01,date_conflict
+Gokul Refoils & Solvent Ltd.,2008-05-08,2008-06-04,ipo_report_listing_day_gain2008.csv,Gokul Refoils and Solvent Limited,GOKUL,2008-06-04,date_match
+Aishwarya Telecom Ltd.,2008-04-15,2008-05-07,ipo_report_listing_day_gain2008.csv,,,,unmatched_name
+Kiri Dyes & Chemicals Ltd.,2008-03-25,2008-04-22,ipo_report_listing_day_gain2008.csv,,,,unmatched_name
+Titagarh Wagons Ltd.,2008-03-24,2008-04-21,ipo_report_listing_day_gain2008.csv,,,,unmatched_name
+V-Guard Industries Ltd.,2008-02-18,2008-03-13,ipo_report_listing_day_gain2008.csv,V-Guard Industries Limited,VGUARD,2008-03-13,date_match
+Rural Electrification Corp.Ltd.,2008-02-19,2008-03-12,ipo_report_listing_day_gain2008.csv,,,,unmatched_name
+GSS America Infotech Ltd.,2008-02-11,2008-03-07,ipo_report_listing_day_gain2008.csv,,,,unmatched_name
+IRB Infrastructure Developers Ltd.,2008-01-31,2008-02-25,ipo_report_listing_day_gain2008.csv,IRB Infrastructure Developers Limited,IRB,2008-02-25,date_match
+Bang Overseas Ltd.,2008-01-28,2008-02-20,ipo_report_listing_day_gain2008.csv,Bang Overseas Limited,BANG,2008-02-20,date_match
+Shriram EPC Ltd.,2008-01-29,2008-02-20,ipo_report_listing_day_gain2008.csv,,,,unmatched_name
+OnMobile Global Ltd.,2008-01-24,2008-02-19,ipo_report_listing_day_gain2008.csv,OnMobile Global Limited,ONMOBILE,2008-02-19,date_match
+KNR Constructions Ltd.,2008-01-24,2008-02-18,ipo_report_listing_day_gain2008.csv,KNR Constructions Limited,KNRCON,2008-02-18,date_match
+Cords Cable Industries Ltd.,2008-01-21,2008-02-13,ipo_report_listing_day_gain2008.csv,Cords Cable Industries Limited,CORDSCABLE,2008-02-13,date_match
+J.Kumar Infraprojects Ltd.,2008-01-18,2008-02-12,ipo_report_listing_day_gain2008.csv,J.Kumar Infraprojects Limited,JKIL,2008-02-12,date_match
+Reliance Power Ltd.,2008-01-15,2008-02-11,ipo_report_listing_day_gain2008.csv,Reliance Power Limited,RPOWER,2008-02-11,date_match
+Porwal Auto Components Ltd.,2007-12-17,2008-01-14,ipo_report_listing_day_gain2008.csv,,,,unmatched_name
+Aries Agro Ltd.,2007-12-14,2008-01-11,ipo_report_listing_day_gain2008.csv,Aries Agro Limited,ARIES,2008-01-11,date_match
+Burnpur Cement Ltd.,2007-11-28,2008-01-03,ipo_report_listing_day_gain2008.csv,Burnpur Cement Limited,BURNPUR,2008-01-03,date_match
+BGR Energy Systems Ltd.,2007-12-05,2008-01-03,ipo_report_listing_day_gain2008.csv,BGR Energy Systems Limited,BGRENERGY,2008-01-03,date_match
+Astec LifeSciences Ltd.,2009-10-29,2009-11-25,ipo_report_listing_day_gain2009.csv,Astec LifeSciences Limited,ASTEC,2009-11-25,date_match
+Den Networks Ltd.,2009-10-28,2009-11-24,ipo_report_listing_day_gain2009.csv,Den Networks Limited,DEN,2009-11-24,date_match
+Indiabulls Power Ltd.,2009-10-12,2009-10-30,ipo_report_listing_day_gain2009.csv,,,,unmatched_name
+Thinksoft Global Services Ltd.,2009-09-22,2009-10-26,ipo_report_listing_day_gain2009.csv,,,,unmatched_name
+Euro Multivision Ltd.,2009-09-22,2009-10-15,ipo_report_listing_day_gain2009.csv,,,,unmatched_name
+Oil India Ltd.,2009-09-07,2009-09-30,ipo_report_listing_day_gain2009.csv,Oil India Limited,OIL,2009-09-30,date_match
+Globus Spirits Ltd.,2009-08-31,2009-09-23,ipo_report_listing_day_gain2009.csv,Globus Spirits Limited,GLOBUSSPR,2009-09-23,date_match
+NHPC Ltd.,2009-08-07,2009-09-01,ipo_report_listing_day_gain2009.csv,NHPC Limited,NHPC,2009-09-01,date_match
+Adani Power Ltd.,2009-07-28,2009-08-20,ipo_report_listing_day_gain2009.csv,Adani Power Limited,ADANIPOWER,2009-08-20,date_match
+Raj Oil Mills Ltd.,2009-07-20,2009-08-12,ipo_report_listing_day_gain2009.csv,Raj Oil Mills Limited,ROML,2020-10-06,date_conflict
+Excel Infoways Ltd.,2009-07-14,2009-08-03,ipo_report_listing_day_gain2009.csv,,,,unmatched_name
+Mahindra Holidays & Resorts India Ltd.,2009-06-23,2009-07-16,ipo_report_listing_day_gain2009.csv,Mahindra Holidays & Resorts India Limited,MHRIL,2009-07-16,date_match
+Punjab & Sind Bank,2010-12-13,2010-12-30,ipo_report_listing_day_gain2010.csv,Punjab & Sind Bank,PSB,2010-12-30,date_match
+Ravikumar Distilleries Ltd.,2010-12-08,2010-12-27,ipo_report_listing_day_gain2010.csv,Ravi Kumar Distilleries Limited,RKDL,2010-12-27,date_match
+A2Z Maintenance & Engineering Services Ltd.,2010-12-08,2010-12-23,ipo_report_listing_day_gain2010.csv,,,,unmatched_name
+MOIL Ltd.,2010-11-26,2010-12-15,ipo_report_listing_day_gain2010.csv,MOIL Limited,MOIL,2010-12-15,date_match
+"Shipping Corp.of India Ltd.,The",2010-11-30,2010-12-15,ipo_report_listing_day_gain2010.csv,,,,unmatched_name
+RPP Infra Projects Ltd.,2010-11-18,2010-12-06,ipo_report_listing_day_gain2010.csv,R.P.P. Infra Projects Limited,RPPINFRA,2010-12-06,date_match
+Power Grid Corp.of India Ltd.,2010-11-09,2010-11-25,ipo_report_listing_day_gain2010.csv,,,,unmatched_name
+Gravita India Ltd.,2010-11-01,2010-11-16,ipo_report_listing_day_gain2010.csv,Gravita India Limited,GRAVITA,2010-11-16,date_match
+Coal India Ltd.,2010-10-18,2010-11-04,ipo_report_listing_day_gain2010.csv,Coal India Limited,COALINDIA,2010-11-04,date_match
+Prestige Estates Projects Ltd.,2010-10-12,2010-10-27,ipo_report_listing_day_gain2010.csv,Prestige Estates Projects Limited,PRESTIGE,2010-10-27,date_match
+Gyscoal Alloys Ltd.,2010-10-13,2010-10-27,ipo_report_listing_day_gain2010.csv,,,,unmatched_name
+Oberoi Realty Ltd.,2010-10-06,2010-10-20,ipo_report_listing_day_gain2010.csv,Oberoi Realty Limited,OBEROIRLTY,2010-10-20,date_match
+Commercial Engineers & Body Builders Co.Ltd.,2010-09-30,2010-10-18,ipo_report_listing_day_gain2010.csv,,,,unmatched_name
+Ashoka Buildcon Ltd.,2010-09-24,2010-10-14,ipo_report_listing_day_gain2010.csv,Ashoka Buildcon Limited,ASHOKA,2010-10-14,date_match
+Sea TV Network Ltd.,2010-09-27,2010-10-14,ipo_report_listing_day_gain2010.csv,,,,unmatched_name
+Bedmutha Industries Ltd.,2010-09-28,2010-10-14,ipo_report_listing_day_gain2010.csv,Bedmutha Industries Limited,BEDMUTHA,2010-10-14,date_match
+VA Tech Wabag Ltd.,2010-09-22,2010-10-13,ipo_report_listing_day_gain2010.csv,VA Tech Wabag Limited,WABAG,2010-10-13,date_match
+Cantabil Retail India Ltd.,2010-09-22,2010-10-12,ipo_report_listing_day_gain2010.csv,Cantabil Retail India Limited,CANTABIL,2010-10-12,date_match
+Gallantt Ispat Ltd.,2010-09-22,2010-10-11,ipo_report_listing_day_gain2010.csv,Gallantt Ispat Limited,GALLANTT,2006-04-04,date_conflict
+Ramky Infrastructure Ltd.,2010-09-21,2010-10-08,ipo_report_listing_day_gain2010.csv,Ramky Infrastructure Limited,RAMKY,2010-10-08,date_match
+Orient Green Power Co.Ltd.,2010-09-21,2010-10-08,ipo_report_listing_day_gain2010.csv,,,,unmatched_name
+Eros International Media Ltd.,2010-09-17,2010-10-06,ipo_report_listing_day_gain2010.csv,,,,unmatched_name
+Career Point Infosystems Ltd.,2010-09-16,2010-10-06,ipo_report_listing_day_gain2010.csv,,,,unmatched_name
+Microsec Financial Services Ltd.,2010-09-17,2010-10-05,ipo_report_listing_day_gain2010.csv,,,,unmatched_name
+Indosolar Ltd.,2010-09-13,2010-09-29,ipo_report_listing_day_gain2010.csv,Indosolar Limited,WAAREEINDO,2010-09-29,date_match
+Gujarat Pipavav Port Ltd.,2010-08-23,2010-09-09,ipo_report_listing_day_gain2010.csv,Gujarat Pipavav Port Limited,GPPL,2010-09-09,date_match
+Prakash Steelage Ltd.,2010-08-05,2010-08-25,ipo_report_listing_day_gain2010.csv,Prakash Steelage Limited,PRAKASHSTL,2010-08-25,date_match
+Bajaj Corp Ltd.,2010-08-02,2010-08-18,ipo_report_listing_day_gain2010.csv,,,,unmatched_name
+Engineers India Ltd.,2010-07-27,2010-08-12,ipo_report_listing_day_gain2010.csv,Engineers India Limited,ENGINERSIN,1997-08-20,date_conflict
+Hindustan Media Ventures Ltd.,2010-07-05,2010-07-21,ipo_report_listing_day_gain2010.csv,Hindustan Media Ventures Limited,HMVL,2010-07-21,date_match
+Parabolic Drugs Ltd.,2010-06-14,2010-07-01,ipo_report_listing_day_gain2010.csv,,,,unmatched_name
+Standard Chartered PLC,2010-05-25,2010-06-11,ipo_report_listing_day_gain2010.csv,,,,unmatched_name
+Jaypee Infratech Ltd.,2010-04-29,2010-05-21,ipo_report_listing_day_gain2010.csv,,,,unmatched_name
+SJVN Ltd.,2010-04-29,2010-05-20,ipo_report_listing_day_gain2010.csv,SJVN Limited,SJVN,2010-05-20,date_match
+Tarapur Transformers Ltd.,2010-04-26,2010-05-18,ipo_report_listing_day_gain2010.csv,Tarapur Transformers Limited,TARAPUR,2010-05-18,date_match
+Talwalkars Better value Fitness Ltd.,2010-04-21,2010-05-10,ipo_report_listing_day_gain2010.csv,,,,unmatched_name
+Goenka Diamond & Jewels Ltd.,2010-03-23,2010-04-16,ipo_report_listing_day_gain2010.csv,,,,unmatched_name
+Intrasoft Technologies Ltd.,2010-03-23,2010-04-12,ipo_report_listing_day_gain2010.csv,Intrasoft Technologies Limited,ISFT,2010-04-12,date_match
+Persistent Systems Ltd.,2010-03-17,2010-04-06,ipo_report_listing_day_gain2010.csv,Persistent Systems Limited,PERSISTENT,2010-04-06,date_match
+Pradip Overseas Ltd.,2010-03-11,2010-04-05,ipo_report_listing_day_gain2010.csv,,,,unmatched_name
+NMDC Ltd.,2010-03-10,2010-03-30,ipo_report_listing_day_gain2010.csv,NMDC Limited,NMDC,2008-03-03,date_conflict
+IL&FS Transportation Networks Ltd.,2010-03-11,2010-03-30,ipo_report_listing_day_gain2010.csv,IL&FS Transportation Networks Limited,IL&FSTRANS,2010-03-30,date_match
+DQ Entertainment (International) Ltd.,2010-03-08,2010-03-29,ipo_report_listing_day_gain2010.csv,,,,unmatched_name
+NTPC Ltd.,2010-02-03,2010-03-18,ipo_report_listing_day_gain2010.csv,NTPC Limited,NTPC,2004-11-05,date_conflict
+United Bank of India,2010-02-23,2010-03-18,ipo_report_listing_day_gain2010.csv,,,,unmatched_name
+Man Infraconstruction Ltd.,2010-02-18,2010-03-11,ipo_report_listing_day_gain2010.csv,Man Infraconstruction Limited,MANINFRA,2010-03-11,date_match
+Texmo Pipes & Products Ltd.,2010-02-16,2010-03-10,ipo_report_listing_day_gain2010.csv,Texmo Pipes and Products Limited,TEXMOPIPES,2010-03-10,date_match
+Rural Electrification Corp.Ltd.,2010-02-19,2010-03-08,ipo_report_listing_day_gain2010.csv,,,,unmatched_name
+ARSS Infrastructure Projects Ltd.,2010-02-08,2010-03-03,ipo_report_listing_day_gain2010.csv,,,,unmatched_name
+Hathway Cable & Datacom Ltd.,2010-02-09,2010-02-25,ipo_report_listing_day_gain2010.csv,Hathway Cable & Datacom Limited,HATHWAY,2010-02-25,date_match
+Emmbi Polyarns Ltd.,2010-02-01,2010-02-24,ipo_report_listing_day_gain2010.csv,,,,unmatched_name
+D B Realty Ltd.,2010-01-29,2010-02-24,ipo_report_listing_day_gain2010.csv,,,,unmatched_name
+Thangamayil Jewellery Ltd.,2010-01-27,2010-02-19,ipo_report_listing_day_gain2010.csv,Thangamayil Jewellery Limited,THANGAMAYL,2010-02-19,date_match
+Syncom Healthcare Ltd.,2010-01-27,2010-02-15,ipo_report_listing_day_gain2010.csv,,,,unmatched_name
+Vascon Engineers Ltd.,2010-01-27,2010-02-15,ipo_report_listing_day_gain2010.csv,Vascon Engineers Limited,VASCONEQ,2010-02-15,date_match
+Jubilant Foodworks Ltd.,2010-01-18,2010-02-08,ipo_report_listing_day_gain2010.csv,Jubilant Foodworks Limited,JUBLFOOD,2010-02-08,date_match
+MBL Infrastructures Ltd.,2009-11-27,2010-01-11,ipo_report_listing_day_gain2010.csv,,,,unmatched_name
+D B Corp Ltd.,2009-12-11,2010-01-06,ipo_report_listing_day_gain2010.csv,D.B.Corp Limited,DBCORP,2010-01-06,date_match
+Godrej Properties Ltd.,2009-12-09,2010-01-05,ipo_report_listing_day_gain2010.csv,Godrej Properties Limited,GODREJPROP,2010-01-05,date_match
+JSW Energy Ltd.,2009-12-07,2010-01-04,ipo_report_listing_day_gain2010.csv,JSW Energy Limited,JSWENERGY,2010-01-04,date_match
+Indo Thai Securities Ltd.,2011-09-30,2011-11-02,ipo_report_listing_day_gain2011.csv,Indo Thai Securities Limited,INDOTHAI,2011-11-02,date_match
+M & B Switchgears Ltd.,2011-09-28,2011-10-20,ipo_report_listing_day_gain2011.csv,,,,unmatched_name
+Flexituff International Ltd.,2011-09-29,2011-10-19,ipo_report_listing_day_gain2011.csv,,,,unmatched_name
+Onelife Capital Advisors Ltd.,2011-09-28,2011-10-17,ipo_report_listing_day_gain2011.csv,Onelife Capital Advisors Limited,ONELIFECAP,2011-10-17,date_match
+Tijaria Polypipes Ltd.,2011-09-27,2011-10-14,ipo_report_listing_day_gain2011.csv,Tijaria Polypipes Limited,TIJARIA,2011-10-14,date_match
+RDB Rasayans Ltd.,2011-09-21,2011-10-07,ipo_report_listing_day_gain2011.csv,,,,unmatched_name
+Prakash Constrowell Ltd.,2011-09-19,2011-10-04,ipo_report_listing_day_gain2011.csv,,,,unmatched_name
+PG Electroplast Ltd.,2011-09-07,2011-09-26,ipo_report_listing_day_gain2011.csv,PG Electroplast Limited,PGEL,2011-09-26,date_match
+Vaswani Industries Ltd.,2011-04-29,2011-09-20,ipo_report_listing_day_gain2011.csv,Vaswani Industries Limited,VASWANI,2011-09-20,date_match
+TD Power Systems Ltd.,2011-08-24,2011-09-08,ipo_report_listing_day_gain2011.csv,TD Power Systems Limited,TDPOWERSYS,2011-09-08,date_match
+Brooks Laboratories Ltd.,2011-08-16,2011-09-05,ipo_report_listing_day_gain2011.csv,Brooks Laboratories Limited,BROOKS,2011-09-05,date_match
+Tree House Education & Accessories Ltd.,2011-08-10,2011-08-26,ipo_report_listing_day_gain2011.csv,Tree House Education & Accessories Limited,TREEHOUSE,2011-08-26,date_match
+L&T Finance Holdings Ltd.,2011-07-27,2011-08-12,ipo_report_listing_day_gain2011.csv,,,,unmatched_name
+Inventure Growth & Securities Ltd.,2011-07-20,2011-08-04,ipo_report_listing_day_gain2011.csv,Inventure Growth & Securities Limited,INVENTURE,2011-08-04,date_match
+Bharatiya Global Infomedia Ltd.,2011-07-11,2011-07-28,ipo_report_listing_day_gain2011.csv,,,,unmatched_name
+Readymade Steel India Ltd.,2011-06-27,2011-07-13,ipo_report_listing_day_gain2011.csv,,,,unmatched_name
+Rushil Decor Ltd.,2011-06-20,2011-07-07,ipo_report_listing_day_gain2011.csv,Rushil Decor Limited,RUSHIL,2011-07-07,date_match
+VMS Industries Ltd.,2011-05-30,2011-06-14,ipo_report_listing_day_gain2011.csv,,,,unmatched_name
+Power Finance Corp.Ltd.,2011-05-10,2011-05-27,ipo_report_listing_day_gain2011.csv,,,,unmatched_name
+Sanghvi Forging & Engineering Ltd.,2011-05-04,2011-05-23,ipo_report_listing_day_gain2011.csv,,,,unmatched_name
+Muthoot Finance Ltd.,2011-04-18,2011-05-06,ipo_report_listing_day_gain2011.csv,Muthoot Finance Limited,MUTHOOTFIN,2011-05-06,date_match
+PTC India Financial Services Ltd.,2011-03-16,2011-03-30,ipo_report_listing_day_gain2011.csv,PTC India Financial Services Limited,PFS,2011-03-30,date_match
+Lovable Lingerie Ltd.,2011-03-08,2011-03-24,ipo_report_listing_day_gain2011.csv,Lovable Lingerie Limited,LOVABLE,2011-03-24,date_match
+Fineotex Chemical Ltd.,2011-02-23,2011-03-11,ipo_report_listing_day_gain2011.csv,Fineotex Chemical Limited,FCL,2015-01-15,date_conflict
+Omkar Speciality Chemicals Ltd.,2011-01-24,2011-02-10,ipo_report_listing_day_gain2011.csv,,,,unmatched_name
+Tata Steel Ltd.,2011-01-19,2011-02-02,ipo_report_listing_day_gain2011.csv,Tata Steel Limited,TATASTEEL,1998-11-18,date_conflict
+Shekhawati Poly-Yarn Ltd.,2010-12-27,2011-01-12,ipo_report_listing_day_gain2011.csv,,,,unmatched_name
+Bharti Infratel Ltd.,2012-12-11,2012-12-28,ipo_report_listing_day_gain2012.csv,,,,unmatched_name
+PC Jeweller Ltd.,2012-12-10,2012-12-27,ipo_report_listing_day_gain2012.csv,PC Jeweller Limited,PCJEWELLER,2012-12-27,date_match
+Credit Analysis & Research Ltd.,2012-12-07,2012-12-26,ipo_report_listing_day_gain2012.csv,,,,unmatched_name
+Speciality Restaurants Ltd.,2012-05-16,2012-05-30,ipo_report_listing_day_gain2012.csv,Speciality Restaurants Limited,SPECIALITY,2012-05-30,date_match
+Tribhovandas Bhimji Zaveri Ltd.,2012-04-24,2012-05-09,ipo_report_listing_day_gain2012.csv,Tribhovandas Bhimji Zaveri Limited,TBZ,2012-05-09,date_match
+National Buildings Construction Corp.Ltd.,2012-03-22,2012-04-12,ipo_report_listing_day_gain2012.csv,,,,unmatched_name
+MT Educare Ltd.,2012-03-27,2012-04-12,ipo_report_listing_day_gain2012.csv,MT Educare Limited,MTEDUCARE,2012-04-12,date_match
+Olympic Cards Ltd.,2012-03-09,2012-03-28,ipo_report_listing_day_gain2012.csv,,,,unmatched_name
+Multi Commodity Exchange of India Ltd.,2012-02-22,2012-03-09,ipo_report_listing_day_gain2012.csv,Multi Commodity Exchange of India Limited,MCX,2012-03-09,date_match
+Power Grid Corp.of India Ltd.,2013-12-03,2013-12-19,ipo_report_listing_day_gain2013.csv,,,,unmatched_name
+Just Dial Ltd.,2013-05-20,2013-06-05,ipo_report_listing_day_gain2013.csv,Just Dial Limited,JUSTDIAL,2013-06-05,date_match
+Repco Home Finance Ltd.,2013-03-13,2013-04-01,ipo_report_listing_day_gain2013.csv,Repco Home Finance Limited,REPCOHOME,2013-04-01,date_match
+V-Mart Retail Ltd.,2013-02-01,2013-02-20,ipo_report_listing_day_gain2013.csv,V-Mart Retail Limited,VMART,2013-02-20,date_match
+Monte Carlo Fashions Ltd.,2014-12-03,2014-12-19,ipo_report_listing_day_gain2014.csv,Monte Carlo Fashions Limited,MONTECARLO,2014-12-19,date_match
+Shemaroo Entertainment Ltd.,2014-09-16,2014-10-01,ipo_report_listing_day_gain2014.csv,Shemaroo Entertainment Limited,SHEMAROO,2014-10-01,date_match
+Sharda Cropchem Ltd.,2014-09-05,2014-09-23,ipo_report_listing_day_gain2014.csv,Sharda Cropchem Limited,SHARDACROP,2014-09-23,date_match
+Snowman Logistics Ltd.,2014-08-26,2014-09-12,ipo_report_listing_day_gain2014.csv,Snowman Logistics Limited,SNOWMAN,2014-09-12,date_match
+Wonderla Holidays Ltd.,2014-04-21,2014-09-05,ipo_report_listing_day_gain2014.csv,Wonderla Holidays Limited,WONDERLA,2014-05-09,date_conflict
+Engineers India Ltd.,2014-02-06,2014-02-28,ipo_report_listing_day_gain2014.csv,Engineers India Limited,ENGINERSIN,1997-08-20,date_conflict
+Alkem Laboratories Ltd.,2015-12-08,2015-12-23,ipo_report_listing_day_gain2015.csv,Alkem Laboratories Limited,ALKEM,2015-12-23,date_match
+Dr.Lal PathLabs Ltd.,2015-12-08,2015-12-23,ipo_report_listing_day_gain2015.csv,Dr. Lal Path Labs Ltd.,LALPATHLAB,2015-12-23,date_match
+S H Kelkar & Co.Ltd.,2015-10-28,2015-11-16,ipo_report_listing_day_gain2015.csv,,,,unmatched_name
+InterGlobe Aviation Ltd.,2015-10-27,2015-11-10,ipo_report_listing_day_gain2015.csv,InterGlobe Aviation Limited,INDIGO,2015-11-10,date_match
+Coffee Day Enterprises Ltd.,2015-10-14,2015-11-02,ipo_report_listing_day_gain2015.csv,Coffee Day Enterprises Limited,COFFEEDAY,2015-11-02,date_match
+Prabhat Dairy Ltd.,2015-08-28,2015-09-21,ipo_report_listing_day_gain2015.csv,,,,unmatched_name
+Sadbhav Infrastructure Project Ltd.,2015-08-31,2015-09-16,ipo_report_listing_day_gain2015.csv,Sadbhav Infrastructure Project Limited,SADBHIN,2015-09-16,date_match
+Pennar Engineered Building Systems Ltd.,2015-08-25,2015-09-10,ipo_report_listing_day_gain2015.csv,,,,unmatched_name
+Shree Pushkar Chemicals & Fertilisers Ltd.,2015-08-25,2015-09-10,ipo_report_listing_day_gain2015.csv,Shree Pushkar Chemicals & Fertilisers Limited,SHREEPUSHK,2015-09-10,date_match
+Navkar Corp.Ltd.,2015-08-24,2015-09-09,ipo_report_listing_day_gain2015.csv,,,,unmatched_name
+Power Mech Projects Ltd.,2015-08-07,2015-08-26,ipo_report_listing_day_gain2015.csv,Power Mech Projects Limited,POWERMECH,2015-08-26,date_match
+Syngene International Ltd.,2015-07-27,2015-08-11,ipo_report_listing_day_gain2015.csv,Syngene International Limited,SYNGENE,2015-08-11,date_match
+PNC Infratech Ltd.,2015-05-08,2015-05-26,ipo_report_listing_day_gain2015.csv,PNC Infratech Limited,PNCINFRA,2015-05-26,date_match
+UFO Moviez India Ltd.,2015-04-28,2015-05-14,ipo_report_listing_day_gain2015.csv,UFO Moviez India Limited,UFO,2015-05-14,date_match
+MEP Infrastructure Developers Ltd.,2015-04-21,2015-05-06,ipo_report_listing_day_gain2015.csv,MEP Infrastructure Developers Limited,MEP,2015-05-06,date_match
+VRL Logistics Ltd.,2015-04-15,2015-04-30,ipo_report_listing_day_gain2015.csv,VRL Logistics Limited,VRLLOG,2015-04-30,date_match
+Inox Wind Ltd.,2015-03-18,2015-04-09,ipo_report_listing_day_gain2015.csv,Inox Wind Limited,INOXWIND,2015-04-09,date_match
+Adlabs Entertainment Ltd.,2015-03-10,2015-04-06,ipo_report_listing_day_gain2015.csv,,,,unmatched_name
+Ortel Communications Ltd.,2015-03-03,2015-03-19,ipo_report_listing_day_gain2015.csv,Ortel Communications Limited,ORTEL,2015-03-19,date_match
+Laurus Labs Ltd.,2016-12-06,2016-12-19,ipo_report_listing_day_gain2016.csv,Laurus Labs Limited,LAURUSLABS,2016-12-19,date_match
+Sheela Foam Ltd.,2016-11-29,2016-12-09,ipo_report_listing_day_gain2016.csv,Sheela Foam Limited,SFL,2016-12-09,date_match
+Varun Beverages Ltd.,2016-10-26,2016-11-08,ipo_report_listing_day_gain2016.csv,Varun Beverages Limited,VBL,2016-11-08,date_match
+PNB Housing Finance Ltd.,2016-10-25,2016-11-07,ipo_report_listing_day_gain2016.csv,PNB Housing Finance Limited,PNBHOUSING,2016-11-07,date_match
+Endurance Technologies Ltd.,2016-10-05,2016-10-19,ipo_report_listing_day_gain2016.csv,Endurance Technologies Limited,ENDURANCE,2016-10-19,date_match
+HPL Electric & Power Ltd.,2016-09-22,2016-10-04,ipo_report_listing_day_gain2016.csv,HPL Electric & Power Limited,HPL,2016-10-04,date_match
+ICICI Prudential Life Insurance Co.Ltd.,2016-09-19,2016-09-29,ipo_report_listing_day_gain2016.csv,,,,unmatched_name
+GNA Axles Ltd.,2016-09-14,2016-09-26,ipo_report_listing_day_gain2016.csv,GNA Axles Limited,GNA,2016-09-26,date_match
+L&T Technology Services Ltd.,2016-09-12,2016-09-23,ipo_report_listing_day_gain2016.csv,L&T Technology Services Limited,LTTS,2016-09-23,date_match
+RBL Bank Ltd.,2016-08-19,2016-08-31,ipo_report_listing_day_gain2016.csv,RBL Bank Limited,RBLBANK,2016-08-31,date_match
+S.P.Apparels Ltd.,2016-08-02,2016-08-12,ipo_report_listing_day_gain2016.csv,S. P. Apparels Limited,SPAL,2016-08-12,date_match
+Dilip Buildcon Ltd.,2016-08-01,2016-08-11,ipo_report_listing_day_gain2016.csv,Dilip Buildcon Limited,DBL,2016-08-11,date_match
+Advanced Enzyme Technologies Ltd.,2016-07-20,2016-08-01,ipo_report_listing_day_gain2016.csv,Advanced Enzyme Technologies Limited,ADVENZYMES,2016-08-01,date_match
+Larsen & Toubro Infotech Ltd.,2016-07-11,2016-07-21,ipo_report_listing_day_gain2016.csv,,,,unmatched_name
+Quess Corp Ltd.,2016-06-29,2016-07-12,ipo_report_listing_day_gain2016.csv,Quess Corp Limited,QUESS,2016-07-12,date_match
+Mahanagar Gas Ltd.,2016-06-21,2016-07-01,ipo_report_listing_day_gain2016.csv,Mahanagar Gas Limited,MGL,2016-07-01,date_match
+Parag Milk Foods Ltd.,2016-05-04,2016-05-19,ipo_report_listing_day_gain2016.csv,Parag Milk Foods Limited,PARAGMILK,2016-05-19,date_match
+Ujjivan Financial Services Ltd.,2016-04-28,2016-05-10,ipo_report_listing_day_gain2016.csv,,,,unmatched_name
+Thyrocare Technologies Ltd.,2016-04-27,2016-05-09,ipo_report_listing_day_gain2016.csv,Thyrocare Technologies Limited,THYROCARE,2016-05-09,date_match
+Equitas Holdings Ltd.,2016-04-05,2016-04-21,ipo_report_listing_day_gain2016.csv,,,,unmatched_name
+Infibeam Incorporation Ltd.,2016-03-21,2016-04-04,ipo_report_listing_day_gain2016.csv,,,,unmatched_name
+Bharat Wire Ropes Ltd.,2016-03-18,2016-04-01,ipo_report_listing_day_gain2016.csv,Bharat Wire Ropes Limited,BHARATWIRE,2016-04-01,date_match
+Healthcare Global Enterprises Ltd.,2016-03-16,2016-03-30,ipo_report_listing_day_gain2016.csv,Healthcare Global Enterprises Limited,HCG,2016-03-30,date_match
+Quick Heal Technologies Ltd.,2016-02-08,2016-02-18,ipo_report_listing_day_gain2016.csv,Quick Heal Technologies Limited,QUICKHEAL,2016-02-18,date_match
+TeamLease Services Ltd.,2016-02-02,2016-02-12,ipo_report_listing_day_gain2016.csv,Teamlease Services Limited,TEAMLEASE,2016-02-12,date_match
+Precision Camshafts Ltd.,2016-01-27,2016-02-08,ipo_report_listing_day_gain2016.csv,Precision Camshafts Limited,PRECAM,2016-02-08,date_match
+Narayana Hrudayalaya Ltd.,2015-12-17,2016-01-06,ipo_report_listing_day_gain2016.csv,Narayana Hrudayalaya Ltd.,NH,2016-01-06,date_match
+Astron Paper & Board Mill Ltd.,2017-12-15,2017-12-29,ipo_report_listing_day_gain2017.csv,Astron Paper & Board Mill Limited,ASTRON,2017-12-29,date_match
+Future Supply Chain Solutions Ltd.,2017-12-06,2017-12-18,ipo_report_listing_day_gain2017.csv,,,,unmatched_name
+Shalby Ltd.,2017-12-05,2017-12-15,ipo_report_listing_day_gain2017.csv,Shalby Limited,SHALBY,2017-12-15,date_match
+HDFC Standard Life Insurance Co.Ltd.,2017-11-07,2017-11-17,ipo_report_listing_day_gain2017.csv,,,,unmatched_name
+Khadim India Ltd.,2017-11-02,2017-11-14,ipo_report_listing_day_gain2017.csv,Khadim India Limited,KHADIM,2017-11-14,date_match
+"New India Assurance Co.Ltd.,The",2017-11-01,2017-11-13,ipo_report_listing_day_gain2017.csv,,,,unmatched_name
+Mahindra Logistics Ltd.,2017-10-31,2017-11-10,ipo_report_listing_day_gain2017.csv,Mahindra Logistics Limited,MAHLOG,2017-11-10,date_match
+Reliance Nippon Life Asset Management Ltd.,2017-10-25,2017-11-06,ipo_report_listing_day_gain2017.csv,,,,unmatched_name
+General Insurance Corp.of India,2017-10-11,2017-10-25,ipo_report_listing_day_gain2017.csv,,,,unmatched_name
+Indian Energy Exchange Ltd.,2017-10-09,2017-10-23,ipo_report_listing_day_gain2017.csv,Indian Energy Exchange Limited,IEX,2017-10-23,date_match
+MAS Financial Services Ltd.,2017-10-06,2017-10-18,ipo_report_listing_day_gain2017.csv,MAS Financial Services Limited,MASFIN,2017-10-18,date_match
+Godrej Agrovet Ltd.,2017-10-04,2017-10-16,ipo_report_listing_day_gain2017.csv,Godrej Agrovet Limited,GODREJAGRO,2017-10-16,date_match
+Prataap Snacks Ltd.,2017-09-22,2017-10-05,ipo_report_listing_day_gain2017.csv,Prataap Snacks Limited,DIAMONDYD,2017-10-05,date_match
+SBI Life Insurance Co.Ltd.,2017-09-20,2017-10-03,ipo_report_listing_day_gain2017.csv,,,,unmatched_name
+ICICI Lombard General Insurance Co.Ltd.,2017-09-15,2017-09-27,ipo_report_listing_day_gain2017.csv,,,,unmatched_name
+Capacit'e Infraprojects Ltd.,2017-09-13,2017-09-25,ipo_report_listing_day_gain2017.csv,Capacit'e Infraprojects Limited,CAPACITE,2017-09-25,date_match
+Matrimony.com Ltd.,2017-09-11,2017-09-21,ipo_report_listing_day_gain2017.csv,Matrimony.Com Limited,MATRIMONY,2017-09-21,date_match
+Bharat Road Network Ltd.,2017-09-06,2017-09-18,ipo_report_listing_day_gain2017.csv,Bharat Road Network Limited,BRNL,2017-09-18,date_match
+Dixon Technologies (India) Ltd.,2017-09-06,2017-09-18,ipo_report_listing_day_gain2017.csv,Dixon Technologies (India) Limited,DIXON,2017-09-18,date_match
+Apex Frozen Foods Ltd.,2017-08-22,2017-09-04,ipo_report_listing_day_gain2017.csv,Apex Frozen Foods Limited,APEX,2017-09-04,date_match
+Cochin Shipyard Ltd.,2017-08-01,2017-08-11,ipo_report_listing_day_gain2017.csv,Cochin Shipyard Limited,COCHINSHIP,2017-08-11,date_match
+Security & Intelligence Services (India) Ltd.,2017-07-31,2017-08-10,ipo_report_listing_day_gain2017.csv,,,,unmatched_name
+Salasar Techno Engineering Ltd.,2017-07-12,2017-07-25,ipo_report_listing_day_gain2017.csv,Salasar Techno Engineering Limited,SALASAR,2017-07-25,date_match
+AU Small Finance Bank Ltd.,2017-06-28,2017-07-10,ipo_report_listing_day_gain2017.csv,AU Small Finance Bank Limited,AUBANK,2017-07-10,date_match
+GTPL Hathway Ltd.,2017-06-21,2017-07-04,ipo_report_listing_day_gain2017.csv,GTPL Hathway Limited,GTPL,2017-07-04,date_match
+Central Depository Services (India) Ltd.,2017-06-19,2017-06-30,ipo_report_listing_day_gain2017.csv,Central Depository Services (India) Limited,CDSL,2017-06-30,date_match
+Eris Lifesciences Ltd.,2017-06-16,2017-06-29,ipo_report_listing_day_gain2017.csv,Eris Lifesciences Limited,ERIS,2017-06-29,date_match
+Tejas Networks Ltd.,2017-06-14,2017-06-27,ipo_report_listing_day_gain2017.csv,Tejas Networks Limited,TEJASNET,2017-06-27,date_match
+IndiGrid Infrastructure Trust,2017-05-17,2017-06-06,ipo_report_listing_day_gain2017.csv,,,,unmatched_name
+PSP Projects Ltd.,2017-05-17,2017-05-29,ipo_report_listing_day_gain2017.csv,PSP Projects Limited,PSPPROJECT,2017-05-29,date_match
+Housing & Urban Development Corp.Ltd.,2017-05-08,2017-05-19,ipo_report_listing_day_gain2017.csv,,,,unmatched_name
+IRB InvIT Fund,2017-05-03,2017-05-18,ipo_report_listing_day_gain2017.csv,,,,unmatched_name
+S.Chand & Co.Ltd.,2017-04-26,2017-05-09,ipo_report_listing_day_gain2017.csv,,,,unmatched_name
+Shankara Building Products Ltd.,2017-03-22,2017-04-05,ipo_report_listing_day_gain2017.csv,Shankara Building Products Limited,SHANKARA,2017-04-05,date_match
+CL Educate Ltd.,2017-03-20,2017-03-31,ipo_report_listing_day_gain2017.csv,CL Educate Limited,CLEDUCATE,2017-03-31,date_match
+Avenue Supermarts Ltd.,2017-03-08,2017-03-21,ipo_report_listing_day_gain2017.csv,Avenue Supermarts Limited,DMART,2017-03-21,date_match
+Music Broadcast Ltd.,2017-03-06,2017-03-17,ipo_report_listing_day_gain2017.csv,Music Broadcast Limited,RADIOCITY,2017-03-17,date_match
+BSE Ltd.,2017-01-23,2017-02-03,ipo_report_listing_day_gain2017.csv,BSE Limited,BSE,2017-02-03,date_match
+Garden Reach Shipbuilders & Engineers Ltd.,2018-09-24,2018-10-10,ipo_report_listing_day_gain2018.csv,Garden Reach Shipbuilders & Engineers Limited,GRSE,2018-10-10,date_match
+Aavas Financiers Ltd.,2018-09-25,2018-10-08,ipo_report_listing_day_gain2018.csv,Aavas Financiers Limited,AAVAS,2018-10-08,date_match
+IRCON International Ltd.,2018-09-17,2018-09-28,ipo_report_listing_day_gain2018.csv,Ircon International Limited,IRCON,2018-09-28,date_match
+CreditAccess Grameen Ltd.,2018-08-08,2018-08-23,ipo_report_listing_day_gain2018.csv,CREDITACCESS GRAMEEN LIMITED,CREDITACC,2018-08-23,date_match
+HDFC Asset Management Co.Ltd.,2018-07-25,2018-08-06,ipo_report_listing_day_gain2018.csv,,,,unmatched_name
+TCNS Clothing Co.Ltd.,2018-07-18,2018-07-30,ipo_report_listing_day_gain2018.csv,,,,unmatched_name
+Varroc Engineering Ltd.,2018-06-26,2018-07-06,ipo_report_listing_day_gain2018.csv,Varroc Engineering Limited,VARROC,2018-07-06,date_match
+RITES Ltd.,2018-06-20,2018-07-02,ipo_report_listing_day_gain2018.csv,RITES Limited,RITES,2018-07-02,date_match
+Fine Organic Industries Ltd.,2018-06-20,2018-07-02,ipo_report_listing_day_gain2018.csv,Fine Organic Industries Limited,FINEORG,2018-07-02,date_match
+IndoStar Capital Finance Ltd.,2018-05-09,2018-05-21,ipo_report_listing_day_gain2018.csv,IndoStar Capital Finance Limited,INDOSTAR,2018-05-21,date_match
+Lemon Tree Hotels Ltd.,2018-03-26,2018-04-09,ipo_report_listing_day_gain2018.csv,Lemon Tree Hotels Limited,LEMONTREE,2018-04-09,date_match
+ICICI Securities Ltd.,2018-03-22,2018-04-04,ipo_report_listing_day_gain2018.csv,,,,unmatched_name
+Mishra Dhatu Nigam Ltd.,2018-03-21,2018-04-04,ipo_report_listing_day_gain2018.csv,Mishra Dhatu Nigam Limited,MIDHANI,2018-04-04,date_match
+Karda Constructions Ltd.,2018-03-16,2018-04-02,ipo_report_listing_day_gain2018.csv,,,,unmatched_name
+Sandhar Technologies Ltd.,2018-03-19,2018-04-02,ipo_report_listing_day_gain2018.csv,Sandhar Technologies Limited,SANDHAR,2018-04-02,date_match
+Hindustan Aeronautics Ltd.,2018-03-16,2018-03-28,ipo_report_listing_day_gain2018.csv,Hindustan Aeronautics Limited,HAL,2018-03-28,date_match
+Bandhan Bank Ltd.,2018-03-15,2018-03-27,ipo_report_listing_day_gain2018.csv,Bandhan Bank Limited,BANDHANBNK,2018-03-27,date_match
+Bharat Dynamics Ltd.,2018-03-13,2018-03-23,ipo_report_listing_day_gain2018.csv,Bharat Dynamics Limited,BDL,2018-03-23,date_match
+H.G.Infra Engineering Ltd.,2018-02-26,2018-03-09,ipo_report_listing_day_gain2018.csv,H.G. Infra Engineering Limited,HGINFRA,2018-03-09,date_match
+Aster DM Healthcare Ltd.,2018-02-12,2018-02-26,ipo_report_listing_day_gain2018.csv,,,,unmatched_name
+Galaxy Surfactants Ltd.,2018-01-29,2018-02-08,ipo_report_listing_day_gain2018.csv,Galaxy Surfactants Limited,GALAXYSURF,2018-02-08,date_match
+Amber Enterprises India Ltd.,2018-01-17,2018-01-30,ipo_report_listing_day_gain2018.csv,Amber Enterprises India Limited,AMBER,2018-01-30,date_match
+Newgen Software Technologies Ltd.,2018-01-16,2018-01-29,ipo_report_listing_day_gain2018.csv,Newgen Software Technologies Limited,NEWGEN,2018-01-29,date_match
+Apollo Micro Systems Ltd.,2018-01-10,2018-01-22,ipo_report_listing_day_gain2018.csv,Apollo Micro Systems Limited,APOLLO,2018-01-22,date_match
+Prince Pipes & Fittings Ltd.,2019-12-18,2019-12-30,ipo_report_listing_day_gain2019.csv,Prince Pipes And Fittings Limited,PRINCEPIPE,2019-12-30,date_match
+Manaksia Ltd.,2007-12-17,2019-12-26,ipo_report_listing_day_gain2019.csv,Manaksia Limited,MANAKSIA,2008-01-08,date_conflict
+Ujjivan Small Finance Bank Ltd.,2019-12-02,2019-12-12,ipo_report_listing_day_gain2019.csv,Ujjivan Small Finance Bank Limited,UJJIVANSFB,2019-12-12,date_match
+CSB Bank Ltd.,2019-11-22,2019-12-04,ipo_report_listing_day_gain2019.csv,CSB Bank Limited,CSBBANK,2019-12-04,date_match
+Precision Pipes & Profiles Co.Ltd.,2007-12-17,2019-12-02,ipo_report_listing_day_gain2019.csv,,,,unmatched_name
+Vishwaraj Sugar Industries Ltd.,2019-09-30,2019-10-15,ipo_report_listing_day_gain2019.csv,Vishwaraj Sugar Industries Limited,VISHWARAJ,2019-10-15,date_match
+Indian Railway Catering & Tourism Corp.Ltd.,2019-09-30,2019-10-14,ipo_report_listing_day_gain2019.csv,,,,unmatched_name
+Sterling & Wilson Solar Ltd.,2019-08-06,2019-08-20,ipo_report_listing_day_gain2019.csv,,,,unmatched_name
+Spandana Sphoorty Financial Ltd.,2019-08-05,2019-08-19,ipo_report_listing_day_gain2019.csv,Spandana Sphoorty Financial Limited,SPANDANA,2019-08-19,date_match
+Affle (India) Ltd.,2019-07-29,2019-08-08,ipo_report_listing_day_gain2019.csv,,,,unmatched_name
+IndiaMART InterMESH Ltd.,2019-06-24,2019-07-04,ipo_report_listing_day_gain2019.csv,Indiamart Intermesh Limited,INDIAMART,2019-07-04,date_match
+Barak Valley Cements Ltd.,2007-10-29,2019-07-01,ipo_report_listing_day_gain2019.csv,Barak Valley Cements Limited,BVCL,2007-11-23,date_conflict
+Neogen Chemicals Ltd.,2019-04-24,2019-05-08,ipo_report_listing_day_gain2019.csv,Neogen Chemicals Limited,NEOGEN,2019-05-08,date_match
+Polycab India Ltd.,2019-04-05,2019-04-16,ipo_report_listing_day_gain2019.csv,Polycab India Limited,POLYCAB,2019-04-16,date_match
+Metropolis Healthcare Ltd.,2019-04-03,2019-04-15,ipo_report_listing_day_gain2019.csv,Metropolis Healthcare Limited,METROPOLIS,2019-04-15,date_match
+Rail Vikas Nigam Ltd.,2019-03-29,2019-04-11,ipo_report_listing_day_gain2019.csv,Rail Vikas Nigam Limited,RVNL,2019-04-11,date_match
+Embassy Office Parks ReIT,2019-03-18,2019-04-01,ipo_report_listing_day_gain2019.csv,,,,unmatched_name
+MSTC Ltd.,2019-03-13,2019-03-29,ipo_report_listing_day_gain2019.csv,Mstc Limited,MSTCLTD,2019-03-29,date_match
+Chalet Hotels Ltd.,2019-01-29,2019-02-07,ipo_report_listing_day_gain2019.csv,Chalet Hotels Limited,CHALET,2019-02-07,date_match
+Xelpmoc Design & Tech Ltd.,2019-01-23,2019-02-04,ipo_report_listing_day_gain2019.csv,Xelpmoc Design And Tech Limited,XELPMOC,2019-02-04,date_match
+Mrs.Bectors Food Specialities Ltd.,2020-12-15,2020-12-24,ipo_report_listing_day_gain2020.csv,Mrs. Bectors Food Specialities Limited,BECTORFOOD,2020-12-24,date_match
+Burger King India Ltd.,2020-12-02,2020-12-14,ipo_report_listing_day_gain2020.csv,,,,unmatched_name
+Gland Pharma Ltd.,2020-11-09,2020-11-20,ipo_report_listing_day_gain2020.csv,Gland Pharma Limited,GLAND,2020-11-20,date_match
+Equitas Small Finance Bank Ltd.,2020-10-20,2020-11-02,ipo_report_listing_day_gain2020.csv,Equitas Small Finance Bank Limited,EQUITASBNK,2020-11-02,date_match
+Likhitha Infrastructure Ltd.,2020-09-29,2020-10-15,ipo_report_listing_day_gain2020.csv,Likhitha Infrastructure Limited,LIKHITHA,2020-10-15,date_match
+UTI Asset Management Co.Ltd.,2020-09-29,2020-10-12,ipo_report_listing_day_gain2020.csv,,,,unmatched_name
+Mazagon Dock Shipbuilders Ltd.,2020-09-29,2020-10-12,ipo_report_listing_day_gain2020.csv,Mazagon Dock Shipbuilders Limited,MAZDOCK,2020-10-12,date_match
+Angel Broking Ltd.,2020-09-22,2020-10-05,ipo_report_listing_day_gain2020.csv,,,,unmatched_name
+Computer Age Management Services Ltd.,2020-09-21,2020-10-01,ipo_report_listing_day_gain2020.csv,Computer Age Management Services Limited,CAMS,2021-05-07,date_conflict
+Chemcon Speciality Chemicals Ltd.,2020-09-21,2020-10-01,ipo_report_listing_day_gain2020.csv,Chemcon Speciality Chemicals Limited,CHEMCON,2020-10-01,date_match
+Route Mobile Ltd.,2020-09-09,2020-09-21,ipo_report_listing_day_gain2020.csv,ROUTE MOBILE LIMITED,ROUTE,2020-09-21,date_match
+Happiest Minds Technologies Ltd.,2020-09-07,2020-09-17,ipo_report_listing_day_gain2020.csv,Happiest Minds Technologies Limited,HAPPSTMNDS,2020-09-17,date_match
+Mindspace Business Parks ReIT,2020-07-27,2020-08-07,ipo_report_listing_day_gain2020.csv,,,,unmatched_name
+Yes Bank Ltd.,2020-07-15,2020-07-27,ipo_report_listing_day_gain2020.csv,Yes Bank Limited,YESBANK,2005-07-12,date_conflict
+Rossari Biotech Ltd.,2020-07-13,2020-07-23,ipo_report_listing_day_gain2020.csv,Rossari Biotech Limited,ROSSARI,2020-07-23,date_match
+SBI Cards & Payment Services Ltd.,2020-03-02,2020-03-16,ipo_report_listing_day_gain2020.csv,SBI Cards and Payment Services Limited,SBICARD,2020-03-16,date_match
+CMS Info Systems Ltd.,2021-12-21,2021-12-31,ipo_report_listing_day_gain2021.csv,CMS Info Systems Limited,CMSINFO,2021-12-31,date_match
+Supriya Lifescience Ltd.,2021-12-16,2021-12-28,ipo_report_listing_day_gain2021.csv,Supriya Lifescience Limited,SUPRIYA,2021-12-28,date_match
+HP Adhesives Ltd.,2021-12-15,2021-12-27,ipo_report_listing_day_gain2021.csv,HP Adhesives Limited,HPAL,2021-12-27,date_match
+Data Patterns (India) Ltd.,2021-12-14,2021-12-24,ipo_report_listing_day_gain2021.csv,Data Patterns (India) Limited,DATAPATTNS,2021-12-24,date_match
+Medplus Health Services Ltd.,2021-12-13,2021-12-23,ipo_report_listing_day_gain2021.csv,Medplus Health Services Limited,MEDPLUS,2021-12-23,date_match
+Metro Brands Ltd.,2021-12-10,2021-12-22,ipo_report_listing_day_gain2021.csv,Metro Brands Limited,METROBRAND,2021-12-22,date_match
+C.E.Info systems Ltd.,2021-12-09,2021-12-21,ipo_report_listing_day_gain2021.csv,C.E. Info Systems Limited,MAPMYINDIA,2021-12-21,date_match
+Shriram Properties Ltd.,2021-12-08,2021-12-20,ipo_report_listing_day_gain2021.csv,Shriram Properties Limited,SHRIRAMPPS,2021-12-20,date_match
+Rategain Travel Technologies Ltd.,2021-12-07,2021-12-17,ipo_report_listing_day_gain2021.csv,Rategain Travel Technologies Limited,RATEGAIN,2021-12-17,date_match
+Anand Rathi Wealth Ltd.,2021-12-02,2021-12-14,ipo_report_listing_day_gain2021.csv,Anand Rathi Wealth Limited,ANANDRATHI,2021-12-14,date_match
+Tega Industries Ltd.,2021-12-01,2021-12-13,ipo_report_listing_day_gain2021.csv,Tega Industries Limited,TEGA,2021-12-13,date_match
+Star Health & Allied Insurance Co.Ltd.,2021-11-30,2021-12-10,ipo_report_listing_day_gain2021.csv,,,,unmatched_name
+Go Fashion (India) Ltd.,2021-11-17,2021-11-30,ipo_report_listing_day_gain2021.csv,Go Fashion (India) Limited,GOCOLORS,2021-11-30,date_match
+Tarsons Products Ltd.,2021-11-15,2021-11-26,ipo_report_listing_day_gain2021.csv,Tarsons Products Limited,TARSONS,2021-11-26,date_match
+Latent View Analytics Ltd.,2021-11-10,2021-11-23,ipo_report_listing_day_gain2021.csv,Latent View Analytics Limited,LATENTVIEW,2021-11-23,date_match
+One 97 Communications Ltd.,2021-11-08,2021-11-18,ipo_report_listing_day_gain2021.csv,One 97 Communications Limited,PAYTM,2021-11-18,date_match
+Sapphire Foods India Ltd.,2021-11-09,2021-11-18,ipo_report_listing_day_gain2021.csv,Sapphire Foods India Limited,SAPPHIRE,2021-11-18,date_match
+Sigachi Industries Ltd.,2021-11-01,2021-11-15,ipo_report_listing_day_gain2021.csv,Sigachi Industries Limited,SIGACHI,2021-11-15,date_match
+PB Fintech Ltd.,2021-11-01,2021-11-15,ipo_report_listing_day_gain2021.csv,PB Fintech Limited,POLICYBZR,2021-11-15,date_match
+S.J.S.Enterprises Ltd.,2021-11-01,2021-11-15,ipo_report_listing_day_gain2021.csv,S.J.S. Enterprises Limited,SJS,2021-11-15,date_match
+Fino Payments Bank Ltd.,2021-10-29,2021-11-12,ipo_report_listing_day_gain2021.csv,Fino Payments Bank Limited,FINOPB,2021-11-12,date_match
+FSN E-Commerce Ventures Ltd.,2021-10-28,2021-11-10,ipo_report_listing_day_gain2021.csv,FSN E-Commerce Ventures Limited,NYKAA,2021-11-10,date_match
+Aditya Birla Sun Life AMC Ltd.,2021-09-29,2021-10-11,ipo_report_listing_day_gain2021.csv,Aditya Birla Sun Life AMC Limited,ABSLAMC,2021-10-11,date_match
+Paras Defence & Space Technologies Ltd.,2021-09-21,2021-10-01,ipo_report_listing_day_gain2021.csv,Paras Defence and Space Technologies Limited,PARAS,2021-10-01,date_match
+Sansera Engineering Ltd.,2021-09-14,2021-09-24,ipo_report_listing_day_gain2021.csv,Sansera Engineering Limited,SANSERA,2021-09-24,date_match
+Ami Organics Ltd.,2021-09-01,2021-09-14,ipo_report_listing_day_gain2021.csv,,,,unmatched_name
+Vijaya Diagnostic Centre Ltd.,2021-09-01,2021-09-14,ipo_report_listing_day_gain2021.csv,Vijaya Diagnostic Centre Limited,VIJAYA,2021-09-14,date_match
+Aptus Value Housing Finance India Ltd.,2021-08-10,2021-08-24,ipo_report_listing_day_gain2021.csv,Aptus Value Housing Finance India Limited,APTUS,2021-08-24,date_match
+Chemplast Sanmar Ltd.,2021-08-10,2021-08-24,ipo_report_listing_day_gain2021.csv,Chemplast Sanmar Limited,CHEMPLASTS,2021-08-24,date_match
+Nuvoco Vistas Corp.Ltd.,2021-08-09,2021-08-23,ipo_report_listing_day_gain2021.csv,,,,unmatched_name
+CarTrade Tech Ltd.,2021-08-09,2021-08-20,ipo_report_listing_day_gain2021.csv,Cartrade Tech Limited,CARTRADE,2021-08-20,date_match
+Krsnaa Diagnostics Ltd.,2021-08-04,2021-08-16,ipo_report_listing_day_gain2021.csv,Krsnaa Diagnostics Limited,KRSNAA,2021-08-16,date_match
+Windlas Biotech Ltd.,2021-08-04,2021-08-16,ipo_report_listing_day_gain2021.csv,Windlas Biotech Limited,WINDLAS,2021-08-16,date_match
+Exxaro Tiles Ltd.,2021-08-04,2021-08-16,ipo_report_listing_day_gain2021.csv,Exxaro Tiles Limited,EXXARO,2021-08-16,date_match
+Devyani International Ltd.,2021-08-04,2021-08-16,ipo_report_listing_day_gain2021.csv,Devyani International Limited,DEVYANI,2021-08-16,date_match
+Rolex Rings Ltd.,2021-07-28,2021-08-09,ipo_report_listing_day_gain2021.csv,Rolex Rings Limited,ROLEXRINGS,2021-08-09,date_match
+Glenmark Life Sciences Ltd.,2021-07-27,2021-08-06,ipo_report_listing_day_gain2021.csv,,,,unmatched_name
+Tatva Chintan Pharma Chem Ltd.,2021-07-16,2021-07-29,ipo_report_listing_day_gain2021.csv,Tatva Chintan Pharma Chem Limited,TATVA,2021-07-29,date_match
+Zomato Ltd.,2021-07-14,2021-07-23,ipo_report_listing_day_gain2021.csv,,,,unmatched_name
+G R Infraprojects Ltd.,2021-07-07,2021-07-19,ipo_report_listing_day_gain2021.csv,G R Infraprojects Limited,GRINFRA,2021-07-19,date_match
+Clean Science & Technology Ltd.,2021-07-07,2021-07-19,ipo_report_listing_day_gain2021.csv,Clean Science and Technology Limited,CLEAN,2021-07-19,date_match
+India Pesticides Ltd.,2021-06-23,2021-07-05,ipo_report_listing_day_gain2021.csv,India Pesticides Limited,IPL,2021-07-05,date_match
+Dodla Dairy Ltd.,2021-06-16,2021-06-28,ipo_report_listing_day_gain2021.csv,Dodla Dairy Limited,DODLA,2021-06-28,date_match
+Krishna Institute of Medical Sciences Ltd.,2021-06-16,2021-06-28,ipo_report_listing_day_gain2021.csv,Krishna Institute of Medical Sciences Limited,KIMS,2021-06-28,date_match
+Shyam Metalics & Energy Ltd.,2021-06-14,2021-06-24,ipo_report_listing_day_gain2021.csv,Shyam Metalics and Energy Limited,SHYAMMETL,2021-06-24,date_match
+Sona BLW Precision Forgings Ltd.,2021-06-14,2021-06-24,ipo_report_listing_day_gain2021.csv,Sona BLW Precision Forgings Limited,SONACOMS,2021-06-24,date_match
+POWERGRID Infrastructure Investment Trust,2021-04-29,2021-05-14,ipo_report_listing_day_gain2021.csv,,,,unmatched_name
+Macrotech Developers Ltd.,2021-04-07,2021-04-19,ipo_report_listing_day_gain2021.csv,,,,unmatched_name
+Barbeque-Nation Hospitality Ltd.,2021-03-24,2021-04-07,ipo_report_listing_day_gain2021.csv,,,,unmatched_name
+Nazara Technologies Ltd.,2021-03-17,2021-03-30,ipo_report_listing_day_gain2021.csv,Nazara Technologies Limited,NAZARA,2021-03-30,date_match
+Kalyan Jewellers India Ltd.,2021-03-16,2021-03-26,ipo_report_listing_day_gain2021.csv,Kalyan Jewellers India Limited,KALYANKJIL,2021-03-26,date_match
+Suryoday Small Finance Bank Ltd.,2021-03-17,2021-03-26,ipo_report_listing_day_gain2021.csv,Suryoday Small Finance Bank Limited,SURYODAY,2021-03-26,date_match
+Craftsman Automation Ltd.,2021-03-15,2021-03-25,ipo_report_listing_day_gain2021.csv,Craftsman Automation Limited,CRAFTSMAN,2021-03-25,date_match
+Laxmi Organic Industries Ltd.,2021-03-15,2021-03-25,ipo_report_listing_day_gain2021.csv,Laxmi Organic Industries Limited,LXCHEM,2021-03-25,date_match
+Anupam Rasayan India Ltd.,2021-03-12,2021-03-24,ipo_report_listing_day_gain2021.csv,Anupam Rasayan India Limited,ANURAS,2021-03-24,date_match
+Easy Trip Planners Ltd.,2021-03-08,2021-03-19,ipo_report_listing_day_gain2021.csv,Easy Trip Planners Limited,EASEMYTRIP,2021-03-19,date_match
+MTAR Technologies Ltd.,2021-03-03,2021-03-15,ipo_report_listing_day_gain2021.csv,Mtar Technologies Limited,MTARTECH,2021-03-15,date_match
+Heranba Industries Ltd.,2021-02-23,2021-03-05,ipo_report_listing_day_gain2021.csv,Heranba Industries Limited,HERANBA,2021-03-05,date_match
+RailTel Corp.of India Ltd.,2021-02-16,2021-02-26,ipo_report_listing_day_gain2021.csv,,,,unmatched_name
+Nureca Ltd.,2021-02-15,2021-02-25,ipo_report_listing_day_gain2021.csv,Nureca Limited,NURECA,2021-02-25,date_match
+Brookfield India Real Estate Trust ReIT,2021-02-03,2021-02-16,ipo_report_listing_day_gain2021.csv,,,,unmatched_name
+Stove Kraft Ltd.,2021-01-25,2021-02-05,ipo_report_listing_day_gain2021.csv,Stove Kraft Limited,STOVEKRAFT,2021-02-05,date_match
+Home First Finance Co.India Ltd.,2021-01-21,2021-02-03,ipo_report_listing_day_gain2021.csv,,,,unmatched_name
+Indigo Paints Ltd.,2021-01-20,2021-02-02,ipo_report_listing_day_gain2021.csv,Indigo Paints Limited,INDIGOPNTS,2021-02-02,date_match
+Indian Railway Finance Corp.Ltd.,2021-01-18,2021-01-29,ipo_report_listing_day_gain2021.csv,,,,unmatched_name
+Antony Waste Handling Cell Ltd.,2020-12-21,2021-01-01,ipo_report_listing_day_gain2021.csv,Antony Waste Handling Cell Limited,AWHCL,2021-01-01,date_match
+Elin Electronics Ltd.,2022-12-20,2022-12-30,ipo_report_listing_day_gain2022.csv,Elin Electronics Limited,ELIN,2022-12-30,date_match
+KFin Technologies Ltd.,2022-12-19,2022-12-29,ipo_report_listing_day_gain2022.csv,Kfin Technologies Limited,KFINTECH,2022-12-29,date_match
+Abans Holdings Ltd.,2022-12-12,2022-12-23,ipo_report_listing_day_gain2022.csv,,,,unmatched_name
+Landmark Cars Ltd.,2022-12-13,2022-12-23,ipo_report_listing_day_gain2022.csv,Landmark Cars Limited,LANDMARK,2022-12-23,date_match
+Sula Vineyards Ltd.,2022-12-12,2022-12-22,ipo_report_listing_day_gain2022.csv,Sula Vineyards Limited,SULA,2022-12-22,date_match
+Uniparts India Ltd.,2022-11-30,2022-12-12,ipo_report_listing_day_gain2022.csv,Uniparts India Limited,UNIPARTS,2022-12-12,date_match
+Dharmaj Crop Guard Ltd.,2022-11-28,2022-12-08,ipo_report_listing_day_gain2022.csv,Dharmaj Crop Guard Limited,DHARMAJ,2022-12-08,date_match
+Keystone Realtors Ltd.,2022-11-14,2022-11-24,ipo_report_listing_day_gain2022.csv,Keystone Realtors Limited,RUSTOMJEE,2022-11-24,date_match
+Inox Green Energy Services Ltd.,2022-11-11,2022-11-23,ipo_report_listing_day_gain2022.csv,Inox Green Energy Services Limited,INOXGREEN,2022-11-23,date_match
+Kaynes Technology India Ltd.,2022-11-10,2022-11-22,ipo_report_listing_day_gain2022.csv,Kaynes Technology India Limited,KAYNES,2022-11-22,date_match
+Archean Chemical Industries Ltd.,2022-11-09,2022-11-21,ipo_report_listing_day_gain2022.csv,Archean Chemical Industries Limited,ACI,2022-11-21,date_match
+Five-Star Business Finance Ltd.,2022-11-09,2022-11-21,ipo_report_listing_day_gain2022.csv,Five-Star Business Finance Limited,FIVESTAR,2022-11-21,date_match
+Global Health Ltd.,2022-11-03,2022-11-16,ipo_report_listing_day_gain2022.csv,Global Health Limited,MEDANTA,2022-11-16,date_match
+Bikaji Foods International Ltd.,2022-11-03,2022-11-16,ipo_report_listing_day_gain2022.csv,Bikaji Foods International Limited,BIKAJI,2022-11-16,date_match
+Fusion Micro Finance Ltd.,2022-11-02,2022-11-15,ipo_report_listing_day_gain2022.csv,,,,unmatched_name
+DCX Systems Ltd.,2022-10-31,2022-11-11,ipo_report_listing_day_gain2022.csv,DCX Systems Limited,DCXINDIA,2022-11-11,date_match
+Tracxn Technologies Ltd.,2022-10-10,2022-10-20,ipo_report_listing_day_gain2022.csv,Tracxn Technologies Limited,TRACXN,2022-10-20,date_match
+Electronics Mart India Ltd.,2022-10-04,2022-10-17,ipo_report_listing_day_gain2022.csv,Electronics Mart India Limited,EMIL,2022-10-17,date_match
+Harsha Engineers International Ltd.,2022-09-14,2022-09-26,ipo_report_listing_day_gain2022.csv,Harsha Engineers International Limited,HARSHA,2022-09-26,date_match
+Tamilnad Mercantile Bank Ltd.,2022-09-05,2022-09-15,ipo_report_listing_day_gain2022.csv,Tamilnad Mercantile Bank Limited,TMB,2022-09-15,date_match
+Dreamfolks Services Ltd.,2022-08-24,2022-09-06,ipo_report_listing_day_gain2022.csv,Dreamfolks Services Limited,DREAMFOLKS,2022-09-06,date_match
+Syrma SGS Technology Ltd.,2022-08-12,2022-08-26,ipo_report_listing_day_gain2022.csv,Syrma SGS Technology Limited,SYRMA,2022-08-26,date_match
+Aether Industries Ltd.,2022-05-24,2022-06-03,ipo_report_listing_day_gain2022.csv,Aether Industries Limited,AETHER,2022-06-03,date_match
+eMudhra Ltd.,2022-05-20,2022-06-01,ipo_report_listing_day_gain2022.csv,eMudhra Limited,EMUDHRA,2022-06-01,date_match
+Ethos Ltd.,2022-05-18,2022-05-30,ipo_report_listing_day_gain2022.csv,Ethos Limited,ETHOSLTD,2022-05-30,date_match
+Paradeep Phosphates Ltd.,2022-05-17,2022-05-27,ipo_report_listing_day_gain2022.csv,Paradeep Phosphates Limited,PARADEEP,2022-05-27,date_match
+Delhivery Ltd.,2022-05-11,2022-05-24,ipo_report_listing_day_gain2022.csv,Delhivery Limited,DELHIVERY,2022-05-24,date_match
+Venus Pipes & Tubes Ltd.,2022-05-11,2022-05-24,ipo_report_listing_day_gain2022.csv,Venus Pipes & Tubes Limited,VENUSPIPES,2022-05-24,date_match
+Prudent Corporate Advisory Services Ltd.,2022-05-10,2022-05-20,ipo_report_listing_day_gain2022.csv,Prudent Corporate Advisory Services Limited,PRUDENT,2022-05-20,date_match
+Life Insurance Corp.of India,2022-05-04,2022-05-17,ipo_report_listing_day_gain2022.csv,,,,unmatched_name
+Rainbow Children's Medicare Ltd.,2022-04-27,2022-05-10,ipo_report_listing_day_gain2022.csv,Rainbow Childrens Medicare Limited,RAINBOW,2022-05-10,date_match
+Campus Activewear Ltd.,2022-04-26,2022-05-09,ipo_report_listing_day_gain2022.csv,Campus Activewear Limited,CAMPUS,2022-05-09,date_match
+Hariom Pipe Industries Ltd.,2022-03-30,2022-04-13,ipo_report_listing_day_gain2022.csv,Hariom Pipe Industries Limited,HARIOMPIPE,2022-04-13,date_match
+Veranda Learning Solutions Ltd.,2022-03-29,2022-04-11,ipo_report_listing_day_gain2022.csv,Veranda Learning Solutions Limited,VERANDA,2022-04-11,date_match
+Ruchi Soya Industries Ltd.,2022-03-24,2022-04-08,ipo_report_listing_day_gain2022.csv,,,,unmatched_name
+Uma Exports Ltd.,2022-03-28,2022-04-07,ipo_report_listing_day_gain2022.csv,Uma Exports Limited,UMAEXPORTS,2022-04-07,date_match
+Vedant Fashions Ltd.,2022-02-04,2022-02-16,ipo_report_listing_day_gain2022.csv,Vedant Fashions Limited,MANYAVAR,2022-02-16,date_match
+Adani Wilmar Ltd.,2022-01-27,2022-02-08,ipo_report_listing_day_gain2022.csv,,,,unmatched_name
+AGS Transact Technologies Ltd.,2022-01-19,2022-01-31,ipo_report_listing_day_gain2022.csv,AGS Transact Technologies Limited,AGSTRA,2022-01-31,date_match
+Innova Captab Ltd.,2023-12-21,2023-12-29,ipo_report_listing_day_gain2023.csv,Innova Captab Limited,INNOVACAP,2023-12-29,date_match
+Azad Engineering Ltd.,2023-12-20,2023-12-28,ipo_report_listing_day_gain2023.csv,Azad Engineering Limited,AZAD,2023-12-28,date_match
+RBZ Jewellers Ltd.,2023-12-19,2023-12-27,ipo_report_listing_day_gain2023.csv,RBZ Jewellers Limited,RBZJEWEL,2023-12-27,date_match
+Credo Brands Marketing Ltd.,2023-12-19,2023-12-27,ipo_report_listing_day_gain2023.csv,Credo Brands Marketing Limited,MUFTI,2023-12-27,date_match
+Happy Forgings Ltd.,2023-12-19,2023-12-27,ipo_report_listing_day_gain2023.csv,Happy Forgings Limited,HAPPYFORGE,2023-12-27,date_match
+Muthoot Microfin Ltd.,2023-12-18,2023-12-26,ipo_report_listing_day_gain2023.csv,Muthoot Microfin Limited,MUTHOOTMF,2023-12-26,date_match
+Motisons Jewellers Ltd.,2023-12-18,2023-12-26,ipo_report_listing_day_gain2023.csv,Motisons Jewellers Limited,MOTISONS,2023-12-26,date_match
+Suraj Estate Developers Ltd.,2023-12-18,2023-12-26,ipo_report_listing_day_gain2023.csv,Suraj Estate Developers Limited,SURAJEST,2023-12-26,date_match
+Inox India Ltd.,2023-12-14,2023-12-21,ipo_report_listing_day_gain2023.csv,INOX India Limited,INOXINDIA,2023-12-21,date_match
+India Shelter Finance Corp.Ltd.,2023-12-13,2023-12-20,ipo_report_listing_day_gain2023.csv,,,,unmatched_name
+DOMS Industries Ltd.,2023-12-13,2023-12-20,ipo_report_listing_day_gain2023.csv,DOMS Industries Limited,DOMS,2023-12-20,date_match
+Flair Writing Industries Ltd.,2023-11-22,2023-12-01,ipo_report_listing_day_gain2023.csv,Flair Writing Industries Limited,FLAIR,2023-12-01,date_match
+Tata Technologies Ltd.,2023-11-22,2023-11-30,ipo_report_listing_day_gain2023.csv,Tata Technologies Limited,TATATECH,2023-11-30,date_match
+Gandhar Oil Refinery (India) Ltd.,2023-11-22,2023-11-30,ipo_report_listing_day_gain2023.csv,Gandhar Oil Refinery (India) Limited,GANDHAR,2023-11-30,date_match
+Fedbank Financial Services Ltd.,2023-11-22,2023-11-30,ipo_report_listing_day_gain2023.csv,Fedbank Financial Services Limited,FEDFINA,2023-11-30,date_match
+Indian Renewable Energy Development Agency Ltd.,2023-11-21,2023-11-29,ipo_report_listing_day_gain2023.csv,Indian Renewable Energy Development Agency Limited,IREDA,2023-11-29,date_match
+ASK Automotive Ltd.,2023-11-07,2023-11-15,ipo_report_listing_day_gain2023.csv,ASK Automotive Limited,ASKAUTOLTD,2023-11-15,date_match
+Protean eGov Technologies Ltd.,2023-11-06,2023-11-13,ipo_report_listing_day_gain2023.csv,Protean eGov Technologies Limited,PROTEAN,2025-02-06,date_conflict
+ESAF Small Finance Bank Ltd.,2023-11-03,2023-11-10,ipo_report_listing_day_gain2023.csv,ESAF Small Finance Bank Limited,ESAFSFB,2023-11-10,date_match
+Honasa Consumer Ltd.,2023-10-31,2023-11-07,ipo_report_listing_day_gain2023.csv,Honasa Consumer Limited,HONASA,2023-11-07,date_match
+Cello World Ltd.,2023-10-30,2023-11-06,ipo_report_listing_day_gain2023.csv,Cello World Limited,CELLO,2023-11-06,date_match
+Blue Jet Healthcare Ltd.,2023-10-25,2023-11-01,ipo_report_listing_day_gain2023.csv,Blue Jet Healthcare Limited,BLUEJET,2023-11-01,date_match
+IRM Energy Ltd.,2023-10-18,2023-10-26,ipo_report_listing_day_gain2023.csv,IRM Energy Limited,IRMENERGY,2023-10-26,date_match
+Plaza Wires Ltd.,2023-09-29,2023-10-12,ipo_report_listing_day_gain2023.csv,Plaza Wires Limited,PLAZACABLE,2023-10-12,date_match
+Valiant Laboratories Ltd.,2023-09-27,2023-10-06,ipo_report_listing_day_gain2023.csv,Valiant Laboratories Limited,VALIANTLAB,2023-10-06,date_match
+Updater Services Ltd.,2023-09-25,2023-10-04,ipo_report_listing_day_gain2023.csv,Updater Services Limited,UDS,2023-10-04,date_match
+JSW Infrastructure Ltd.,2023-09-25,2023-10-03,ipo_report_listing_day_gain2023.csv,JSW Infrastructure Limited,JSWINFRA,2023-10-03,date_match
+Manoj Vaibhav Gems 'N' Jewellers Ltd.,2023-09-22,2023-10-03,ipo_report_listing_day_gain2023.csv,Manoj Vaibhav Gems N Jewellers Limited,MVGJL,2023-10-03,date_match
+Yatra Online Ltd.,2023-09-15,2023-09-28,ipo_report_listing_day_gain2023.csv,Yatra Online Limited,YATRA,2023-09-28,date_match
+Sai Silks (Kalamandir) Ltd.,2023-09-20,2023-09-27,ipo_report_listing_day_gain2023.csv,Sai Silks (Kalamandir) Limited,KALAMANDIR,2023-09-27,date_match
+Signatureglobal (India) Ltd.,2023-09-20,2023-09-27,ipo_report_listing_day_gain2023.csv,Signatureglobal (India) Limited,SIGNATURE,2023-09-27,date_match
+SAMHI Hotels Ltd.,2023-09-14,2023-09-22,ipo_report_listing_day_gain2023.csv,Samhi Hotels Limited,SAMHI,2023-09-22,date_match
+Zaggle Prepaid Ocean Services Ltd.,2023-09-14,2023-09-22,ipo_report_listing_day_gain2023.csv,Zaggle Prepaid Ocean Services Limited,ZAGGLE,2023-09-22,date_match
+EMS Ltd.,2023-09-08,2023-09-21,ipo_report_listing_day_gain2023.csv,EMS Limited,EMSLIMITED,2023-09-21,date_match
+R R Kabel Ltd.,2023-09-13,2023-09-20,ipo_report_listing_day_gain2023.csv,R R Kabel Limited,RRKABEL,2023-09-20,date_match
+Jupiter Life Line Hospitals Ltd.,2023-09-06,2023-09-18,ipo_report_listing_day_gain2023.csv,Jupiter Life Line Hospitals Limited,JLHL,2023-09-18,date_match
+Ratnaveer Precision Engineering Ltd.,2023-09-04,2023-09-11,ipo_report_listing_day_gain2023.csv,Ratnaveer Precision Engineering Limited,RATNAVEER,2023-09-11,date_match
+Rishabh Instruments Ltd.,2023-08-30,2023-09-11,ipo_report_listing_day_gain2023.csv,Rishabh Instruments Limited,RISHABH,2023-09-11,date_match
+Vishnu Prakash R.Punglia Ltd.,2023-08-24,2023-09-05,ipo_report_listing_day_gain2023.csv,Vishnu Prakash R Punglia Limited,VPRPL,2023-09-05,date_match
+Aeroflex Industries Ltd.,2023-08-22,2023-08-31,ipo_report_listing_day_gain2023.csv,Aeroflex Industries Limited,AEROFLEX,2023-08-31,date_match
+Pyramid Technoplast Ltd.,2023-08-18,2023-08-29,ipo_report_listing_day_gain2023.csv,Pyramid Technoplast Limited,PYRAMID,2023-08-29,date_match
+TVS Supply Chain Solutions Ltd.,2023-08-10,2023-08-23,ipo_report_listing_day_gain2023.csv,TVS Supply Chain Solutions Limited,TVSSCS,2023-08-23,date_match
+Concord Biotech Ltd.,2023-08-04,2023-08-18,ipo_report_listing_day_gain2023.csv,Concord Biotech Limited,CONCORDBIO,2023-08-18,date_match
+SBFC Finance Ltd.,2023-08-03,2023-08-16,ipo_report_listing_day_gain2023.csv,SBFC Finance Limited,SBFC,2023-08-16,date_match
+Yatharth Hospital & Trauma Care Services Ltd.,2023-07-26,2023-08-07,ipo_report_listing_day_gain2023.csv,Yatharth Hospital & Trauma Care Services Limited,YATHARTH,2023-08-07,date_match
+Netweb Technologies India Ltd.,2023-07-17,2023-07-27,ipo_report_listing_day_gain2023.csv,Netweb Technologies India Limited,NETWEB,2023-07-27,date_match
+Utkarsh Small Finance Bank Ltd.,2023-07-12,2023-07-21,ipo_report_listing_day_gain2023.csv,Utkarsh Small Finance Bank Limited,UTKARSHBNK,2023-07-21,date_match
+Senco Gold Ltd.,2023-07-04,2023-07-14,ipo_report_listing_day_gain2023.csv,Senco Gold Limited,SENCO,2023-07-14,date_match
+Cyient DLM Ltd.,2023-06-27,2023-07-10,ipo_report_listing_day_gain2023.csv,Cyient DLM Limited,CYIENTDLM,2023-07-10,date_match
+ideaForge Technology Ltd.,2023-06-26,2023-07-07,ipo_report_listing_day_gain2023.csv,Ideaforge Technology Limited,IDEAFORGE,2023-07-07,date_match
+HMA Agro Industries Ltd.,2023-06-20,2023-07-04,ipo_report_listing_day_gain2023.csv,HMA Agro Industries Limited,HMAAGRO,2023-07-04,date_match
+IKIO Lighting Ltd.,2023-06-06,2023-06-16,ipo_report_listing_day_gain2023.csv,,,,unmatched_name
+Nexus Select Trust,2023-05-09,2023-05-19,ipo_report_listing_day_gain2023.csv,,,,unmatched_name
+Mankind Pharma Ltd.,2023-04-25,2023-05-09,ipo_report_listing_day_gain2023.csv,Mankind Pharma Limited,MANKIND,2023-05-09,date_match
+Avalon Technologies Ltd.,2023-04-03,2023-04-18,ipo_report_listing_day_gain2023.csv,Avalon Technologies Limited,AVALON,2023-04-18,date_match
+Udayshivakumar Infra Ltd.,2023-03-20,2023-04-03,ipo_report_listing_day_gain2023.csv,Udayshivakumar Infra Limited,USK,2023-04-03,date_match
+Global Surfaces Ltd.,2023-03-13,2023-03-23,ipo_report_listing_day_gain2023.csv,Global Surfaces Limited,GSLSU,2023-03-23,date_match
+Divgi TorqTransfer Systems Ltd.,2023-03-01,2023-03-14,ipo_report_listing_day_gain2023.csv,Divgi Torqtransfer Systems Limited,DIVGIITTS,2023-03-14,date_match
+Sah Polymers Ltd.,2022-12-30,2023-01-12,ipo_report_listing_day_gain2023.csv,,,,unmatched_name
+Radiant Cash Management Services Ltd.,2022-12-23,2023-01-04,ipo_report_listing_day_gain2023.csv,Radiant Cash Management Services Limited,RADIANTCMS,2023-01-04,date_match
+Unimech Aerospace & Manufacturing Ltd.,2024-12-23,2024-12-31,ipo_report_listing_day_gain2024.csv,Unimech Aerospace and Manufacturing Limited,UNIMECH,2024-12-31,date_match
+Ventive Hospitality Ltd.,2024-12-20,2024-12-30,ipo_report_listing_day_gain2024.csv,Ventive Hospitality Limited,VENTIVE,2024-12-30,date_match
+Carraro India Ltd.,2024-12-20,2024-12-30,ipo_report_listing_day_gain2024.csv,Carraro India Limited,CARRARO,2024-12-30,date_match
+Senores Pharmaceuticals Ltd.,2024-12-20,2024-12-30,ipo_report_listing_day_gain2024.csv,Senores Pharmaceuticals Limited,SENORES,2024-12-30,date_match
+Transrail Lighting Ltd.,2024-12-19,2024-12-27,ipo_report_listing_day_gain2024.csv,Transrail Lighting Limited,TRANSRAILL,2024-12-27,date_match
+Concord Enviro Systems Ltd.,2024-12-19,2024-12-27,ipo_report_listing_day_gain2024.csv,Concord Enviro Systems Limited,CEWATER,2024-12-27,date_match
+Sanathan Textiles Ltd.,2024-12-19,2024-12-27,ipo_report_listing_day_gain2024.csv,Sanathan Textiles Limited,SANATHAN,2024-12-27,date_match
+DAM Capital Advisors Ltd.,2024-12-19,2024-12-27,ipo_report_listing_day_gain2024.csv,Dam Capital Advisors Limited,DAMCAPITAL,2024-12-27,date_match
+Mamata Machinery Ltd.,2024-12-19,2024-12-27,ipo_report_listing_day_gain2024.csv,Mamata Machinery Limited,MAMATA,2024-12-27,date_match
+International Gemmological Institute (India) Ltd.,2024-12-13,2024-12-20,ipo_report_listing_day_gain2024.csv,,,,unmatched_name
+Inventurus Knowledge Solutions Ltd.,2024-12-12,2024-12-19,ipo_report_listing_day_gain2024.csv,Inventurus Knowledge Solutions Limited,IKS,2024-12-19,date_match
+Vishal Mega Mart Ltd.,2024-12-11,2024-12-18,ipo_report_listing_day_gain2024.csv,Vishal Mega Mart Limited,VMM,2024-12-18,date_match
+Sai Life Sciences Ltd.,2024-12-11,2024-12-18,ipo_report_listing_day_gain2024.csv,Sai Life Sciences Limited,SAILIFE,2024-12-18,date_match
+One Mobikwik Systems Ltd.,2024-12-11,2024-12-18,ipo_report_listing_day_gain2024.csv,One Mobikwik Systems Limited,MOBIKWIK,2024-12-18,date_match
+Property Share Investment Trust,2024-12-02,2024-12-10,ipo_report_listing_day_gain2024.csv,,,,unmatched_name
+Suraksha Diagnostic Ltd.,2024-11-29,2024-12-06,ipo_report_listing_day_gain2024.csv,Suraksha Diagnostic Limited,SURAKSHA,2024-12-06,date_match
+Enviro Infra Engineers Ltd.,2024-11-22,2024-11-29,ipo_report_listing_day_gain2024.csv,Enviro Infra Engineers Limited,EIEL,2024-11-29,date_match
+NTPC Green Energy Ltd.,2024-11-19,2024-11-27,ipo_report_listing_day_gain2024.csv,NTPC Green Energy Limited,NTPCGREEN,2024-11-27,date_match
+Zinka Logistics Solutions Ltd.,2024-11-13,2024-11-22,ipo_report_listing_day_gain2024.csv,,,,unmatched_name
+Niva Bupa Health Insurance Co.Ltd.,2024-11-07,2024-11-14,ipo_report_listing_day_gain2024.csv,,,,unmatched_name
+Swiggy Ltd.,2024-11-06,2024-11-13,ipo_report_listing_day_gain2024.csv,Swiggy Limited,SWIGGY,2024-11-13,date_match
+ACME Solar Holdings Ltd.,2024-11-06,2024-11-13,ipo_report_listing_day_gain2024.csv,Acme Solar Holdings Limited,ACMESOLAR,2024-11-13,date_match
+Sagility India Ltd.,2024-11-05,2024-11-12,ipo_report_listing_day_gain2024.csv,,,,unmatched_name
+Afcons Infrastructure Ltd.,2024-10-25,2024-11-04,ipo_report_listing_day_gain2024.csv,Afcons Infrastructure Limited,AFCONS,2024-11-04,date_match
+Godavari Biorefineries Ltd.,2024-10-23,2024-10-30,ipo_report_listing_day_gain2024.csv,Godavari Biorefineries Limited,GODAVARIB,2024-10-30,date_match
+Waaree Energies Ltd.,2024-10-21,2024-10-28,ipo_report_listing_day_gain2024.csv,Waaree Energies Limited,WAAREEENER,2024-10-28,date_match
+Deepak Builders & Engineers India Ltd.,2024-10-21,2024-10-28,ipo_report_listing_day_gain2024.csv,Deepak Builders & Engineers India Limited,DBEIL,2024-10-28,date_match
+Hyundai Motor India Ltd.,2024-10-15,2024-10-22,ipo_report_listing_day_gain2024.csv,Hyundai Motor India Limited,HYUNDAI,2024-10-22,date_match
+Garuda Construction & Engineering Ltd.,2024-10-08,2024-10-15,ipo_report_listing_day_gain2024.csv,Garuda Construction and Engineering Limited,GARUDA,2024-10-15,date_match
+Diffusion Engineers Ltd.,2024-09-26,2024-10-04,ipo_report_listing_day_gain2024.csv,Diffusion Engineers Limited,DIFFNKG,2024-10-04,date_match
+KRN Heat Exchanger & Refrigeration Ltd.,2024-09-25,2024-10-03,ipo_report_listing_day_gain2024.csv,KRN Heat Exchanger and Refrigeration Limited,KRN,2024-10-03,date_match
+Manba Finance Ltd.,2024-09-23,2024-09-30,ipo_report_listing_day_gain2024.csv,Manba Finance Limited,MANBA,2024-09-30,date_match
+Western Carriers (India) Ltd.,2024-09-13,2024-09-24,ipo_report_listing_day_gain2024.csv,Western Carriers (India) Limited,WCIL,2024-09-24,date_match
+Arkade Developers Ltd.,2024-09-16,2024-09-24,ipo_report_listing_day_gain2024.csv,Arkade Developers Limited,ARKADE,2024-09-24,date_match
+Northern Arc Capital Ltd.,2024-09-16,2024-09-24,ipo_report_listing_day_gain2024.csv,Northern Arc Capital Limited,NORTHARC,2024-09-24,date_match
+P N Gadgil Jewellers Ltd.,2024-09-10,2024-09-17,ipo_report_listing_day_gain2024.csv,P N Gadgil Jewellers Limited,PNGJL,2024-09-17,date_match
+Bajaj Housing Finance Ltd.,2024-09-09,2024-09-16,ipo_report_listing_day_gain2024.csv,Bajaj Housing Finance Limited,BAJAJHFL,2024-09-16,date_match
+Kross Ltd.,2024-09-09,2024-09-16,ipo_report_listing_day_gain2024.csv,Kross Limited,KROSS,2024-09-16,date_match
+Tolins Tyres Ltd.,2024-09-09,2024-09-16,ipo_report_listing_day_gain2024.csv,Tolins Tyres Limited,TOLINS,2024-09-16,date_match
+Shree Tirupati Balajee Agro Trading Co.Ltd.,2024-09-05,2024-09-12,ipo_report_listing_day_gain2024.csv,,,,unmatched_name
+Gala Precision Engineering Ltd.,2024-09-02,2024-09-09,ipo_report_listing_day_gain2024.csv,Gala Precision Engineering Limited,GALAPREC,2024-09-09,date_match
+Baazar Style Retail Ltd.,2024-08-30,2024-09-06,ipo_report_listing_day_gain2024.csv,Baazar Style Retail Limited,STYLEBAAZA,2024-09-06,date_match
+ECOS (India) Mobility & Hospitality Ltd.,2024-08-28,2024-09-04,ipo_report_listing_day_gain2024.csv,Ecos (India) Mobility & Hospitality Limited,ECOSMOBLTY,2024-09-04,date_match
+Premier Energies Ltd.,2024-08-27,2024-09-03,ipo_report_listing_day_gain2024.csv,Premier Energies Limited,PREMIERENE,2024-09-03,date_match
+Orient Technologies Ltd.,2024-08-21,2024-08-28,ipo_report_listing_day_gain2024.csv,Orient Technologies Limited,ORIENTTECH,2024-08-28,date_match
+Interarch Building Products Ltd.,2024-08-19,2024-08-26,ipo_report_listing_day_gain2024.csv,,,,unmatched_name
+Saraswati Saree Depot Ltd.,2024-08-12,2024-08-20,ipo_report_listing_day_gain2024.csv,Saraswati Saree Depot Limited,SSDL,2024-08-20,date_match
+Unicommerce eSolutions Ltd.,2024-08-06,2024-08-13,ipo_report_listing_day_gain2024.csv,Unicommerce Esolutions Limited,UNIECOM,2024-08-13,date_match
+Brainbees Solutions Ltd.,2024-08-06,2024-08-13,ipo_report_listing_day_gain2024.csv,Brainbees Solutions Limited,FIRSTCRY,2024-08-13,date_match
+Ola Electric Mobility Ltd.,2024-08-02,2024-08-09,ipo_report_listing_day_gain2024.csv,Ola Electric Mobility Limited,OLAELEC,2024-08-09,date_match
+Ceigall India Ltd.,2024-08-01,2024-08-08,ipo_report_listing_day_gain2024.csv,Ceigall India Limited,CEIGALL,2024-08-08,date_match
+Akums Drugs & Pharmaceuticals Ltd.,2024-07-30,2024-08-06,ipo_report_listing_day_gain2024.csv,Akums Drugs and Pharmaceuticals Limited,AKUMS,2024-08-06,date_match
+Sanstar Ltd.,2024-07-19,2024-07-26,ipo_report_listing_day_gain2024.csv,Sanstar Limited,SANSTAR,2024-07-26,date_match
+Emcure Pharmaceuticals Ltd.,2024-07-03,2024-07-10,ipo_report_listing_day_gain2024.csv,Emcure Pharmaceuticals Limited,EMCURE,2024-07-10,date_match
+Bansal Wire Industries Ltd.,2024-07-03,2024-07-10,ipo_report_listing_day_gain2024.csv,Bansal Wire Industries Limited,BANSALWIRE,2024-07-10,date_match
+Vraj Iron & Steel Ltd.,2024-06-26,2024-07-03,ipo_report_listing_day_gain2024.csv,Vraj Iron and Steel Limited,VRAJ,2024-07-03,date_match
+Allied Blenders & Distillers Ltd.,2024-06-25,2024-07-02,ipo_report_listing_day_gain2024.csv,Allied Blenders and Distillers Limited,ABDL,2024-07-02,date_match
+Stanley Lifestyles Ltd.,2024-06-21,2024-06-28,ipo_report_listing_day_gain2024.csv,Stanley Lifestyles Limited,STANLEY,2024-06-28,date_match
+DEE Development Engineers Ltd.,2024-06-19,2024-06-26,ipo_report_listing_day_gain2024.csv,DEE Development Engineers Limited,DEEDEV,2024-06-26,date_match
+Akme Fintrade (India) Ltd.,2024-06-19,2024-06-26,ipo_report_listing_day_gain2024.csv,Akme Fintrade (India) Limited,AFIL,2024-06-26,date_match
+Le Travenues Technology Ltd.,2024-06-10,2024-06-18,ipo_report_listing_day_gain2024.csv,Le Travenues Technology Limited,IXIGO,2024-06-18,date_match
+Kronox Lab Sciences Ltd.,2024-06-03,2024-06-10,ipo_report_listing_day_gain2024.csv,Kronox Lab Sciences Limited,KRONOX,2024-06-10,date_match
+Awfis Space Solutions Ltd.,2024-05-22,2024-05-30,ipo_report_listing_day_gain2024.csv,Awfis Space Solutions Limited,AWFIS,2024-05-30,date_match
+Go Digit General Insurance Ltd.,2024-05-15,2024-05-23,ipo_report_listing_day_gain2024.csv,Go Digit General Insurance Limited,GODIGIT,2024-05-23,date_match
+TBO Tek Ltd.,2024-05-08,2024-05-15,ipo_report_listing_day_gain2024.csv,TBO Tek Limited,TBOTEK,2024-05-15,date_match
+Aadhar Housing Finance Ltd.,2024-05-08,2024-05-15,ipo_report_listing_day_gain2024.csv,Aadhar Housing Finance Limited,AADHARHFC,2024-05-15,date_match
+Indegene Ltd.,2024-05-06,2024-05-13,ipo_report_listing_day_gain2024.csv,Indegene Limited,INDGN,2024-05-13,date_match
+JNK India Ltd.,2024-04-23,2024-04-30,ipo_report_listing_day_gain2024.csv,JNK India Limited,JNKINDIA,2024-04-30,date_match
+Vodafone Idea Ltd.,2024-04-18,2024-04-25,ipo_report_listing_day_gain2024.csv,Vodafone Idea Limited,IDEA,2007-03-09,date_conflict
+Bharti Hexacom Ltd.,2024-04-03,2024-04-12,ipo_report_listing_day_gain2024.csv,Bharti Hexacom Limited,BHARTIHEXA,2024-04-12,date_match
+SRM Contractors Ltd.,2024-03-26,2024-04-03,ipo_report_listing_day_gain2024.csv,SRM Contractors Limited,SRM,2024-04-03,date_match
+Krystal Integrated Services Ltd.,2024-03-14,2024-03-21,ipo_report_listing_day_gain2024.csv,Krystal Integrated Services Limited,KRYSTAL,2024-03-21,date_match
+Popular Vehicles & Services Ltd.,2024-03-12,2024-03-19,ipo_report_listing_day_gain2024.csv,Popular Vehicles and Services Limited,PVSL,2024-03-19,date_match
+Gopal Snacks Ltd.,2024-03-06,2024-03-14,ipo_report_listing_day_gain2024.csv,Gopal Snacks Limited,GOPAL,2024-03-14,date_match
+J.G.Chemicals Ltd.,2024-03-05,2024-03-13,ipo_report_listing_day_gain2024.csv,J.G.Chemicals Limited,JGCHEM,2024-03-13,date_match
+R K SWAMY Ltd.,2024-03-04,2024-03-12,ipo_report_listing_day_gain2024.csv,R K Swamy Limited,RKSWAMY,2024-03-12,date_match
+Bharat Highways InvIT,2024-02-28,2024-03-12,ipo_report_listing_day_gain2024.csv,,,,unmatched_name
+Mukka Proteins Ltd.,2024-02-29,2024-03-07,ipo_report_listing_day_gain2024.csv,Mukka Proteins Limited,MUKKA,2024-03-07,date_match
+Platinum Industries Ltd.,2024-02-27,2024-03-05,ipo_report_listing_day_gain2024.csv,Platinum Industries Limited,PLATIND,2024-03-05,date_match
+Exicom Tele-Systems Ltd.,2024-02-27,2024-03-05,ipo_report_listing_day_gain2024.csv,Exicom Tele-Systems Limited,EXICOM,2024-03-05,date_match
+GPT Healthcare Ltd.,2024-02-22,2024-02-29,ipo_report_listing_day_gain2024.csv,GPT Healthcare Limited,GPTHEALTH,2024-02-29,date_match
+Juniper Hotels Ltd.,2024-02-21,2024-02-28,ipo_report_listing_day_gain2024.csv,Juniper Hotels Limited,JUNIPER,2024-02-28,date_match
+Vibhor Steel Tubes Ltd.,2024-02-13,2024-02-20,ipo_report_listing_day_gain2024.csv,Vibhor Steel Tubes Limited,VSTL,2024-02-20,date_match
+Entero Healthcare Solutions Ltd.,2024-02-09,2024-02-16,ipo_report_listing_day_gain2024.csv,Entero Healthcare Solutions Limited,ENTERO,2024-02-16,date_match
+Rashi Peripherals Ltd.,2024-02-07,2024-02-14,ipo_report_listing_day_gain2024.csv,Rashi Peripherals Limited,RPTECH,2024-02-14,date_match
+Jana Small Finance Bank Ltd.,2024-02-07,2024-02-14,ipo_report_listing_day_gain2024.csv,Jana Small Finance Bank Limited,JSFB,2024-02-14,date_match
+Capital Small Finance Bank Ltd.,2024-02-07,2024-02-14,ipo_report_listing_day_gain2024.csv,Capital Small Finance Bank Limited,CAPITALSFB,2024-02-14,date_match
+Apeejay Surrendra Park Hotels Ltd.,2024-02-05,2024-02-12,ipo_report_listing_day_gain2024.csv,Apeejay Surrendra Park Hotels Limited,PARKHOTELS,2024-02-12,date_match
+BLS E-Services Ltd.,2024-01-30,2024-02-06,ipo_report_listing_day_gain2024.csv,BLS E-Services Limited,BLSE,2024-02-06,date_match
+Nova AgriTech Ltd.,2024-01-23,2024-01-31,ipo_report_listing_day_gain2024.csv,Nova Agritech Limited,NOVAAGRI,2024-01-31,date_match
+EPACK Durable Ltd.,2024-01-19,2024-01-30,ipo_report_listing_day_gain2024.csv,EPACK Durable Limited,EPACK,2024-01-30,date_match
+Medi Assist Healthcare Services Ltd.,2024-01-15,2024-01-23,ipo_report_listing_day_gain2024.csv,Medi Assist Healthcare Services Limited,MEDIASSIST,2024-01-23,date_match
+Jyoti CNC Automation Ltd.,2024-01-09,2024-01-16,ipo_report_listing_day_gain2024.csv,Jyoti CNC Automation Limited,JYOTICNC,2024-01-16,date_match
+Corona Remedies Ltd.,2025-12-08,2025-12-15,ipo_report_listing_day_gain2025.csv,CORONA Remedies Limited,CORONA,2025-12-15,date_match
+Wakefit Innovations Ltd.,2025-12-08,2025-12-15,ipo_report_listing_day_gain2025.csv,Wakefit Innovations Limited,WAKEFIT,2025-12-15,date_match
+Vidya Wires Ltd.,2025-12-03,2025-12-10,ipo_report_listing_day_gain2025.csv,Vidya Wires Limited,VIDYAWIRES,2025-12-10,date_match
+Aequs Ltd.,2025-12-03,2025-12-10,ipo_report_listing_day_gain2025.csv,Aequs Limited,AEQUS,2025-12-10,date_match
+Meesho Ltd.,2025-12-03,2025-12-10,ipo_report_listing_day_gain2025.csv,Meesho Limited,MEESHO,2025-12-10,date_match
+Sudeep Pharma Ltd.,2025-11-21,2025-11-28,ipo_report_listing_day_gain2025.csv,Sudeep Pharma Limited,SUDEEPPHRM,2025-11-28,date_match
+Excelsoft Technologies Ltd.,2025-11-19,2025-11-26,ipo_report_listing_day_gain2025.csv,Excelsoft Technologies Limited,EXCELSOFT,2025-11-26,date_match
+Capillary Technologies India Ltd.,2025-11-14,2025-11-21,ipo_report_listing_day_gain2025.csv,Capillary Technologies India Limited,CAPILLARY,2025-11-21,date_match
+Fujiyama Power Systems Ltd.,2025-11-13,2025-11-20,ipo_report_listing_day_gain2025.csv,Fujiyama Power Systems Limited,UTLSOLAR,2025-11-20,date_match
+Tenneco Clean Air India Ltd.,2025-11-12,2025-11-19,ipo_report_listing_day_gain2025.csv,Tenneco Clean Air India Limited,TENNIND,2025-11-19,date_match
+PhysicsWallah Ltd.,2025-11-11,2025-11-18,ipo_report_listing_day_gain2025.csv,Physicswallah Limited,PWL,2025-11-18,date_match
+Emmvee Photovoltaic Power Ltd.,2025-11-11,2025-11-18,ipo_report_listing_day_gain2025.csv,Emmvee Photovoltaic Power Limited,EMMVEE,2025-11-18,date_match
+Pine Labs Ltd.,2025-11-07,2025-11-14,ipo_report_listing_day_gain2025.csv,Pine Labs Limited,PINELABS,2025-11-14,date_match
+Billionbrains Garage Ventures Ltd.,2025-11-04,2025-11-12,ipo_report_listing_day_gain2025.csv,Billionbrains Garage Ventures Limited,GROWW,2025-11-12,date_match
+Lenskart Solutions Ltd.,2025-10-31,2025-11-10,ipo_report_listing_day_gain2025.csv,Lenskart Solutions Limited,LENSKART,2025-11-10,date_match
+Studds Accessories Ltd.,2025-10-30,2025-11-07,ipo_report_listing_day_gain2025.csv,Studds Accessories Limited,STUDDS,2025-11-07,date_match
+Orkla India Ltd.,2025-10-29,2025-11-06,ipo_report_listing_day_gain2025.csv,Orkla India Limited,ORKLAINDIA,2025-11-06,date_match
+Midwest Ltd.,2025-10-15,2025-10-24,ipo_report_listing_day_gain2025.csv,Midwest Limited,MIDWESTLTD,2025-10-24,date_match
+Canara HSBC Life Insurance Co.Ltd.,2025-10-10,2025-10-17,ipo_report_listing_day_gain2025.csv,,,,unmatched_name
+Rubicon Research Ltd.,2025-10-09,2025-10-16,ipo_report_listing_day_gain2025.csv,Rubicon Research Limited,RUBICON,2025-10-16,date_match
+Canara Robeco Asset Management Co.Ltd.,2025-10-09,2025-10-16,ipo_report_listing_day_gain2025.csv,,,,unmatched_name
+Anantam Highways Trust,2025-10-07,2025-10-16,ipo_report_listing_day_gain2025.csv,,,,unmatched_name
+LG Electronics India Ltd.,2025-10-07,2025-10-14,ipo_report_listing_day_gain2025.csv,LG Electronics India Limited,LGEINDIA,2025-10-14,date_match
+Tata Capital Ltd.,2025-10-06,2025-10-13,ipo_report_listing_day_gain2025.csv,Tata Capital Limited,TATACAP,2025-10-13,date_match
+WeWork India Management Ltd.,2025-10-03,2025-10-10,ipo_report_listing_day_gain2025.csv,WeWork India Management Limited,WEWORK,2025-10-10,date_match
+Advance Agrolife Ltd.,2025-09-30,2025-10-08,ipo_report_listing_day_gain2025.csv,Advance Agrolife Limited,ADVANCE,2025-10-08,date_match
+Om Freight Forwarders Ltd.,2025-09-29,2025-10-08,ipo_report_listing_day_gain2025.csv,Om Freight Forwarders Limited,OMFREIGHT,2025-10-08,date_match
+Glottis Ltd.,2025-09-29,2025-10-07,ipo_report_listing_day_gain2025.csv,Glottis Limited,GLOTTIS,2025-10-07,date_match
+Fabtech Technologies Ltd.,2025-09-29,2025-10-07,ipo_report_listing_day_gain2025.csv,Fabtech Technologies Limited,FABTECH,2025-10-07,date_match
+Pace Digitek Ltd.,2025-09-26,2025-10-06,ipo_report_listing_day_gain2025.csv,Pace Digitek Limited,PACEDIGITK,2025-10-06,date_match
+Trualt Bioenergy Ltd.,2025-09-25,2025-10-03,ipo_report_listing_day_gain2025.csv,TruAlt Bioenergy Limited,TRUALT,2025-10-03,date_match
+Jinkushal Industries Ltd.,2025-09-25,2025-10-03,ipo_report_listing_day_gain2025.csv,Jinkushal Industries Limited,JKIPL,2025-10-03,date_match
+Epack Prefab Technologies Ltd.,2025-09-24,2025-10-01,ipo_report_listing_day_gain2025.csv,EPack Prefab Technologies Limited,EPACKPEB,2025-10-01,date_match
+BMW Ventures Ltd.,2025-09-24,2025-10-01,ipo_report_listing_day_gain2025.csv,BMW Ventures Limited,BMWVENTLTD,2025-10-01,date_match
+Jain Resource Recycling Ltd.,2025-09-24,2025-10-01,ipo_report_listing_day_gain2025.csv,Jain Resource Recycling Limited,JAINREC,2025-10-01,date_match
+Anand Rathi Share & Stock Brokers Ltd.,2025-09-23,2025-09-30,ipo_report_listing_day_gain2025.csv,Anand Rathi Share and Stock Brokers Limited,ARSSBL,2025-09-30,date_match
+Seshaasai Technologies Ltd.,2025-09-23,2025-09-30,ipo_report_listing_day_gain2025.csv,Seshaasai Technologies Limited,STYL,2025-09-30,date_match
+Jaro Institute of Technology Management & Research Ltd.,2025-09-23,2025-09-30,ipo_report_listing_day_gain2025.csv,Jaro Institute of Technology Management and Research Limited,JARO,2025-09-30,date_match
+Solarworld Energy Solutions Ltd.,2025-09-23,2025-09-30,ipo_report_listing_day_gain2025.csv,Solarworld Energy Solutions Limited,SOLARWORLD,2025-09-30,date_match
+Atlanta Electricals Ltd.,2025-09-22,2025-09-29,ipo_report_listing_day_gain2025.csv,Atlanta Electricals Limited,ATLANTAELE,2025-09-29,date_match
+Ganesh Consumer Products Ltd.,2025-09-22,2025-09-29,ipo_report_listing_day_gain2025.csv,Ganesh Consumer Products Limited,GANESHCP,2025-09-29,date_match
+GK Energy Ltd.,2025-09-19,2025-09-26,ipo_report_listing_day_gain2025.csv,GK Energy Limited,GKENERGY,2025-09-26,date_match
+Saatvik Green Energy Ltd.,2025-09-19,2025-09-26,ipo_report_listing_day_gain2025.csv,Saatvik Green Energy Limited,SAATVIKGL,2025-09-26,date_match
+Ivalue Infosolutions Ltd.,2025-09-18,2025-09-25,ipo_report_listing_day_gain2025.csv,Ivalue Infosolutions Limited,IVALUE,2025-09-25,date_match
+VMS TMT Ltd.,2025-09-17,2025-09-24,ipo_report_listing_day_gain2025.csv,VMS TMT Limited,VMSTMT,2025-09-24,date_match
+Euro Pratik Sales Ltd.,2025-09-16,2025-09-23,ipo_report_listing_day_gain2025.csv,Euro Pratik Sales Limited,EUROPRATIK,2025-09-23,date_match
+Shringar House of Mangalsutra Ltd.,2025-09-10,2025-09-17,ipo_report_listing_day_gain2025.csv,Shringar House of Mangalsutra Limited,SHRINGARMS,2025-09-17,date_match
+Dev Accelerator Ltd.,2025-09-10,2025-09-17,ipo_report_listing_day_gain2025.csv,Dev Accelerator Limited,DEVX,2025-09-17,date_match
+Urban Co.Ltd.,2025-09-10,2025-09-17,ipo_report_listing_day_gain2025.csv,,,,unmatched_name
+Amanta Healthcare Ltd.,2025-09-01,2025-09-09,ipo_report_listing_day_gain2025.csv,Amanta Healthcare Limited,AMANTA,2025-09-09,date_match
+Anlon Healthcare Ltd.,2025-08-26,2025-09-03,ipo_report_listing_day_gain2025.csv,Anlon Healthcare Limited,AHCL,2025-09-03,date_match
+Vikran Engineering Ltd.,2025-08-26,2025-09-03,ipo_report_listing_day_gain2025.csv,Vikran Engineering Limited,VIKRAN,2025-09-03,date_match
+Mangal Electrical Industries Ltd.,2025-08-20,2025-08-28,ipo_report_listing_day_gain2025.csv,Mangal Electrical Industries Limited,MEIL,2025-08-28,date_match
+Shreeji Shipping Global Ltd.,2025-08-19,2025-08-26,ipo_report_listing_day_gain2025.csv,Shreeji Shipping Global Limited,SHREEJISPG,2025-08-26,date_match
+Gem Aromatics Ltd.,2025-08-19,2025-08-26,ipo_report_listing_day_gain2025.csv,Gem Aromatics Limited,GEMAROMA,2025-08-26,date_match
+Vikram Solar Ltd.,2025-08-19,2025-08-26,ipo_report_listing_day_gain2025.csv,Vikram Solar Limited,VIKRAMSOLR,2025-08-26,date_match
+Patel Retail Ltd.,2025-08-19,2025-08-26,ipo_report_listing_day_gain2025.csv,Patel Retail Limited,PATELRMART,2025-08-26,date_match
+Regaal Resources Ltd.,2025-08-12,2025-08-20,ipo_report_listing_day_gain2025.csv,Regaal Resources Limited,REGAAL,2025-08-20,date_match
+BlueStone Jewellery & Lifestyle Ltd.,2025-08-11,2025-08-19,ipo_report_listing_day_gain2025.csv,BlueStone Jewellery and Lifestyle Limited,BLUESTONE,2025-08-19,date_match
+Knowledge Realty Trust,2025-08-05,2025-08-18,ipo_report_listing_day_gain2025.csv,,,,unmatched_name
+All Time Plastics Ltd.,2025-08-07,2025-08-14,ipo_report_listing_day_gain2025.csv,All Time Plastics Limited,ALLTIME,2025-08-14,date_match
+JSW Cement Ltd.,2025-08-07,2025-08-14,ipo_report_listing_day_gain2025.csv,JSW Cement Limited,JSWCEMENT,2025-08-14,date_match
+Highway Infrastructure Ltd.,2025-08-05,2025-08-12,ipo_report_listing_day_gain2025.csv,Highway Infrastructure Limited,HILINFRA,2025-08-12,date_match
+Sri Lotus Developers & Realty Ltd.,2025-07-30,2025-08-06,ipo_report_listing_day_gain2025.csv,Sri Lotus Developers and Realty Limited,LOTUSDEV,2025-08-06,date_match
+M&B Engineering Ltd.,2025-07-30,2025-08-06,ipo_report_listing_day_gain2025.csv,M & B Engineering Limited,MBEL,2025-08-06,date_match
+National Securities Depository Ltd.,2025-07-30,2025-08-06,ipo_report_listing_day_gain2025.csv,,,,unmatched_name
+Laxmi India Finance Ltd.,2025-07-29,2025-08-05,ipo_report_listing_day_gain2025.csv,Laxmi India Finance Limited,LAXMIINDIA,2025-08-05,date_match
+Aditya Infotech Ltd.,2025-07-29,2025-08-05,ipo_report_listing_day_gain2025.csv,Aditya Infotech Limited,CPPLUS,2025-08-05,date_match
+Property Share Investment Trust REIT,2025-07-21,2025-08-04,ipo_report_listing_day_gain2025.csv,,,,unmatched_name
+Shanti Gold International Ltd.,2025-07-25,2025-08-01,ipo_report_listing_day_gain2025.csv,Shanti Gold International Limited,SHANTIGOLD,2025-08-01,date_match
+Brigade Hotel Ventures Ltd.,2025-07-24,2025-07-31,ipo_report_listing_day_gain2025.csv,Brigade Hotel Ventures Limited,BRIGHOTEL,2025-07-31,date_match
+Indiqube Spaces Ltd.,2025-07-23,2025-07-30,ipo_report_listing_day_gain2025.csv,Indiqube Spaces Limited,INDIQUBE,2025-07-30,date_match
+GNG Electronics Ltd.,2025-07-23,2025-07-30,ipo_report_listing_day_gain2025.csv,GNG Electronics Limited,EBGNG,2025-07-30,date_match
+Anthem Biosciences Ltd.,2025-07-14,2025-07-21,ipo_report_listing_day_gain2025.csv,Anthem Biosciences Limited,ANTHEM,2025-07-21,date_match
+Smartworks Coworking Spaces Ltd.,2025-07-10,2025-07-17,ipo_report_listing_day_gain2025.csv,Smartworks Coworking Spaces Limited,SMARTWORKS,2025-07-17,date_match
+Travel Food Services Ltd.,2025-07-07,2025-07-14,ipo_report_listing_day_gain2025.csv,Travel Food Services Limited,TRAVELFOOD,2025-07-14,date_match
+Crizac Ltd.,2025-07-02,2025-07-09,ipo_report_listing_day_gain2025.csv,Crizac Limited,CRIZAC,2025-07-09,date_match
+Indogulf Cropsciences Ltd.,2025-06-26,2025-07-03,ipo_report_listing_day_gain2025.csv,Indogulf Cropsciences Limited,IGCL,2025-07-03,date_match
+Sambhv Steel Tubes Ltd.,2025-06-25,2025-07-02,ipo_report_listing_day_gain2025.csv,Sambhv Steel Tubes Limited,SAMBHV,2025-07-02,date_match
+HDB Financial Services Ltd.,2025-06-25,2025-07-02,ipo_report_listing_day_gain2025.csv,HDB Financial Services Limited,HDBFS,2025-07-02,date_match
+Globe Civil Projects Ltd.,2025-06-24,2025-07-01,ipo_report_listing_day_gain2025.csv,Globe Civil Projects Limited,GLOBECIVIL,2025-07-01,date_match
+Ellenbarrie Industrial Gases Ltd.,2025-06-24,2025-07-01,ipo_report_listing_day_gain2025.csv,Ellenbarrie Industrial Gases Limited,ELLEN,2025-07-01,date_match
+Kalpataru Ltd.,2025-06-24,2025-07-01,ipo_report_listing_day_gain2025.csv,Kalpataru Limited,KALPATARU,2025-07-01,date_match
+Arisinfra Solutions Ltd.,2025-06-18,2025-06-25,ipo_report_listing_day_gain2025.csv,Arisinfra Solutions Limited,ARIS,2025-06-25,date_match
+Oswal Pumps Ltd.,2025-06-13,2025-06-20,ipo_report_listing_day_gain2025.csv,Oswal Pumps Limited,OSWALPUMPS,2025-06-20,date_match
+Scoda Tubes Ltd.,2025-05-28,2025-06-04,ipo_report_listing_day_gain2025.csv,Scoda Tubes Limited,SCODATUBES,2025-06-04,date_match
+Prostarm Info Systems Ltd.,2025-05-27,2025-06-03,ipo_report_listing_day_gain2025.csv,Prostarm Info Systems Limited,PROSTARM,2025-06-03,date_match
+Aegis Vopak Terminals Ltd.,2025-05-26,2025-06-02,ipo_report_listing_day_gain2025.csv,Aegis Vopak Terminals Limited,AEGISVOPAK,2025-06-02,date_match
+Schloss Bangalore Ltd.,2025-05-26,2025-06-02,ipo_report_listing_day_gain2025.csv,,,,unmatched_name
+Belrise Industries Ltd.,2025-05-21,2025-05-28,ipo_report_listing_day_gain2025.csv,Belrise Industries Limited,BELRISE,2025-05-28,date_match
+Borana Weaves Ltd.,2025-05-20,2025-05-27,ipo_report_listing_day_gain2025.csv,Borana Weaves Limited,BORANA,2025-05-27,date_match
+Ather Energy Ltd.,2025-04-28,2025-05-06,ipo_report_listing_day_gain2025.csv,Ather Energy Limited,ATHERENERG,2025-05-06,date_match
+Quality Power Electrical Equipments Ltd.,2025-02-14,2025-02-24,ipo_report_listing_day_gain2025.csv,Quality Power Electrical Equipments Limited,QPOWER,2025-02-24,date_match
+Hexaware Technologies Ltd.,2025-02-12,2025-02-19,ipo_report_listing_day_gain2025.csv,Hexaware Technologies Limited,HEXT,2025-02-19,date_match
+Ajax Engineering Ltd.,2025-02-10,2025-02-17,ipo_report_listing_day_gain2025.csv,Ajax Engineering Limited,AJAXENGG,2025-02-17,date_match
+Dr.Agarwal's Health Care Ltd.,2025-01-29,2025-02-04,ipo_report_listing_day_gain2025.csv,Dr. Agarwal's Health Care Limited,AGARWALEYE,2025-02-04,date_match
+Denta Water & Infra Solutions Ltd.,2025-01-22,2025-01-29,ipo_report_listing_day_gain2025.csv,Denta Water and Infra Solutions Limited,DENTA,2025-01-29,date_match
+Stallion India Fluorochemicals Ltd.,2025-01-16,2025-01-23,ipo_report_listing_day_gain2025.csv,Stallion India Fluorochemicals Limited,STALLION,2025-01-23,date_match
+Laxmi Dental Ltd.,2025-01-13,2025-01-20,ipo_report_listing_day_gain2025.csv,Laxmi Dental Limited,LAXMIDENTL,2025-01-20,date_match
+Capital Infra Trust,2025-01-07,2025-01-17,ipo_report_listing_day_gain2025.csv,,,,unmatched_name
+Quadrant Future Tek Ltd.,2025-01-07,2025-01-14,ipo_report_listing_day_gain2025.csv,Quadrant Future Tek Limited,QUADFUTURE,2025-01-14,date_match
+Standard Glass Lining Technology Ltd.,2025-01-06,2025-01-13,ipo_report_listing_day_gain2025.csv,,,,unmatched_name
+Indo Farm Equipment Ltd.,2024-12-31,2025-01-07,ipo_report_listing_day_gain2025.csv,Indo Farm Equipment Limited,INDOFARM,2025-01-07,date_match

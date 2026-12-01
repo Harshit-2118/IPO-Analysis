@@ -24,6 +24,7 @@ STATIC = ["Issue_Price", "Issue_Amount_Cr"]
 DEMAND = ["QIB_Subscription", "NII_Subscription", "RII_Subscription", "Total_Subscription"]
 TARGET = "Listing_Gain_Pct"
 FEATURES = STATIC + DEMAND
+MAX_LISTING_LAG_DAYS = 365
 
 
 def load_data(path):
@@ -38,6 +39,7 @@ def load_data(path):
         data[column] = pd.to_datetime(data[column], errors="coerce")
     valid = data[TARGET].notna() & data["Opening Date"].notna() & data["Listing Date"].notna()
     valid &= data["Opening Date"] <= data["Listing Date"]
+    valid &= (data["Listing Date"] - data["Opening Date"]).dt.days <= MAX_LISTING_LAG_DAYS
     valid &= ~data[FEATURES].lt(0).any(axis=1)
     excluded = int((~valid).sum())
     data = data.loc[valid].drop_duplicates(subset=["Company", "Opening Date", "Listing Date"] + FEATURES + [TARGET])
@@ -97,6 +99,11 @@ def metrics(actual, prediction):
         "r2": r2_score(actual, prediction),
         "direction_accuracy": float(np.mean((np.asarray(actual) > 0) == (np.asarray(prediction) > 0))),
     }
+
+
+def available_validation_predictions(development, cutoff):
+    """Exclude validation outcomes that were not yet known at the test cutoff."""
+    return development.loc[development["Listing Date"] < cutoff].copy()
 
 
 def evaluate(train, test, cutoff, period):
@@ -172,7 +179,9 @@ def main():
         rows.extend(fold_rows)
         development.append(predictions)
     development = pd.concat(development, ignore_index=True)
-    pooled = pd.DataFrame([{"model": name, **metrics(development[TARGET], development[name])}
+    _, _, selection_cutoff = temporal_split(data, 2023, 2024)
+    selection_data = available_validation_predictions(development, selection_cutoff)
+    pooled = pd.DataFrame([{"model": name, **metrics(selection_data[TARGET], selection_data[name])}
                            for name in models()]).sort_values(["mae_pp", "model"])
     selected = pooled.iloc[0]["model"]
     args.output.mkdir(parents=True, exist_ok=True)
@@ -181,6 +190,8 @@ def main():
     development.to_csv(args.output / "development_predictions.csv", index=False)
     selection = {"selected_model": selected, "selection": "lowest pooled 2016-2022 MAE",
                  "candidate_models": list(models()),
+                 "selection_outcomes_before": selection_cutoff.date().isoformat(),
+                 "selection_n": len(selection_data),
                  "input_sha256": hashlib.sha256(args.input.read_bytes()).hexdigest()}
     (args.output / "selection.json").write_text(json.dumps(selection, indent=2), encoding="utf-8")
     print("Development results\n", pooled.to_string(index=False))

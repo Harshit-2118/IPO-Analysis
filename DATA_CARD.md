@@ -27,6 +27,10 @@ The prediction point is after pricing and final subscription publication, before
 
 Each model fits its imputer on training data or uses native missing-value handling. Missing gains, unusable dates and negative feature values exclude a record from modeling. Conflicting company/listing-date records stop the run. The audit exports missingness and date exceptions.
 
+The updated model cohort excludes four date exceptions. In addition to the reversed 20 Microns date, Manaksia, Precision Pipes & Profiles and Barak Valley Cements have opening-to-listing gaps of roughly twelve years. An analyst-defined limit of 365 days flags these three for exclusion. This limit is a study quality rule and does not assert a regulatory deadline. The raw records remain preserved. All supplied listing-gain percentages agree with the issue-price and listing-close calculation within 0.05 percentage points.
+
+The exchange verification now also compares every record using unique normalized company names against the downloaded NSE master. It finds 544 matching dates, 26 date differences and 177 unmatched names. Names are normalized only for punctuation, ampersands and Ltd/Limited suffixes. Ambiguous identities are retained as flags. There are no fuzzy matches or automatic corrections. A current master cannot by itself establish an original IPO date for renamed or relisted securities. [Full name/date audit](docs/audit/nse_name_date_audit.csv).
+
 The experiment models gains for the included sample. Allocation, executable entry prices, costs and portfolio returns are outside the measured outcomes. The 2023–2024 period has been inspected repeatedly and is a retrospective comparison. A newly collected period is needed for prospective validation.
 
 The additional 2025 file contains 103 records dated January 7 through December 15, 2025. It was discovered during the repository-wide CI rebuild and was included in the audit and a separate evaluation with the candidate configurations and selection rule already fixed. Completeness for 2025 is unverified.

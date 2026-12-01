@@ -10,23 +10,23 @@
 
 The chart uses a logarithmic subscription axis and displays records with positive subscription values. The statistical results below use all complete pairs.
 
-## Predictive benchmark
+## Stability across years
 
-An expanding-window evaluation trains on earlier IPOs and validates on each year from 2016–2022. The selected model is fitted once before a 2023–2024 retrospective comparison of 153 IPOs. Every training outcome predates the earliest test IPO opening, and preprocessing is fitted on training data.
+A prequential experiment evaluates 394 IPOs across 2019–2025, refitting parameters annually and updating recent-IPO context only with outcomes listed before each new IPO's opening.
 
-| 2023–2024 comparison | MAE, percentage points |
-| --- | ---: |
-| Historical mean | 25.78 |
-| Forest using issue price and size | 27.01 |
-| Absolute-error boosting with subscription demand | **22.04** |
+| Candidate | Pooled MAE, percentage points | Worst yearly MAE relative to median baseline |
+| --- | ---: | ---: |
+| Historical median | 24.29 | 1.000 |
+| Annual subscription booster | 20.37 | 1.328 |
+| Conservative context-centered Huber blend | 20.86 | **0.931** |
 
-The validation-selected absolute-error booster reduces later-period MAE by **14.5%** relative to the historical mean, with R² of 0.218. Huber regression performs best in the later period, while the booster wins on earlier validation MAE. Paired bootstrap improvement intervals include zero. These results are a retrospective comparison with assumed availability of final subscription statistics before listing.
+The conservative blend has lower MAE than the median baseline in each of the seven evaluated years. In 2025, its MAE is **13.67**, compared with **14.68** for the median and **19.50** for the annual booster. The booster has lower pooled error across years. Worst absolute yearly MAE is 32.80 for the blend and 29.97 for the booster. Both earlier-year selection policies still favor it, so the blend's observed stability remains a research finding.
 
-![Predictive benchmark](docs/predictive/holdout_results.svg)
+![Yearly stability comparison](docs/stability/yearly_stability.svg)
 
-[Read the evaluation design, full comparison and limitations](PREDICTIVE_ANALYSIS.md). [Inspect holdout metrics](docs/predictive/holdout_metrics.csv) and [row-level predictions](docs/predictive/holdout_predictions.csv).
+All evaluated years have been inspected during project development. This is retrospective evidence, with independent future evaluation still required. [Read the stability design, tradeoffs and timing checks](STABILITY_REPORT.md).
 
-A separate 2025 evaluation covers 103 additional IPOs. The selected booster has MAE of **19.24**, while the historical median performs better at **14.68**. This exposes limited stability across periods. The 2025 sample runs through December 15, and its completeness is unverified. [Inspect the additional-year results](docs/predictive/additional_2025_metrics.csv).
+The fixed ten-model benchmark was also rerun after correcting late-December selection timing and excluding four flagged date records. These corrections change its validation winner and supersede the earlier figures. [Inspect the corrected fixed benchmark](PREDICTIVE_ANALYSIS.md).
 
 ## Descriptive findings
 
@@ -41,7 +41,7 @@ These historical associations do not establish causation or strategy returns. Th
 - Summarizes gains by year and subscription level, and creates charts for market trends, investor categories and correlations.
 - Calculates Pearson and Spearman correlations, a reproducible bootstrap interval and yearly correlations.
 
-The raw inputs contain three exact duplicate pairs, which are removed before analysis. Of the 747 remaining records, 27 lack total subscription data. The owner recalls either NSE or BSE as the original provider. Original export details remain unverified. Independent checks against NSE's public securities master confirm three sampled listing dates and flag one inconsistent date. [Read the data card and availability assumptions](DATA_CARD.md).
+The raw inputs contain three exact duplicate pairs, which are removed before analysis. Of the 747 remaining records, 27 lack total subscription data. The owner recalls either NSE or BSE as the original provider. Original export details remain unverified. A unique-name comparison against NSE's current securities master finds 544 matching listing dates, 26 date differences and 177 unmatched names. Four implausible date records are excluded from modeling under documented rules. [Read the data card and availability assumptions](DATA_CARD.md).
 
 ## Reproduce the analysis
 
@@ -56,7 +56,8 @@ python "Correlation Check.py"
 python analysis_summary.py
 python predictive_analysis.py --development-only
 python predictive_analysis.py
-python -m unittest test_predictive_analysis
+python stability_analysis.py
+python -m unittest test_predictive_analysis test_stability_analysis
 ```
 
 The pipeline reads `data/00_raw/ipo_report_listing_day_gainYYYY.csv`. It writes the master CSV and Parquet files to `OUTPUT/` and timestamped reports and charts to `ANALYSIS/`. It overwrites existing master files. The summary script writes yearly correlations to `OUTPUT/correlation_summary.csv`.

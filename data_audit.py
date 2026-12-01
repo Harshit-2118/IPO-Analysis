@@ -24,16 +24,21 @@ def audit():
     opening = pd.to_datetime(master["Opening Date"], errors="coerce")
     listing = pd.to_datetime(master["Listing Date"], errors="coerce")
     bad_dates = opening.isna() | listing.isna() | (opening > listing)
+    long_lag = (listing - opening).dt.days > 365
+    implied_gain = 100 * (master["Listing_Close"] / master["Issue_Price"] - 1)
+    gain_mismatch = (implied_gain - master["Listing_Gain_Pct"]).abs() > .05
     summary = {"source_status": "original provider, download dates and license unverified",
                "raw_rows": sum(row["rows"] for row in rows),
                "raw_exact_duplicate_extras": sum(row["exact_duplicate_extras"] for row in rows),
                "master_rows": len(master), "invalid_date_rows": int(bad_dates.sum()),
+               "listing_lag_over_365_days": int(long_lag.sum()),
+               "gain_formula_mismatches_over_0_05_pp": int(gain_mismatch.sum()),
                "missing_total_subscription": int(master["Total_Subscription"].isna().sum()),
                "missing_listing_gain": int(master["Listing_Gain_Pct"].isna().sum())}
     output = ROOT / "OUTPUT" / "audit"
     output.mkdir(parents=True, exist_ok=True)
     pd.DataFrame(rows).to_csv(output / "raw_manifest.csv", index=False)
-    master.loc[bad_dates, ["Company", "Opening Date", "Listing Date", "Source_File"]].to_csv(
+    master.loc[bad_dates | long_lag, ["Company", "Opening Date", "Listing Date", "Source_File"]].to_csv(
         output / "date_exceptions.csv", index=False)
     (output / "summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
     print(json.dumps(summary, indent=2))
