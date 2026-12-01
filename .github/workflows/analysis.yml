@@ -21,7 +21,8 @@ jobs:
           cache-dependency-path: requirements-analysis.txt
       - run: python -m pip install -r requirements-analysis.txt
       - run: python -m pip check
-      - run: python -m unittest test_predictive_analysis
+      - run: python -m unittest test_predictive_analysis test_stability_analysis
       - run: python ipo_analysis_pipeline.py
       - run: python data_audit.py
       - run: python predictive_analysis.py --development-only
+      - run: python stability_analysis.py
