@@ -34,3 +34,7 @@ The exchange verification now also compares every record using unique normalized
 The experiment models gains for the included sample. Allocation, executable entry prices, costs and portfolio returns are outside the measured outcomes. The 2023–2024 period has been inspected repeatedly and is a retrospective comparison. A newly collected period is needed for prospective validation.
 
 The additional 2025 file contains 103 records dated January 7 through December 15, 2025. It was discovered during the repository-wide CI rebuild and was included in the audit and a separate evaluation with the candidate configurations and selection rule already fixed. Completeness for 2025 is unverified.
+
+## Independently sourced 2026 evaluation
+
+The separate 26-record 2026 cohort has primary allotment-notice URLs, source hashes, reviewed category counts, observed archive timestamps and official listing-day bhavcopies. Publication gates pass at date level for all accepted records; exact first-publication times remain unproven. Two legacy retail checks match after-rejection figures, while the new cohort explicitly uses gross bids. Original legacy export provenance and full feature equivalence remain unresolved. See [the 2026 verification report](EVALUATION_2026.md) for the sample selection, exclusions and measured transfer performance.
