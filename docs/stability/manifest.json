@@ -9,7 +9,7 @@
     "centered_booster",
     "conservative_huber"
   ],
-  "selection": "macro yearly relative MAE using completed years only",
+  "selection": "macro yearly relative MAE using earlier-year outcomes available at cutoff",
   "second_selection_policy": "worst earlier-year relative MAE, then macro relative MAE",
   "context_availability": "outcomes listed strictly before each IPO opening",
   "blend_weight": 0.5,
