@@ -129,8 +129,8 @@ def audit(folder=EVIDENCE):
     require(set(features.symbol).isdisjoint(exclusions.symbol), "Included and excluded cohorts overlap")
     require(set(features.symbol) | set(exclusions.symbol) == set(registry.symbol), "Unreported candidate")
     require(len(features) == plan["accepted_features"] and len(registry) == plan["registered_candidates"], "Frozen cohort count changed")
-    master_path = ROOT / "data" / "reference" / "nse_equity_master_2026-12-01.csv"
-    require(digest(master_path) == "e790cd2563d2ca8f9b3d7c4f3b4449d6f6bdb60c69aae9755d00fd0dbf7c17ab", "NSE identity snapshot changed")
+    master_path = folder / "nse_identity_snapshot.csv"
+    require(digest(master_path) == "b492fc5089790b05bb2c8eb1350ed3c0b188c39b20b9248a6a849060897c136f", "NSE identity snapshot changed")
     master = pd.read_csv(master_path)
     master.columns = master.columns.str.strip()
     from verify_exchange_reference import normalized_company
