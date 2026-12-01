@@ -258,7 +258,8 @@ def analyze_ipo_performance(df):
     
     df['Subscription_Bucket'] = pd.cut(df['Total_Subscription'], 
                                        bins=[0, 1, 3, 10, 50, 100, 1000, float('inf')],
-                                       labels=['<1x', '1-3x', '3-10x', '10-50x', '50-100x', '100-1000x', '>1000x'])
+                                       right=False,
+                                       labels=['0-<1x', '1-<3x', '3-<10x', '10-<50x', '50-<100x', '100-<1000x', '1000x+'])
     
     bucket_stats = df.groupby('Subscription_Bucket', observed=False).agg(
         Count=('Company', 'count'),
@@ -482,8 +483,9 @@ if __name__ == "__main__":
                                     'QIB_Subscription', 'NII_Subscription', 
                                     'RII_Subscription']].corr()['Listing_Gain_Pct']
             
-            strongest_pos = gain_corr.drop('Listing_Gain_Pct').nlargest(1)
-            strongest_neg = gain_corr.drop('Listing_Gain_Pct').nsmallest(1)
+            predictor_corr = gain_corr.drop('Listing_Gain_Pct').dropna()
+            strongest_pos = predictor_corr[predictor_corr > 0].nlargest(1)
+            strongest_neg = predictor_corr[predictor_corr < 0].nsmallest(1)
             
             for metric, value in strongest_pos.items():
                 f.write(f"• Strongest positive correlation: {metric} = {value:.3f}\n")
