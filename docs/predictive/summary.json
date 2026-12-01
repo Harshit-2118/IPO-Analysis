@@ -1,0 +1,21 @@
+{
+  "selected_model": "subscription_forest",
+  "selection": "lowest pooled 2016-2022 MAE",
+  "excluded_invalid_rows": 1,
+  "eligible_rows": 643,
+  "input_sha256": "08ba847a02f1aa3b8832121c144cd27a4a5c233004f86dea43be23386751a0fc",
+  "scikit_learn_version": "1.7.2",
+  "holdout": "2023-2024, fitted once using only earlier available outcomes",
+  "selected_holdout": {
+    "period": "2023-2024 holdout",
+    "model": "subscription_forest",
+    "train_n": 486,
+    "train_last_listing": "2022-12-22",
+    "test_first_opening": "2022-12-23",
+    "n": 153,
+    "mae_pp": 23.261135528224926,
+    "rmse_pp": 34.11987871734731,
+    "r2": 0.16160719317459038,
+    "direction_accuracy": 0.8366013071895425
+  }
+}
