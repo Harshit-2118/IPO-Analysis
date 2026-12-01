@@ -1,0 +1,26 @@
+{
+  "checked_date": "2026-12-01",
+  "legacy_origin_status": "unverified original export, collection filters and terms",
+  "price_spot_checks": 6,
+  "price_matches": 6,
+  "legacy_retail_definition_spot_checks": 2,
+  "legacy_retail_matches_after_rejections": 2,
+  "conclusion": "Price semantics corroborated for two issuers; gross subscription contract differs from legacy retail in both checks; complete six-feature legacy mapping remains unverified",
+  "hyundai_archive_metadata": {
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0V6F01027_21OCT2024.pdf",
+    "last_modified": "Mon, 21 Oct 2024 13:40:04 GMT",
+    "etag": "W/\"535976-1729518004000\""
+  },
+  "nse_master_url": "https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv",
+  "nse_master_sha256": "e790cd2563d2ca8f9b3d7c4f3b4449d6f6bdb60c69aae9755d00fd0dbf7c17ab",
+  "2026_identity_listing_matches": 26,
+  "gross_offer_amount_tolerance": "2 percent, permits employee discounts and small share-reservation adjustments; not a proof of identical feature semantics",
+  "special_cases": {
+    "CMPDI": "Combined newspaper PDF also contains RSL; opening scoped to CMPDI March 20 before outcome extraction",
+    "FRACTAL": "Gross counts reconstructed from net table plus anchor paragraph; original reserved shares sum to 31,557,305 versus headline 31,523,948. Difference 33,357 shares retained explicitly.",
+    "SEDEMAC": "Anchor counts added from separate paragraph",
+    "SAIPARENT": "Anchor counts added from separate paragraph",
+    "SRTL": "Rejected contradictory printed ratios and counts",
+    "PNGSREVA": "Attempted primary document URL unavailable; no reviewed summary table"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "design": {
+    "frozen_before_2026_outcome_collection": true,
+    "model_source_commit": "7958a9463979d0f6d7e6c11b553920e045601bc8",
+    "primary_candidate": "conservative_huber",
+    "comparators": [
+      "historical_median",
+      "annual_booster"
+    ],
+    "context_window": 30,
+    "blend_weight": 0.5,
+    "training_years": "2006-2025",
+    "evaluation_year": 2026,
+    "listing_cutoff": "2026-11-30",
+    "inclusion": "Mainboard ordinary equity with pre-listing primary allotment document and identifiable official listing-day price",
+    "exclusions": [
+      "SME",
+      "REIT",
+      "InvIT",
+      "follow-on offer",
+      "missing primary features",
+      "publication date on or after listing without earlier evidence"
+    ],
+    "selection": "document availability cohort, no outcome-based selection or hyperparameter revisions",
+    "scope": "historical 2026 evaluation collected after listings, not live forecasts",
+    "legacy_provenance": "retain provisional attribution until original exports can be traced",
+    "registered_candidates": 28,
+    "accepted_features": 26,
+    "feature_definition": "gross pre-rejection bids; QIB includes anchors; NII pooled by original reserved share counts; total includes reservations",
+    "qib_ex_anchor_sensitivity": "repeat frozen comparisons changing QIB definition only; do not select on results",
+    "context_policy": "legacy history plus eligible cohort outcomes strictly before each opening; no other 2026 IPOs in context",
+    "training_policy": "fit once using legacy listings before earliest cohort opening; no 2026 labels for fitting",
+    "publication_evidence": "official archive filename and Last-Modified observed after event; supports date-level timing, does not certify first-ever publication",
+    "feature_extraction": "pdfplumber tables and pypdf text with numeric reconciliation and rendered-table visual review",
+    "cohort_complete": false,
+    "sample_bias": "first 20 NSE identities in secondary discovery list plus 8 later primary documents; excludes missing or contradictory evidence; no full-year/population claim",
+    "source_discovery": "https://github.com/bebhuvan/ipo-performance-verification; identity discovery only, not ground truth for features or prices",
+    "training_n": 743,
+    "model_code_sha256_lf": {
+      "predictive_analysis.py": "63948bea2986d24f8b6412afe441342a170d362a8c7824dcec67c437b6263f14",
+      "stability_analysis.py": "b4d0450abc13d477c520a78eded806262f58b5ced5e3a50c2c9d3eab1693c12b"
+    },
+    "training_sha256_canonical": "b24424f61a713199e00a340a693ed696a5b6199f03c37b8185187cecd804498b",
+    "feature_artifact_sha256": {
+      "features.csv": "43ac51e4cbab8072224faefe5f4d5a0d853fd7dfa0bc41767db81a83780a9e35",
+      "subscription_counts.csv": "632f17970a645f9cd3f9c15b59e0f140c57ae56fe0815aaac844f70950b8bb46",
+      "exclusions.csv": "659feeaf56241c41f6d4f7b086b15824927c840ab068fe980afd9dd779409d42",
+      "candidate_registry.json": "297b2d26371cda76df9d0b36170e5448a64da9c45e3bf53d654a29a1bb291f18",
+      "publication_metadata.json": "b63767cafa6d0ec0b478bec37d2bcfacff7e9963f16b1cfebea4f4066bdc37b7"
+    },
+    "feature_review_correction_before_prices": "CMPDI PDF also includes an unrelated RSL notice. Opening date scoped to CMPDI notice and corrected from March 9 to March 20 before price extraction."
+  },
+  "outcomes": {
+    "feature_freeze_commit": "c11a0457888c72a028e28b855fa2c690f4ccca5b",
+    "extraction_completed_utc": "2026-12-01T12:09:47.677635+00:00",
+    "sha256": {
+      "outcomes.csv": "27058b99f76c03715000fdf7fb4991207290a1f5b9fa157381cbb6202ac3664e",
+      "price_sources.json": "01b0643c96659949a693e09ba50be058489a990e5c84fb2b75c2354d76ec3db8",
+      "price_exclusions.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  },
+  "training_n": 743,
+  "training_last_listing": "2025-12-15",
+  "first_opening": "2026-01-09",
+  "legacy_excluded_dates": 4,
+  "evaluation_n": 26,
+  "listing_date_clusters": 21,
+  "feature_publication_gate": "opening < archive Last-Modified <= end-of-publication-day < listing midnight",
+  "bootstrap": "5000 paired listing-date cluster resamples; seed 42; does not eliminate cohort selection bias",
+  "fit_policy": "same legacy-only training set for both feature-definition scenarios; no 2026 fit or selection"
+}

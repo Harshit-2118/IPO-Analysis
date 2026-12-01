@@ -28,6 +28,12 @@ All evaluated years have been inspected during project development. This is retr
 
 The fixed ten-model benchmark was also rerun after correcting late-December selection timing and excluding four flagged date records. These corrections change its validation winner and supersede the earlier figures. [Inspect the corrected fixed benchmark](PREDICTIVE_ANALYSIS.md).
 
+## Independent 2026 source evaluation
+
+A frozen-model evaluation on **26 IPOs** from January?November 2026 uses official NSE allotment notices and listing-day archives. The conservative blend achieves **13.01 pp MAE**, compared with **16.81** for the historical median and **11.01** for the booster. The cohort contains 21 listing-date clusters and has substantial coverage gaps. No 2026 labels enter model fitting or tuning.
+
+Every accepted record passes identity, share-count, price-reference and pre-listing archive-metadata checks. Legacy subscription definitions remain partly unresolved, and observed archive modification dates cannot certify exact first publication. [Read the source evidence, coverage, sensitivity results and reproduction steps](EVALUATION_2026.md).
+
 ## Descriptive findings
 
 Among 720 IPOs with both total subscription and listing gain available, the Pearson correlation is **0.596** and the Spearman rank correlation is **0.659**. A 2,000-resample IPO-level bootstrap gives a 95% interval of **0.518–0.673** for Pearson's coefficient. The average listing gain across all 747 records is 19.59%, compared with a median of 8.71%.
@@ -57,7 +63,9 @@ python analysis_summary.py
 python predictive_analysis.py --development-only
 python predictive_analysis.py
 python stability_analysis.py
-python -m unittest test_predictive_analysis test_stability_analysis
+python verify_2026_sources.py
+python evaluate_2026.py
+python -m unittest test_predictive_analysis test_stability_analysis test_2026_evaluation
 ```
 
 The pipeline reads `data/00_raw/ipo_report_listing_day_gainYYYY.csv`. It writes the master CSV and Parquet files to `OUTPUT/` and timestamped reports and charts to `ANALYSIS/`. It overwrites existing master files. The summary script writes yearly correlations to `OUTPUT/correlation_summary.csv`.
