@@ -4,6 +4,8 @@
   "raw_exact_duplicate_extras": 3,
   "master_rows": 747,
   "invalid_date_rows": 1,
+  "listing_lag_over_365_days": 3,
+  "gain_formula_mismatches_over_0_05_pp": 0,
   "missing_total_subscription": 27,
   "missing_listing_gain": 0
 }
