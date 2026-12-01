@@ -1,0 +1,8 @@
+year,selected_model,minimax_model,selection_last_listing,selection_n,selection_last_year,train_last_listing,test_first_opening,train_n
+2019,annual_booster,annual_booster,2018-10-10,89,2018,2018-10-10,2019-01-23,349
+2020,annual_booster,annual_booster,2019-12-30,106,2019,2019-12-30,2020-03-02,366
+2021,annual_booster,annual_booster,2020-12-14,121,2020,2020-12-14,2020-12-21,381
+2022,annual_booster,annual_booster,2021-12-31,188,2021,2021-12-31,2022-01-19,448
+2023,annual_booster,annual_booster,2022-12-22,223,2022,2022-12-22,2022-12-23,483
+2024,annual_booster,annual_booster,2023-12-29,287,2023,2023-12-29,2024-01-09,547
+2025,annual_booster,annual_booster,2024-12-30,379,2024,2024-12-30,2024-12-31,639
