@@ -1,5 +1,5 @@
 {
-  "selected_model": "subscription_forest",
+  "selected_model": "subscription_boost_absolute",
   "selection": "lowest pooled 2016-2022 MAE",
   "excluded_invalid_rows": 1,
   "eligible_rows": 643,
@@ -8,14 +8,14 @@
   "holdout": "2023-2024, fitted once using only earlier available outcomes",
   "selected_holdout": {
     "period": "2023-2024 holdout",
-    "model": "subscription_forest",
+    "model": "subscription_boost_absolute",
     "train_n": 486,
     "train_last_listing": "2022-12-22",
     "test_first_opening": "2022-12-23",
     "n": 153,
-    "mae_pp": 23.261135528224926,
-    "rmse_pp": 34.11987871734731,
-    "r2": 0.16160719317459038,
-    "direction_accuracy": 0.8366013071895425
+    "mae_pp": 22.043735245825896,
+    "rmse_pp": 32.95035513789231,
+    "r2": 0.21809716900650822,
+    "direction_accuracy": 0.8300653594771242
   }
 }
