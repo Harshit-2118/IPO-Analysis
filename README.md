@@ -20,7 +20,7 @@ A prequential experiment evaluates 394 IPOs across 2019–2025, refitting parame
 | Annual subscription booster | 20.37 | 1.328 |
 | Conservative context-centered Huber blend | 20.86 | **0.931** |
 
-The conservative blend has lower MAE than the median baseline in each of the seven evaluated years. In 2025, its MAE is **13.67**, compared with **14.68** for the median and **19.50** for the annual booster. The booster has lower pooled error across years. Both earlier-year selection policies still favor it, so the blend's observed stability remains a research finding.
+The conservative blend has lower MAE than the median baseline in each of the seven evaluated years. In 2025, its MAE is **13.67**, compared with **14.68** for the median and **19.50** for the annual booster. The booster has lower pooled error across years. Worst absolute yearly MAE is 32.80 for the blend and 29.97 for the booster. Both earlier-year selection policies still favor it, so the blend's observed stability remains a research finding.
 
 ![Yearly stability comparison](docs/stability/yearly_stability.svg)
 
