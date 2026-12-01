@@ -163,8 +163,8 @@ def main():
                         help="Save validation results and selection without evaluating 2023-2024")
     args = parser.parse_args()
     data, excluded = load_data(args.input)
-    if data["Listing Date"].dt.year.max() > 2024:
-        raise ValueError("This fixed evaluation design covers data through 2024. Define a new holdout for newer data.")
+    if data["Listing Date"].dt.year.max() > 2025:
+        raise ValueError("This fixed evaluation design covers data through 2025. Define a new evaluation for newer data.")
     rows, development = [], []
     for year in range(2016, 2023):
         train, test, cutoff = temporal_split(data, year, year)
@@ -194,12 +194,22 @@ def main():
     final = pd.DataFrame(final_rows)
     final.to_csv(args.output / "holdout_metrics.csv", index=False)
     final_predictions.to_csv(args.output / "holdout_predictions.csv", index=False)
+    additional_summary = None
+    if (data["Listing Date"].dt.year == 2025).any():
+        future_train, future_test, future_cutoff = temporal_split(data, 2025, 2025)
+        future_rows, future_predictions = evaluate(future_train, future_test, future_cutoff, "2025 additional evaluation")
+        future_metrics = pd.DataFrame(future_rows)
+        future_metrics.to_csv(args.output / "additional_2025_metrics.csv", index=False)
+        additional_summary = future_metrics.loc[future_metrics.model == selected].to_dict(orient="records")[0]
+        future_predictions.to_csv(args.output / "additional_2025_predictions.csv", index=False)
+        print("\nAdditional 2025 evaluation\n", future_metrics.to_string(index=False))
     plot_results(final, final_predictions, selected, args.output)
     error_diagnostics(final_predictions, selected, args.output)
     summary = {"selected_model": selected, "selection": "lowest pooled 2016-2022 MAE",
                "excluded_invalid_rows": excluded, "eligible_rows": len(data),
                "input_sha256": hashlib.sha256(args.input.read_bytes()).hexdigest(),
                "scikit_learn_version": sklearn.__version__,
+               "additional_2025_selected": additional_summary,
                "holdout": "2023-2024, fitted once using only earlier available outcomes",
                "selected_holdout": final.loc[final.model == selected].to_dict(orient="records")[0]}
     (args.output / "summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
