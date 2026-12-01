@@ -55,8 +55,23 @@ python predictive_analysis.py
 python -m unittest test_predictive_analysis
 ```
 
-The legacy text entry point delegates to the Python pipeline. The predictive script accepts --input and --output. It saves metrics, predictions, selection, input SHA-256, package version, plots, year-specific metrics and paired error comparisons. Outputs are overwritten. The fixed design rejects data beyond 2024.
+The legacy text entry point delegates to the Python pipeline. The predictive script accepts --input and --output. It saves metrics, predictions, selection, input SHA-256, package version, plots, year-specific metrics and paired error comparisons. Outputs are overwritten. The fixed design rejects data beyond 2025.
 
 A fresh isolated Python 3.11 environment installed the pinned analysis requirements, passed pip check, rebuilt the dataset and completed the analysis and tests. Four checks cover chronological isolation, target independence, impossible dates and conflicting duplicate records. The GitHub workflow installs dependencies, runs the tests, rebuilds and audits data, and evaluates development folds.
 
 [Data provenance and feature availability](DATA_CARD.md) · [Metrics](docs/predictive/holdout_metrics.csv) · [Paired comparisons](docs/predictive/paired_error_comparisons.csv)
+
+## Additional 2025 evaluation
+
+The repository-wide CI rebuild revealed a 2025 input absent from the earlier local dataset. With candidate configurations and the selection rule fixed, the selected algorithm was refitted on 642 IPOs whose outcomes preceded December 31, 2024, the earliest opening in the 2025 sample. The 103 listings run from January 7 through December 15, 2025.
+
+| Model | 2025 MAE | 2025 RMSE | 2025 R² |
+| --- | ---: | ---: | ---: |
+| Historical mean | 19.47 | 22.51 | -0.387 |
+| Historical median | **14.68** | **19.13** | **-0.002** |
+| Earlier subscription forest | 21.56 | 28.85 | -1.279 |
+| Validation-selected booster | 19.24 | 26.23 | -0.884 |
+
+The selected booster underperforms the historical median in this additional period. Its negative R² and higher errors on large misses show that the earlier improvement does not transfer reliably to this sample. The historical median is the strongest 2025 comparator among the fixed candidates. The algorithm selection is retained and no configurations are revised after this result.
+
+[All 2025 model metrics](docs/predictive/additional_2025_metrics.csv) · [2025 row-level predictions](docs/predictive/additional_2025_predictions.csv)
