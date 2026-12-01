@@ -24,18 +24,20 @@ Candidate predictions begin in 2016. The outer comparison spans 2019–2025 and 
 
 Relative MAE below one beats the historical median for that year. The worst relative MAE measures the largest yearly ratio. Pooled MAE weights IPOs equally, while macro relative MAE weights years equally.
 
-| Candidate or policy | Pooled MAE | Mean yearly relative MAE | Worst yearly relative MAE |
-| --- | --- | --- | --- |
-| historical_median | 24.293 | 1.000 | 1.000 |
-| annual_booster | 20.374 | 0.811 | 1.328 |
-| recent_median | 24.261 | 1.012 | 1.100 |
-| centered_huber | 21.377 | 0.842 | 1.162 |
-| centered_booster | 22.367 | 0.872 | 1.322 |
-| conservative_huber | 20.856 | 0.848 | 0.931 |
-| walk_forward_selection | 20.374 | 0.811 | 1.328 |
-| walk_forward_minimax | 20.374 | 0.811 | 1.328 |
+| Candidate or policy | Pooled MAE | Mean yearly relative MAE | Worst yearly relative MAE | Worst absolute yearly MAE |
+| --- | --- | --- | --- | --- |
+| historical_median | 24.293 | 1.000 | 1.000 | 41.442 |
+| annual_booster | 20.374 | 0.811 | 1.328 | 29.973 |
+| recent_median | 24.261 | 1.012 | 1.100 | 40.743 |
+| centered_huber | 21.377 | 0.842 | 1.162 | 28.233 |
+| centered_booster | 22.367 | 0.872 | 1.322 | 27.565 |
+| conservative_huber | 20.856 | 0.848 | 0.931 | 32.796 |
+| walk_forward_selection | 20.374 | 0.811 | 1.328 | 29.973 |
+| walk_forward_minimax | 20.374 | 0.811 | 1.328 | 29.973 |
 
 The conservative blend has lower error than the median baseline in all seven evaluated years. Its worst relative MAE is 0.931, compared with 1.328 for the annual booster. The booster has lower pooled MAE, and both chronological selection policies choose it in every outer year. The blend's observed stability is a candidate result, not a choice independently validated for deployment.
+
+Worst absolute yearly MAE is 32.796 for the blend and 29.973 for the booster. The blend improves consistency relative to the yearly baseline while retaining substantial absolute error in high-gain years.
 
 | Year | Candidate | IPOs | MAE | Relative MAE |
 | --- | --- | --- | --- | --- |
