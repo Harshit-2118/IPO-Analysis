@@ -8,8 +8,8 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 
 # ==================== CONFIGURATION ====================
-BASE_PATH = r"C:\Users\91822\OneDrive\Desktop\Weird Researches\IPO Subscription Rate & Listing Day Gains Correlation"
-DATA_FOLDER = os.path.join(BASE_PATH, "DATA")
+BASE_PATH = os.path.dirname(os.path.abspath(__file__))
+DATA_FOLDER = os.path.join(BASE_PATH, "data", "00_raw")
 OUTPUT_FOLDER = os.path.join(BASE_PATH, "OUTPUT")
 ANALYSIS_FOLDER = os.path.join(BASE_PATH, "ANALYSIS")
 
@@ -57,6 +57,13 @@ def clean_ipo_data(filepath):
         }
         df.rename(columns={k: v for k, v in column_standardization.items() if k in df.columns}, inplace=True)
         
+        required = ['Company', 'Listing Date', 'Issue_Price', 'Issue_Amount_Cr', 'Listing_Open',
+                    'Listing_Close', 'Listing_Gain_Pct', 'QIB_Subscription',
+                    'NII_Subscription', 'RII_Subscription', 'Total_Subscription']
+        missing = [col for col in required if col not in df.columns]
+        if missing:
+            raise ValueError(f"Missing required columns: {', '.join(missing)}")
+
         # Clean and convert numeric columns
         numeric_cols = ['Issue_Price', 'Issue_Amount_Cr', 'Listing_Open', 'Listing_Close', 
                        'Listing_Gain_Pct', 'QIB_Subscription', 'NII_Subscription', 
@@ -65,7 +72,12 @@ def clean_ipo_data(filepath):
         for col in numeric_cols:
             if col in df.columns:
                 # Remove commas, convert to float
-                df[col] = pd.to_numeric(df[col].astype(str).str.replace(',', ''), errors='coerce')
+                original = df[col].astype('string').str.strip().str.replace(',', '', regex=False)
+                converted = pd.to_numeric(original, errors='coerce')
+                invalid = original.notna() & original.ne('') & converted.isna()
+                if invalid.any():
+                    print(f"\n   {col}: {invalid.sum()} unrecognized values converted to missing")
+                df[col] = converted
         
         # Convert date columns with multiple format support
         date_columns = [col for col in df.columns if 'Date' in col]
@@ -81,13 +93,12 @@ def clean_ipo_data(filepath):
             df['Days_to_Listing'] = (df['Listing Date'] - df['Opening Date']).dt.days
         
         if 'Listing_Open' in df.columns and 'Listing_Close' in df.columns:
-            df['Listing_Day_Volatility'] = (abs(df['Listing_Open'] - df['Listing_Close']) / df['Listing_Open']) * 100
+            df['Listing_Day_Volatility'] = (abs(df['Listing_Open'] - df['Listing_Close']) / df['Listing_Open'].replace(0, np.nan)) * 100
         
         return df
         
     except Exception as e:
-        print(f"   Error processing {os.path.basename(filepath)}: {str(e)[:100]}")
-        return None
+        raise ValueError(f"Error processing {os.path.basename(filepath)}: {e}") from e
 
 # ==================== MAIN PIPELINE ====================
 def build_ipo_database():
@@ -98,8 +109,7 @@ def build_ipo_database():
     files = glob.glob(os.path.join(DATA_FOLDER, "ipo_report_listing_day_gain*.csv"))
     
     if not files:
-        print(f"❌ No files found in {DATA_FOLDER}")
-        return None
+        raise FileNotFoundError(f"No input files found in {DATA_FOLDER}")
     
     print(f"📥 Found {len(files)} files:")
     
@@ -127,6 +137,14 @@ def build_ipo_database():
     # Combine all data
     master_df = pd.concat(all_data, ignore_index=True, sort=False)
     
+    exact_duplicates = master_df.duplicated()
+    print(f"Exact duplicate rows removed: {exact_duplicates.sum()}")
+    master_df = master_df.loc[~exact_duplicates].copy()
+    duplicates = master_df.duplicated(subset=['Company', 'Listing Date'], keep=False)
+    print(f"Potential duplicate company/listing-date rows: {duplicates.sum()}")
+    print(f"Missing listing gains: {master_df['Listing_Gain_Pct'].isna().sum()}")
+    print(f"Missing subscriptions: {master_df['Total_Subscription'].isna().sum()}")
+
     # Order columns logically
     primary_cols = ['Data_Year', 'Company', 'Opening Date', 'Listing Date', 
                     'Issue_Price', 'Issue_Amount_Cr', 'Listing_Open', 'Listing_Close', 
@@ -177,12 +195,13 @@ def analyze_ipo_performance(df):
         'Value': [len(df), df['Data_Year'].nunique(), 
                  f"{df['Listing_Gain_Pct'].mean():.2f}%",
                  f"{df['Listing_Gain_Pct'].median():.2f}%",
-                 f"{(df['Listing_Gain_Pct'] > 0).mean()*100:.1f}%",
+                 f"{(df['Listing_Gain_Pct'].dropna() > 0).mean()*100:.1f}%",
                  f"{df['Total_Subscription'].mean():.1f}x",
                  f"{df['Listing_Gain_Pct'].max():.1f}%",
                  f"{df['Listing_Gain_Pct'].min():.1f}%"]
     })
     print(basic_stats.to_string(index=False))
+    print(f"Known listing gains: {df['Listing_Gain_Pct'].notna().sum()} of {len(df)}")
     
     # 2. Yearly Performance Analysis
     print("\n2️⃣ YEARLY PERFORMANCE METRICS")
@@ -192,7 +211,7 @@ def analyze_ipo_performance(df):
         IPO_Count=('Company', 'count'),
         Avg_Gain=('Listing_Gain_Pct', 'mean'),
         Median_Gain=('Listing_Gain_Pct', 'median'),
-        Win_Rate=('Listing_Gain_Pct', lambda x: (x > 0).mean() * 100),
+        Win_Rate=('Listing_Gain_Pct', lambda x: (x.dropna() > 0).mean() * 100),
         Avg_Subscription=('Total_Subscription', 'mean'),
         Total_Raised_Cr=('Issue_Amount_Cr', 'sum'),
         Volatility=('Listing_Gain_Pct', 'std')
@@ -241,10 +260,10 @@ def analyze_ipo_performance(df):
                                        bins=[0, 1, 3, 10, 50, 100, 1000, float('inf')],
                                        labels=['<1x', '1-3x', '3-10x', '10-50x', '50-100x', '100-1000x', '>1000x'])
     
-    bucket_stats = df.groupby('Subscription_Bucket').agg(
+    bucket_stats = df.groupby('Subscription_Bucket', observed=False).agg(
         Count=('Company', 'count'),
         Avg_Gain=('Listing_Gain_Pct', 'mean'),
-        Win_Rate=('Listing_Gain_Pct', lambda x: (x > 0).mean() * 100),
+        Win_Rate=('Listing_Gain_Pct', lambda x: (x.dropna() > 0).mean() * 100),
         Median_Gain=('Listing_Gain_Pct', 'median')
     ).round(2)
     
@@ -445,14 +464,14 @@ if __name__ == "__main__":
         
         # Step 5: Save analysis report
         report_path = os.path.join(analysis_results['run_folder'], "analysis_report.txt")
-        with open(report_path, 'w') as f:
+        with open(report_path, 'w', encoding='utf-8') as f:
             f.write("INDIAN IPO ANALYSIS REPORT\n")
             f.write("="*50 + "\n\n")
             f.write(f"Analysis Date: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}\n")
             f.write(f"Total IPOs Analyzed: {len(master_data)}\n")
             f.write(f"Time Period: {master_data['Data_Year'].min()} - {master_data['Data_Year'].max()}\n")
             f.write(f"Average Listing Gain: {master_data['Listing_Gain_Pct'].mean():.2f}%\n")
-            f.write(f"Success Rate: {(master_data['Listing_Gain_Pct'] > 0).mean()*100:.1f}%\n\n")
+            f.write(f"Success Rate: {(master_data['Listing_Gain_Pct'].dropna() > 0).mean()*100:.1f}%\n\n")
             
             # Add key findings
             f.write("KEY FINDINGS:\n")
