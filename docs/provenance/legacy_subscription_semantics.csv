@@ -1,0 +1,3 @@
+symbol,feature,legacy_value,gross_applied_shares,original_reserved_shares,gross_before_rejection_ratio,printed_after_rejection_ratio,legacy_matches_rounded_after_rejection,source_url,source_sha256
+HYUNDAI,RII_Subscription,0.44,23712010,49495705,0.4790720730212854,0.44206,True,https://nsearchives.nseindia.com/corporate/ADV_INE0V6F01027_21OCT2024.pdf,19a1d4466eeb27a021918b49e51d37b01d8af8d43c7d0b4e8180bcb7d153949c
+UNIMECH,RII_Subscription,57.86,135150762,2222612,60.80717732109788,57.85582,True,https://nsearchives.nseindia.com/web/sites/default/files/inline-files/BOA_UNIMECH.pdf,8ff304a16ae61a01b690bb340bfe2d2c926f1018b11fb579c366e2a47859021f
