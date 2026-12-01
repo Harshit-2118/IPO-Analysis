@@ -41,10 +41,11 @@
   },
   "training_sha256_canonical": "b24424f61a713199e00a340a693ed696a5b6199f03c37b8185187cecd804498b",
   "feature_artifact_sha256": {
-    "features.csv": "5eefc082e4c7950c3aadfd21b35286cfee3b9ec7a270d65887c48b70f1918230",
+    "features.csv": "43ac51e4cbab8072224faefe5f4d5a0d853fd7dfa0bc41767db81a83780a9e35",
     "subscription_counts.csv": "632f17970a645f9cd3f9c15b59e0f140c57ae56fe0815aaac844f70950b8bb46",
     "exclusions.csv": "659feeaf56241c41f6d4f7b086b15824927c840ab068fe980afd9dd779409d42",
     "candidate_registry.json": "297b2d26371cda76df9d0b36170e5448a64da9c45e3bf53d654a29a1bb291f18",
     "publication_metadata.json": "b63767cafa6d0ec0b478bec37d2bcfacff7e9963f16b1cfebea4f4066bdc37b7"
-  }
+  },
+  "feature_review_correction_before_prices": "CMPDI PDF also includes an unrelated RSL notice. Opening date scoped to CMPDI notice and corrected from March 9 to March 20 before price extraction."
 }
