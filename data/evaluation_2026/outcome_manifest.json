@@ -1,0 +1,9 @@
+{
+  "feature_freeze_commit": "c11a0457888c72a028e28b855fa2c690f4ccca5b",
+  "extraction_completed_utc": "2026-12-01T12:09:47.677635+00:00",
+  "sha256": {
+    "outcomes.csv": "27058b99f76c03715000fdf7fb4991207290a1f5b9fa157381cbb6202ac3664e",
+    "price_sources.json": "01b0643c96659949a693e09ba50be058489a990e5c84fb2b75c2354d76ec3db8",
+    "price_exclusions.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}
