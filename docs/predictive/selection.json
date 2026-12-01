@@ -1,0 +1,17 @@
+{
+  "selected_model": "subscription_boost_absolute",
+  "selection": "lowest pooled 2016-2022 MAE",
+  "candidate_models": [
+    "historical_mean",
+    "historical_median",
+    "issue_terms_ridge",
+    "issue_terms_forest",
+    "subscription_ridge",
+    "subscription_forest",
+    "subscription_huber",
+    "subscription_extra_trees",
+    "subscription_boost_absolute",
+    "subscription_boost_squared"
+  ],
+  "input_sha256": "08ba847a02f1aa3b8832121c144cd27a4a5c233004f86dea43be23386751a0fc"
+}
