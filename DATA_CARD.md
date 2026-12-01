@@ -2,7 +2,7 @@
 
 The project owner recalls downloading the data from either NSE or BSE. The original export URL, collection date, filters and redistribution terms were not retained. Exchange attribution remains provisional. The file names and schema alone cannot establish the provider.
 
-The audit records SHA-256 fingerprints, row counts and duplicate counts for all 19 annual files. The research sample contains 647 raw rows, three identical duplicate extras and 644 cleaned rows. Mainboard/SME coverage and population completeness have not been independently established.
+The audit records SHA-256 fingerprints, row counts and duplicate counts for all 20 annual files. The research sample contains 750 raw rows, three identical duplicate extras and 747 cleaned rows. Mainboard/SME coverage and population completeness have not been independently established.
 
 ## Independent checks
 
@@ -28,3 +28,5 @@ The prediction point is after pricing and final subscription publication, before
 Each model fits its imputer on training data or uses native missing-value handling. Missing gains, unusable dates and negative feature values exclude a record from modeling. Conflicting company/listing-date records stop the run. The audit exports missingness and date exceptions.
 
 The experiment models gains for the included sample. Allocation, executable entry prices, costs and portfolio returns are outside the measured outcomes. The 2023–2024 period has been inspected repeatedly and is a retrospective comparison. A newly collected period is needed for prospective validation.
+
+The additional 2025 file contains 103 records dated January 7 through December 15, 2025. It was discovered during the repository-wide CI rebuild and was included in the audit and a separate evaluation with the candidate configurations and selection rule already fixed. Completeness for 2025 is unverified.
