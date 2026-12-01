@@ -1,0 +1,5 @@
+symbol,project_company,nse_company,project_listing_date,nse_listing_date,matches,source_url,source_sha256,retrieved_utc
+20MICRONS,20 Microns Ltd.,20 Microns Limited,2008-09-06,2008-10-06,False,https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv,e790cd2563d2ca8f9b3d7c4f3b4449d6f6bdb60c69aae9755d00fd0dbf7c17ab,2026-12-01T09:56:12.981725+00:00
+HYUNDAI,Hyundai Motor India Ltd.,Hyundai Motor India Limited,2024-10-22,2024-10-22,True,https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv,e790cd2563d2ca8f9b3d7c4f3b4449d6f6bdb60c69aae9755d00fd0dbf7c17ab,2026-12-01T09:56:12.983727+00:00
+WAAREEENER,Waaree Energies Ltd.,Waaree Energies Limited,2024-10-28,2024-10-28,True,https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv,e790cd2563d2ca8f9b3d7c4f3b4449d6f6bdb60c69aae9755d00fd0dbf7c17ab,2026-12-01T09:56:12.985727+00:00
+UNIMECH,Unimech Aerospace & Manufacturing Ltd.,Unimech Aerospace and Manufacturing Limited,2024-12-31,2024-12-31,True,https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv,e790cd2563d2ca8f9b3d7c4f3b4449d6f6bdb60c69aae9755d00fd0dbf7c17ab,2026-12-01T09:56:12.987727+00:00

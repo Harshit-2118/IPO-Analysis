@@ -1,0 +1,32 @@
+# Dataset and feature availability
+
+The project owner recalls downloading the data from either NSE or BSE. The original export URL, collection date, filters and redistribution terms were not retained. Exchange attribution remains provisional. The file names and schema alone cannot establish the provider.
+
+The audit records SHA-256 fingerprints, row counts and duplicate counts for all 20 annual files. The research sample contains 750 raw rows, three identical duplicate extras and 747 cleaned rows. Mainboard/SME coverage and population completeness have not been independently established.
+
+## Independent checks
+
+Four listing dates were compared with NSE's public securities master on December 1, 2026. Hyundai, Waaree Energies and Unimech match. 20 Microns differs: the project records September 6, 2008, while NSE records October 6, 2008. The inconsistent original row remains excluded from modeling and preserved in the raw data. A current securities master can reflect later listing events, so these checks apply only to the named records.
+
+Extracted checks include the source URL, full-file SHA-256 and retrieval timestamp. Re-run `python verify_exchange_reference.py`, or supply a downloaded master with `--reference path/to/EQUITY_L.csv`.
+
+[NSE securities master](https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv) · [Recorded checks](docs/audit/nse_listing_date_checks.csv) · [Raw manifest](docs/audit/raw_manifest.csv)
+
+## Availability contract
+
+| Field | Model use | Assumed availability |
+| --- | --- | --- |
+| Issue price and amount | Features | After final issue pricing and size publication |
+| QIB, NII, retail and total subscription | Features | After final subscription publication |
+| Opening and listing dates | Split boundaries only | Historical evaluation metadata |
+| Listing open and close | Excluded | Realized listing-day prices |
+| Listing gain | Target only | After listing-day close |
+| Company and source file | Audit identifiers | Historical metadata |
+
+The prediction point is after pricing and final subscription publication, before listing. Historical publication timestamps and revision snapshots are unavailable. This timing is an assumption. Final subscription figures cannot support decisions made before their publication.
+
+Each model fits its imputer on training data or uses native missing-value handling. Missing gains, unusable dates and negative feature values exclude a record from modeling. Conflicting company/listing-date records stop the run. The audit exports missingness and date exceptions.
+
+The experiment models gains for the included sample. Allocation, executable entry prices, costs and portfolio returns are outside the measured outcomes. The 2023–2024 period has been inspected repeatedly and is a retrospective comparison. A newly collected period is needed for prospective validation.
+
+The additional 2025 file contains 103 records dated January 7 through December 15, 2025. It was discovered during the repository-wide CI rebuild and was included in the audit and a separate evaluation with the candidate configurations and selection rule already fixed. Completeness for 2025 is unverified.

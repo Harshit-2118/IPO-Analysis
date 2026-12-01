@@ -9,9 +9,9 @@ import numpy as np
 import pandas as pd
 from sklearn.base import clone
 from sklearn.dummy import DummyRegressor
-from sklearn.ensemble import RandomForestRegressor
+from sklearn.ensemble import RandomForestRegressor, HistGradientBoostingRegressor, ExtraTreesRegressor
 from sklearn.impute import SimpleImputer
-from sklearn.linear_model import Ridge
+from sklearn.linear_model import Ridge, HuberRegressor
 from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import FunctionTransformer, StandardScaler
@@ -73,6 +73,19 @@ def models():
         "issue_terms_forest": (STATIC, forest()),
         "subscription_ridge": (FEATURES, ridge()),
         "subscription_forest": (FEATURES, forest()),
+        "subscription_huber": (FEATURES, make_pipeline(
+            SimpleImputer(strategy="median", add_indicator=True), FunctionTransformer(np.log1p),
+            StandardScaler(), HuberRegressor(alpha=0.01, max_iter=2000))),
+        "subscription_extra_trees": (FEATURES, make_pipeline(
+            SimpleImputer(strategy="median", add_indicator=True),
+            ExtraTreesRegressor(n_estimators=300, min_samples_leaf=5, max_depth=8,
+                                random_state=42, n_jobs=1))),
+        "subscription_boost_absolute": (FEATURES, HistGradientBoostingRegressor(
+            loss="absolute_error", max_iter=150, learning_rate=0.05, max_leaf_nodes=7,
+            min_samples_leaf=15, l2_regularization=10.0, early_stopping=False, random_state=42)),
+        "subscription_boost_squared": (FEATURES, HistGradientBoostingRegressor(
+            loss="squared_error", max_iter=150, learning_rate=0.05, max_leaf_nodes=7,
+            min_samples_leaf=15, l2_regularization=10.0, early_stopping=False, random_state=42)),
     }
 
 
@@ -107,7 +120,7 @@ def plot_results(final, predictions, selected, output):
     ordered = final.sort_values("mae_pp", ascending=False)
     colors = ["#147d92" if name == selected else "#becbd2" for name in ordered.model]
     axes[0].barh(ordered.model.str.replace("_", " "), ordered.mae_pp, color=colors)
-    axes[0].set(xlabel="Mean absolute error (percentage points)", title="2023–2024 historical holdout · 153 IPOs")
+    axes[0].set(xlabel="Mean absolute error (percentage points)", title="2023–2024 retrospective comparison · 153 IPOs")
     axes[1].scatter(predictions[TARGET], predictions[selected], color="#147d92", alpha=.6, s=24)
     limits = [min(predictions[TARGET].min(), predictions[selected].min()),
               max(predictions[TARGET].max(), predictions[selected].max())]
@@ -122,14 +135,36 @@ def plot_results(final, predictions, selected, output):
     plt.close(fig)
 
 
+def error_diagnostics(predictions, selected, output):
+    """Describe error stability without using holdout diagnostics for selection."""
+    yearly = []
+    for year, group in predictions.groupby(predictions["Listing Date"].dt.year):
+        yearly.append({"year": int(year), "model": selected, **metrics(group[TARGET], group[selected])})
+    pd.DataFrame(yearly).to_csv(output / "holdout_by_year.csv", index=False)
+    rng = np.random.default_rng(42)
+    comparisons = []
+    model_error = np.abs(predictions[TARGET].to_numpy() - predictions[selected].to_numpy())
+    for baseline in ["historical_mean", "subscription_forest"]:
+        baseline_error = np.abs(predictions[TARGET].to_numpy() - predictions[baseline].to_numpy())
+        difference = baseline_error - model_error
+        draws = [difference[rng.integers(0, len(difference), len(difference))].mean() for _ in range(2000)]
+        low, high = np.percentile(draws, [2.5, 97.5])
+        comparisons.append({"selected_model": selected, "comparison": baseline,
+                            "mae_reduction_pp": difference.mean(),
+                            "bootstrap_95_low_pp": low, "bootstrap_95_high_pp": high})
+    pd.DataFrame(comparisons).to_csv(output / "paired_error_comparisons.csv", index=False)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", type=Path, default=ROOT / "OUTPUT" / "IPO_MASTER_DATABASE.csv")
     parser.add_argument("--output", type=Path, default=ROOT / "OUTPUT" / "predictive")
+    parser.add_argument("--development-only", action="store_true",
+                        help="Save validation results and selection without evaluating 2023-2024")
     args = parser.parse_args()
     data, excluded = load_data(args.input)
-    if data["Listing Date"].dt.year.max() > 2024:
-        raise ValueError("This fixed evaluation design covers data through 2024. Define a new holdout for newer data.")
+    if data["Listing Date"].dt.year.max() > 2025:
+        raise ValueError("This fixed evaluation design covers data through 2025. Define a new evaluation for newer data.")
     rows, development = [], []
     for year in range(2016, 2023):
         train, test, cutoff = temporal_split(data, year, year)
@@ -140,27 +175,44 @@ def main():
     pooled = pd.DataFrame([{"model": name, **metrics(development[TARGET], development[name])}
                            for name in models()]).sort_values(["mae_pp", "model"])
     selected = pooled.iloc[0]["model"]
+    args.output.mkdir(parents=True, exist_ok=True)
+    pd.DataFrame(rows).to_csv(args.output / "development_folds.csv", index=False)
+    pooled.to_csv(args.output / "development_pooled.csv", index=False)
+    development.to_csv(args.output / "development_predictions.csv", index=False)
+    selection = {"selected_model": selected, "selection": "lowest pooled 2016-2022 MAE",
+                 "candidate_models": list(models()),
+                 "input_sha256": hashlib.sha256(args.input.read_bytes()).hexdigest()}
+    (args.output / "selection.json").write_text(json.dumps(selection, indent=2), encoding="utf-8")
+    print("Development results\n", pooled.to_string(index=False))
+    print(f"\nSelected before holdout evaluation: {selected}")
+    if args.development_only:
+        return
 
     # Model selection is completed before evaluating the fixed 2023-2024 holdout.
     train, test, cutoff = temporal_split(data, 2023, 2024)
     final_rows, final_predictions = evaluate(train, test, cutoff, "2023-2024 holdout")
     final = pd.DataFrame(final_rows)
-    args.output.mkdir(parents=True, exist_ok=True)
-    pd.DataFrame(rows).to_csv(args.output / "development_folds.csv", index=False)
-    pooled.to_csv(args.output / "development_pooled.csv", index=False)
     final.to_csv(args.output / "holdout_metrics.csv", index=False)
-    development.to_csv(args.output / "development_predictions.csv", index=False)
     final_predictions.to_csv(args.output / "holdout_predictions.csv", index=False)
+    additional_summary = None
+    if (data["Listing Date"].dt.year == 2025).any():
+        future_train, future_test, future_cutoff = temporal_split(data, 2025, 2025)
+        future_rows, future_predictions = evaluate(future_train, future_test, future_cutoff, "2025 additional evaluation")
+        future_metrics = pd.DataFrame(future_rows)
+        future_metrics.to_csv(args.output / "additional_2025_metrics.csv", index=False)
+        additional_summary = future_metrics.loc[future_metrics.model == selected].to_dict(orient="records")[0]
+        future_predictions.to_csv(args.output / "additional_2025_predictions.csv", index=False)
+        print("\nAdditional 2025 evaluation\n", future_metrics.to_string(index=False))
     plot_results(final, final_predictions, selected, args.output)
+    error_diagnostics(final_predictions, selected, args.output)
     summary = {"selected_model": selected, "selection": "lowest pooled 2016-2022 MAE",
                "excluded_invalid_rows": excluded, "eligible_rows": len(data),
                "input_sha256": hashlib.sha256(args.input.read_bytes()).hexdigest(),
                "scikit_learn_version": sklearn.__version__,
+               "additional_2025_selected": additional_summary,
                "holdout": "2023-2024, fitted once using only earlier available outcomes",
                "selected_holdout": final.loc[final.model == selected].to_dict(orient="records")[0]}
     (args.output / "summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
-    print("Development results\n", pooled.to_string(index=False))
-    print(f"\nSelected before holdout evaluation: {selected}")
     print("\nHoldout results\n", final.to_string(index=False))
     print(f"\nExcluded invalid rows: {excluded}. Outputs saved to {args.output}")
 

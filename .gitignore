@@ -4,3 +4,6 @@ data/03_live/
 models/ 
 __pycache__/ 
 *.pyc 
+
+.venv/
+data/reference/nse_equity_master*.csv
