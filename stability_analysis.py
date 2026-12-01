@@ -147,8 +147,9 @@ def run(data, output):
     summary.to_csv(output / "summary.csv", index=False)
     table = outer.pivot(index="year", columns="model", values="relative_mae")
     fig, ax = plt.subplots(figsize=(9, 4.6))
-    for name in ["annual_booster", "conservative_huber", "walk_forward_minimax"]:
-        ax.plot(table.index, table[name], marker="o", label=name.replace("_", " "))
+    for name, label in [("annual_booster", "annual booster (both selection policies)"),
+                        ("conservative_huber", "conservative Huber blend")]:
+        ax.plot(table.index, table[name], marker="o", label=label)
     ax.axhline(1, color="#777777", linestyle="--", label="historical median baseline")
     ax.set(xlabel="Evaluation year", ylabel="MAE / historical-median MAE",
            title="Retrospective stability comparison | lower is better")
@@ -172,7 +173,7 @@ def main():
     summary = run(data, args.output)
     manifest = {"input_sha256": hashlib.sha256(args.input.read_bytes()).hexdigest(),
                 "context_window": 30, "candidates": CANDIDATES,
-                "selection": "macro yearly relative MAE using completed years only",
+                "selection": "macro yearly relative MAE using earlier-year outcomes available at cutoff",
                 "second_selection_policy": "worst earlier-year relative MAE, then macro relative MAE",
                 "context_availability": "outcomes listed strictly before each IPO opening",
                 "blend_weight": 0.5,
