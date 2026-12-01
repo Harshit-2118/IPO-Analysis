@@ -1,0 +1,18 @@
+{
+  "input_sha256": "d5ef8d654a3f6fcf4f4e2b76439e960d819d187ed40e8f00db0b941d6e0b5d3b",
+  "context_window": 30,
+  "candidates": [
+    "historical_median",
+    "annual_booster",
+    "recent_median",
+    "centered_huber",
+    "centered_booster",
+    "conservative_huber"
+  ],
+  "selection": "macro yearly relative MAE using completed years only",
+  "second_selection_policy": "worst earlier-year relative MAE, then macro relative MAE",
+  "context_availability": "outcomes listed strictly before each IPO opening",
+  "blend_weight": 0.5,
+  "evaluation": "2019-2025 retrospective prequential evaluation",
+  "excluded_invalid_rows": 4
+}
