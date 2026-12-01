@@ -10,8 +10,8 @@ ROOT = Path(__file__).resolve().parent
 
 def audit():
     rows = []
-    for year in range(2006, 2025):
-        path = ROOT / "data" / "00_raw" / f"ipo_report_listing_day_gain{year}.csv"
+    for path in sorted((ROOT / "data" / "00_raw").glob("ipo_report_listing_day_gain*.csv")):
+        year = int(path.stem.removeprefix("ipo_report_listing_day_gain"))
         frame = pd.read_csv(path, encoding="utf-8-sig")
         required = {"Company", "Opening Date", "Listing Date", "TOTAL"}
         missing = required - set(frame.columns)
