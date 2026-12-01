@@ -6,6 +6,10 @@
 | ---: | :--- | ---: | ---: |
 | 644 | 2006–2024 | 10.28% | 67.1% |
 
+![Scatter plot of subscription and listing gains](docs/subscription-gains.svg)
+
+The chart uses a logarithmic subscription axis and displays records with positive subscription values. The statistical results below use all complete pairs.
+
 ## Findings
 
 Among 619 IPOs with both total subscription and listing gain available, the Pearson correlation is **0.625** and the Spearman rank correlation is **0.676**. A 2,000-resample IPO-level bootstrap gives a 95% interval of **0.543–0.704** for Pearson's coefficient. The average listing gain across all 644 records is 21.23%, compared with a median of 10.28%.
