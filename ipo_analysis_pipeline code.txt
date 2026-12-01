@@ -57,7 +57,7 @@ def clean_ipo_data(filepath):
         }
         df.rename(columns={k: v for k, v in column_standardization.items() if k in df.columns}, inplace=True)
         
-        required = ['Company', 'Issue_Price', 'Issue_Amount_Cr', 'Listing_Open',
+        required = ['Company', 'Listing Date', 'Issue_Price', 'Issue_Amount_Cr', 'Listing_Open',
                     'Listing_Close', 'Listing_Gain_Pct', 'QIB_Subscription',
                     'NII_Subscription', 'RII_Subscription', 'Total_Subscription']
         missing = [col for col in required if col not in df.columns]
@@ -137,6 +137,9 @@ def build_ipo_database():
     # Combine all data
     master_df = pd.concat(all_data, ignore_index=True, sort=False)
     
+    exact_duplicates = master_df.duplicated()
+    print(f"Exact duplicate rows removed: {exact_duplicates.sum()}")
+    master_df = master_df.loc[~exact_duplicates].copy()
     duplicates = master_df.duplicated(subset=['Company', 'Listing Date'], keep=False)
     print(f"Potential duplicate company/listing-date rows: {duplicates.sum()}")
     print(f"Missing listing gains: {master_df['Listing_Gain_Pct'].isna().sum()}")
