@@ -1,5 +1,5 @@
 {
-  "selected_model": "subscription_boost_absolute",
+  "selected_model": "subscription_extra_trees",
   "selection": "lowest pooled 2016-2022 MAE",
   "candidate_models": [
     "historical_mean",
@@ -13,5 +13,7 @@
     "subscription_boost_absolute",
     "subscription_boost_squared"
   ],
+  "selection_outcomes_before": "2022-12-23",
+  "selection_n": 223,
   "input_sha256": "d5ef8d654a3f6fcf4f4e2b76439e960d819d187ed40e8f00db0b941d6e0b5d3b"
 }
