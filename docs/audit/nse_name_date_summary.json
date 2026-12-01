@@ -1,0 +1,10 @@
+{
+  "source_url": "https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv",
+  "source_sha256": "e790cd2563d2ca8f9b3d7c4f3b4449d6f6bdb60c69aae9755d00fd0dbf7c17ab",
+  "method": "unique normalized company names, no fuzzy matching or automatic corrections",
+  "counts": {
+    "date_match": 544,
+    "unmatched_name": 177,
+    "date_conflict": 26
+  }
+}
