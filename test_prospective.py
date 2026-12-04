@@ -12,7 +12,7 @@ import zipfile
 from ipo_platform.contracts import CONTRACT, FEATURES, fingerprint, validate_snapshot
 from ipo_platform.inference import load_model
 from ipo_platform.prospective import (ROOT,REPOSITORY,RELEASE,discover,collect,prepare_forecast,
-    verify_forecast_publication,published_asset,summarize,monitor,same_computation)
+    verify_forecast_publication,published_asset,summarize,monitor,same_computation,feed_bytes)
 
 
 def fixture():
@@ -112,6 +112,25 @@ class ProspectiveTests(unittest.TestCase):
         self.assertEqual(len(records),2)
         self.assertEqual({r['decision'] for r in records},{'conflicting_feed_metadata','out_of_scope'})
         with self.assertRaises(ValueError):discover({'current':{}})
+
+    def test_official_feed_host_fallback_retains_failures_and_actual_url(self):
+        def fetch(url):
+            if 'www.nseindia.com' in url:raise TimeoutError('fixture timeout')
+            return b'[]',{}
+        content,rows,url,attempts=feed_bytes('https://www.nseindia.in/api/ipo-current-issue',fetch)
+        self.assertEqual(rows,[])
+        self.assertIn('www.nseindia.in',url)
+        self.assertEqual([a['status'] for a in attempts],['failed','downloaded'])
+        self.assertIn('fixture timeout',attempts[0]['error'])
+
+    def test_malformed_success_is_not_a_complete_feed(self):
+        calls=[]
+        def fetch(url):
+            calls.append(url)
+            return b'{"error":"not a feed"}',{}
+        with self.assertRaisesRegex(ValueError,'Both official feed hosts failed'):
+            feed_bytes('https://www.nseindia.in/api/ipo-current-issue',fetch)
+        self.assertEqual(len(calls),2)
 
     def test_outage_does_not_become_complete_empty_census(self):
         def failed(url):raise OSError('fixture outage')

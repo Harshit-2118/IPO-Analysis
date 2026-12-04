@@ -58,6 +58,21 @@ def date_value(value):
     raise ValueError('Unrecognized official date')
 
 
+def feed_bytes(url,fetch):
+    """Try NSE's two public website hosts, recording every attempt explicitly."""
+    attempts=[]
+    for host in ['www.nseindia.com','www.nseindia.in']:
+        actual=urlparse(url)._replace(netloc=host).geturl()
+        try:
+            content,headers=fetch(actual)
+            rows=json.loads(content)
+            if not isinstance(rows,list):raise ValueError('Unexpected feed schema')
+            attempts.append({'url':actual,'status':'downloaded'})
+            return content,rows,actual,attempts
+        except Exception as error:attempts.append({'url':actual,'status':'failed','error':str(error)})
+    raise ValueError('Both official feed hosts failed: '+json.dumps(attempts))
+
+
 def discover(feeds):
     """Retain the union, conflicting metadata, out-of-scope and unresolved records."""
     records={}
@@ -105,12 +120,11 @@ def collect(output, *, fetch=official_bytes, now=None):
     feeds={};advertisements=[]
     for name,url in urls.items():
         try:
-            content,headers=fetch(url);rows=json.loads(content)
-            if not isinstance(rows,list):raise ValueError('Unexpected feed schema')
+            content,rows,actual_url,attempts=feed_bytes(url,fetch)
             if name=='past' and not rows:raise ValueError('Empty historical register: coverage cannot be inferred')
             file='feeds/'+name+'.json';(output/'feeds').mkdir(exist_ok=True);(output/file).write_bytes(content)
             observed=clock().isoformat()
-            manifest['sources'].append({'name':name,'url':url,'file':file,'sha256':hashlib.sha256(content).hexdigest(),'observed_at':observed})
+            manifest['sources'].append({'name':name,'url':actual_url,'file':file,'sha256':hashlib.sha256(content).hexdigest(),'observed_at':observed,'attempts':attempts})
             if name=='advertisements':advertisements=rows
             else:feeds[name]=rows
         except Exception as error:manifest['errors'].append({'feed':name,'error':str(error)})
