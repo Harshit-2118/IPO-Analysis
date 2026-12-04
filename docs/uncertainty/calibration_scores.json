@@ -1,0 +1,275 @@
+[
+  {
+    "id": "INE622H01018",
+    "symbol": "INDOFARM",
+    "prediction_pp": 57.34987726608792,
+    "actual_pp": 27.297674418604643,
+    "label_available_at": "2025-01-07T18:29:59+00:00"
+  },
+  {
+    "id": "INE0WO601020",
+    "symbol": "LAXMIDENTL",
+    "prediction_pp": 48.80617467826548,
+    "actual_pp": 28.633177570093448,
+    "label_available_at": "2025-01-20T18:29:59+00:00"
+  },
+  {
+    "id": "INE0RYC01010",
+    "symbol": "STALLION",
+    "prediction_pp": 52.00481471561723,
+    "actual_pp": 39.99999999999999,
+    "label_available_at": "2025-01-23T18:29:59+00:00"
+  },
+  {
+    "id": "INE0R4L01018",
+    "symbol": "DENTA",
+    "prediction_pp": 56.50070657131198,
+    "actual_pp": 16.07142857142858,
+    "label_available_at": "2025-01-29T18:29:59+00:00"
+  },
+  {
+    "id": "INE943P01029",
+    "symbol": "AGARWALEYE",
+    "prediction_pp": 0.6441292144601221,
+    "actual_pp": -0.08706467661692141,
+    "label_available_at": "2025-02-04T18:29:59+00:00"
+  },
+  {
+    "id": "INE274Y01021",
+    "symbol": "AJAXENGG",
+    "prediction_pp": 13.16966130575559,
+    "actual_pp": -5.341812400635937,
+    "label_available_at": "2025-02-17T18:29:59+00:00"
+  },
+  {
+    "id": "INE093A01041",
+    "symbol": "HEXT",
+    "prediction_pp": 5.832959861573066,
+    "actual_pp": 7.704802259886989,
+    "label_available_at": "2025-02-19T18:29:59+00:00"
+  },
+  {
+    "id": "INE0SII01026",
+    "symbol": "QPOWER",
+    "prediction_pp": -1.1252412874538749,
+    "actual_pp": -8.729411764705885,
+    "label_available_at": "2025-02-24T18:29:59+00:00"
+  },
+  {
+    "id": "INE16SF01016",
+    "symbol": "BORANA",
+    "prediction_pp": 49.740913803955024,
+    "actual_pp": 18.125000000000014,
+    "label_available_at": "2025-05-27T18:29:59+00:00"
+  },
+  {
+    "id": "INE0INX01018",
+    "symbol": "AEGISVOPAK",
+    "prediction_pp": 0.23842808859924958,
+    "actual_pp": 2.9787234042553123,
+    "label_available_at": "2025-06-02T18:29:59+00:00"
+  },
+  {
+    "id": "INE090501011",
+    "symbol": "SCODATUBES",
+    "prediction_pp": 35.86706209203125,
+    "actual_pp": 5.000000000000004,
+    "label_available_at": "2025-06-04T18:29:59+00:00"
+  },
+  {
+    "id": "INE0BYP01024",
+    "symbol": "OSWALPUMPS",
+    "prediction_pp": 32.44120532035858,
+    "actual_pp": 1.8485342019544104,
+    "label_available_at": "2025-06-20T18:29:59+00:00"
+  },
+  {
+    "id": "INE0H9P01028",
+    "symbol": "ARIS",
+    "prediction_pp": 3.257611100377826,
+    "actual_pp": -21.450450450450454,
+    "label_available_at": "2025-06-25T18:29:59+00:00"
+  },
+  {
+    "id": "INE236E01022",
+    "symbol": "ELLEN",
+    "prediction_pp": 25.185826395862705,
+    "actual_pp": 33.650000000000006,
+    "label_available_at": "2025-07-01T18:29:59+00:00"
+  },
+  {
+    "id": "INE756I01012",
+    "symbol": "HDBFS",
+    "prediction_pp": 26.852055632318887,
+    "actual_pp": 13.641891891891888,
+    "label_available_at": "2025-07-02T18:29:59+00:00"
+  },
+  {
+    "id": "INE12NJ01018",
+    "symbol": "SAMBHV",
+    "prediction_pp": 28.435459766580955,
+    "actual_pp": 19.012195121951226,
+    "label_available_at": "2025-07-02T18:29:59+00:00"
+  },
+  {
+    "id": "INE103V01028",
+    "symbol": "TRAVELFOOD",
+    "prediction_pp": 6.831996881596744,
+    "actual_pp": -2.290909090909099,
+    "label_available_at": "2025-07-14T18:29:59+00:00"
+  },
+  {
+    "id": "INE0NAZ01010",
+    "symbol": "SMARTWORKS",
+    "prediction_pp": 19.574747547868597,
+    "actual_pp": 9.348894348894344,
+    "label_available_at": "2025-07-17T18:29:59+00:00"
+  },
+  {
+    "id": "INE0CZ201020",
+    "symbol": "ANTHEM",
+    "prediction_pp": 42.43038705418042,
+    "actual_pp": 28.131578947368418,
+    "label_available_at": "2025-07-21T18:29:59+00:00"
+  },
+  {
+    "id": "INE18JU01028",
+    "symbol": "EBGNG",
+    "prediction_pp": 53.610149103895694,
+    "actual_pp": 40.670886075949355,
+    "label_available_at": "2025-07-30T18:29:59+00:00"
+  },
+  {
+    "id": "INE06ST01018",
+    "symbol": "INDIQUBE",
+    "prediction_pp": 19.571593430244583,
+    "actual_pp": -8.029535864978898,
+    "label_available_at": "2025-07-30T18:29:59+00:00"
+  },
+  {
+    "id": "INE03NU01014",
+    "symbol": "BRIGHOTEL",
+    "prediction_pp": 7.111549524446971,
+    "actual_pp": -5.200000000000005,
+    "label_available_at": "2025-07-31T18:29:59+00:00"
+  },
+  {
+    "id": "INE06ZD01017",
+    "symbol": "SHANTIGOLD",
+    "prediction_pp": 42.96335123811344,
+    "actual_pp": 15.266331658291454,
+    "label_available_at": "2025-08-01T18:29:59+00:00"
+  },
+  {
+    "id": "INE819V01029",
+    "symbol": "CPPLUS",
+    "prediction_pp": 49.6403141026442,
+    "actual_pp": 60.3925925925926,
+    "label_available_at": "2025-08-05T18:29:59+00:00"
+  },
+  {
+    "id": "INE06WU01026",
+    "symbol": "LAXMIINDIA",
+    "prediction_pp": -1.406343457645697,
+    "actual_pp": -15.120253164556951,
+    "label_available_at": "2025-08-05T18:29:59+00:00"
+  },
+  {
+    "id": "INE08N601015",
+    "symbol": "MBEL",
+    "prediction_pp": 33.81059331490683,
+    "actual_pp": 6.142857142857139,
+    "label_available_at": "2025-08-06T18:29:59+00:00"
+  },
+  {
+    "id": "INE0V9Q01010",
+    "symbol": "LOTUSDEV",
+    "prediction_pp": 43.42665494663555,
+    "actual_pp": 30.446666666666665,
+    "label_available_at": "2025-08-06T18:29:59+00:00"
+  },
+  {
+    "id": "INE0GV601021",
+    "symbol": "ALLTIME",
+    "prediction_pp": 13.343598922511472,
+    "actual_pp": 3.018181818181831,
+    "label_available_at": "2025-08-14T18:29:59+00:00"
+  },
+  {
+    "id": "INE718I01012",
+    "symbol": "JSWCEMENT",
+    "prediction_pp": 13.459356129285744,
+    "actual_pp": -0.6326530612244974,
+    "label_available_at": "2025-08-14T18:29:59+00:00"
+  },
+  {
+    "id": "INE06XZ01023",
+    "symbol": "GEMAROMA",
+    "prediction_pp": 30.412597487244966,
+    "actual_pp": -1.8307692307692247,
+    "label_available_at": "2025-08-26T18:29:59+00:00"
+  },
+  {
+    "id": "INE1B6101010",
+    "symbol": "SHREEJISPG",
+    "prediction_pp": 39.90623008936304,
+    "actual_pp": 1.2301587301587258,
+    "label_available_at": "2025-08-26T18:29:59+00:00"
+  },
+  {
+    "id": "INE078V01014",
+    "symbol": "VIKRAMSOLR",
+    "prediction_pp": 39.636295488374,
+    "actual_pp": 7.3493975903614395,
+    "label_available_at": "2025-08-26T18:29:59+00:00"
+  },
+  {
+    "id": "INE0PKD01011",
+    "symbol": "MEIL",
+    "prediction_pp": 16.175394627562895,
+    "actual_pp": -4.572192513368978,
+    "label_available_at": "2025-08-28T18:29:59+00:00"
+  },
+  {
+    "id": "INE01R501028",
+    "symbol": "VIKRAN",
+    "prediction_pp": 23.190128491733333,
+    "actual_pp": -1.329896907216499,
+    "label_available_at": "2025-09-03T18:29:59+00:00"
+  },
+  {
+    "id": "INE0VOV01021",
+    "symbol": "DEVX",
+    "prediction_pp": 34.67133023358114,
+    "actual_pp": 5.000000000000004,
+    "label_available_at": "2025-09-17T18:29:59+00:00"
+  },
+  {
+    "id": "INE1B3L01017",
+    "symbol": "SHRINGARMS",
+    "prediction_pp": 39.73042254835378,
+    "actual_pp": 12.048484848484842,
+    "label_available_at": "2025-09-17T18:29:59+00:00"
+  },
+  {
+    "id": "INE198501012",
+    "symbol": "EUROPRATIK",
+    "prediction_pp": -3.047410486378894,
+    "actual_pp": 0.5587044534412833,
+    "label_available_at": "2025-09-23T18:29:59+00:00"
+  },
+  {
+    "id": "INE0SJA01013",
+    "symbol": "VMSTMT",
+    "prediction_pp": 44.3921688353355,
+    "actual_pp": 0.6565656565656663,
+    "label_available_at": "2025-09-24T18:29:59+00:00"
+  },
+  {
+    "id": "INE056801025",
+    "symbol": "IVALUE",
+    "prediction_pp": -0.1555702803276091,
+    "actual_pp": -5.735785953177253,
+    "label_available_at": "2025-09-25T18:29:59+00:00"
+  }
+]

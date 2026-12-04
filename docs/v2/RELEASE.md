@@ -1,6 +1,6 @@
-# IPO Atlas v2 — first research release
+# IPO Atlas v2.1 — evidence and uncertainty release
 
-This release turns the existing research into a working, inspectable application. It is not completion of every research objective in the [PRD](PRD.md). The application contains real repository evidence, a saved research model and an operational local ledger. It does not invent prospective forecasts, certified source histories or calibrated prediction intervals.
+This release turns the existing research into a working, inspectable application. It is not completion of every research objective in the [PRD](PRD.md). The application contains real repository evidence, a saved research model and an operational local ledger. It adds chronologically calibrated research intervals; it does not invent prospective forecasts or certified source histories. [See the full uncertainty design and measured coverage](../uncertainty/README.md).
 
 ## Run locally
 
@@ -35,13 +35,13 @@ Open `http://127.0.0.1:8765`. The app can also be served by any static server fr
 
 ## Research boundaries
 
-The 747 legacy records and 26 primary-source-reviewed records remain separate. Four implausible legacy date rows are excluded from modeling. Original export provenance and full legacy subscription semantics remain unresolved. Historical archive Last-Modified metadata is not relabelled as contemporaneous observation.
+The 747 legacy records and 88 primary-source-reviewed records remain separate. Four implausible legacy date rows are excluded from modeling. Original export provenance and full legacy subscription semantics remain unresolved. Historical archive Last-Modified metadata is not relabelled as contemporaneous observation.
 
-The saved artifact retains the existing legacy-trained conservative Huber blend as a **research-only** model. It reproduces the 26 recorded estimates. The portable JSON includes preprocessing, missing-value indicators, scaling and coefficients. Python, HTTP and browser inference are checked for agreement. It cannot issue official forecasts. No unsafe executable model pickle is distributed.
+The older artifact retains the legacy-trained conservative Huber blend as a **research-only** reference. The default CLI/API and scenario calculator now use a separate verified Ridge artifact with 2025 split calibration; it also remains research-only. It reproduces the 26 recorded estimates. The portable JSON includes preprocessing, missing-value indicators, scaling and coefficients. Python, HTTP and browser inference are checked for agreement. It cannot issue official forecasts. No unsafe executable model pickle is distributed.
 
 The verified-only experiment uses the consistent gross-bid contract, at least ten training outcomes available before each opening, log1p features and fixed Ridge alpha=10. It scores 14 records and skips 12. MAE is approximately 13.29 pp for regression, 14.05 pp for the available-history median and 14.31 pp for a recent-ten-outcome median. The cohort was already inspected, so these are exploratory development results. They are not comparable directly with the frozen 26-record headline scores, and no model is promoted.
 
-There is no independent calibration cohort sufficient for a reliable per-IPO interval in this release. The interface displays that absence rather than fabricating bounds. Candidate discovery is not a complete IPO universe. Future market outcomes cannot be obtained early to complete prospective validation.
+The expanded primary-source cohort supplies 23 fitting and 39 calibration records. The 90% nominal interval covers 23 of 26 evaluation outcomes with 64.57 pp mean width; the 80% interval covers 22 of 26 with 61.19 pp width. Chronological shift can invalidate nominal coverage guarantees. Candidate discovery is not a complete IPO universe. Future market outcomes cannot be obtained early to complete prospective validation.
 
 ## Ledger workflow
 
@@ -75,9 +75,9 @@ The uppercase values above are placeholders. No test or synthetic forecast is in
 | --- | --- |
 | `GET /api/health` | App/model versions and artifact health |
 | `GET /api/ipos?cohort=verified&query=...` | Read-only filtered records |
-| `POST /api/predict` | Exact six-feature object plus finite context; research inference only |
+| `POST /api/predict` | Exact six-feature object; optional level 0.8/0.9 and asof; research inference only |
 
-Example JSON body: `{"features":{"Issue_Price":100,"Issue_Amount_Cr":500,"QIB_Subscription":5,"NII_Subscription":4,"RII_Subscription":2,"Total_Subscription":3},"context":8}`. The context is a strictly lagged outcome median in percentage points. Do not supply future realized gains. The local server binds to loopback and is intended for development; the hosted static app evaluates the same artifact in the browser.
+Example JSON body: `{"features":{"Issue_Price":100,"Issue_Amount_Cr":500,"QIB_Subscription":5,"NII_Subscription":4,"RII_Subscription":2,"Total_Subscription":3},"context":8}`. The default verified Ridge ignores context. For the older Huber artifact, context is a strictly lagged outcome median in percentage points. Do not supply future realized gains. The local server binds to loopback and is intended for development; the hosted static app evaluates the same artifact in the browser.
 
 ## Release gates and remaining work
 

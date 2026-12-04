@@ -16,7 +16,7 @@ flowchart LR
   J --> K[IPO Atlas browser app]
 ```
 
-The static frontend has no runtime package dependencies. It uses semantic HTML, responsive CSS, accessible controls, hash routes and labelled SVG charts. Static hosting avoids making a Python training service part of every page load. Generated data and the portable Huber artifact are bundled with the app.
+The static frontend has no runtime package dependencies. It uses semantic HTML, responsive CSS, accessible controls, hash routes and labelled SVG charts. Static hosting avoids making a Python training service part of every page load. Generated data and the portable Huber and calibrated Ridge artifacts are bundled with the app.
 
 Python owns the evidence contract, deterministic export, model fitting and optional local API. The data-only artifact preserves the existing imputer, missingness indicators, log transform, standardization and linear residual model. An explicit parity suite checks all 26 reviewed IPOs in Python and JavaScript. The HTTP API calls the same Python inference function as the CLI.
 
@@ -27,3 +27,5 @@ The ledger trusts maintainer review and the machine's clock. It cannot establish
 The legacy model remains research-only. Official inference is rejected. A new model must have a matching verified contract and documented approval; this release does not supply such an approved model. Empty prospective state is a valid state and is displayed explicitly.
 
 CI builds the same static export that is deployed, verifies the original studies, runs temporal/contract/ledger/API tests and checks browser/Python arithmetic. Dataset and artifact fingerprints are visible in the application. Future artifact promotion should preserve the old artifact for rollback and publish the decision evidence.
+
+The verified extension fits on 2024 and calibrates fixed absolute-residual ranks on 2025, with 2026 used only for evaluation. Calibration is bound to the fitted model hash; model loading and prospective recording enforce temporal boundaries. The uncertainty report retains every interval, monthly sample size and range-extrapolation flag. Browser/Python parity checks all 26 point estimates and both interval levels. [Design and limitations](../uncertainty/README.md).

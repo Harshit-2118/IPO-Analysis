@@ -1,0 +1,942 @@
+[
+  {
+    "symbol": "ARKADE",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0QRL01017_23SEP2024.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "2932343",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0QRL01017_23SEP2024.pdf",
+    "last_modified": "Mon, 23 Sep 2024 14:05:03 GMT",
+    "status": "downloaded",
+    "etag": "W/\"2932343-1727100303000\"",
+    "checked_utc": "2026-12-04T09:28:38.8885768Z"
+  },
+  {
+    "symbol": "NORTHARC",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE850M01015_23SEP2024.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "2460137",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE850M01015_23SEP2024.pdf",
+    "last_modified": "Mon, 23 Sep 2024 14:15:03 GMT",
+    "status": "downloaded",
+    "etag": "W/\"2460137-1727100903000\"",
+    "checked_utc": "2026-12-04T09:28:38.7271829Z"
+  },
+  {
+    "symbol": "WCIL",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0CJF01024_23SEP2024.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "515188",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0CJF01024_23SEP2024.pdf",
+    "last_modified": "Mon, 23 Sep 2024 14:10:04 GMT",
+    "status": "downloaded",
+    "etag": "W/\"515188-1727100604000\"",
+    "checked_utc": "2026-12-04T09:28:38.9571935Z"
+  },
+  {
+    "symbol": "MANBA",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE939X01013_27SEP2024.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "491107",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE939X01013_27SEP2024.pdf",
+    "last_modified": "Fri, 27 Sep 2024 14:20:03 GMT",
+    "status": "downloaded",
+    "etag": "W/\"491107-1727446803000\"",
+    "checked_utc": "2026-12-04T09:28:39.0474182Z"
+  },
+  {
+    "symbol": "DIFFNKG",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE184O01015_03OCT2024.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "524827",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE184O01015_03OCT2024.pdf",
+    "last_modified": "Thu, 03 Oct 2024 14:35:04 GMT",
+    "status": "downloaded",
+    "etag": "W/\"524827-1727966104000\"",
+    "checked_utc": "2026-12-04T09:28:39.1826655Z"
+  },
+  {
+    "symbol": "HYUNDAI",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0V6F01027_21OCT2024.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "535976",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0V6F01027_21OCT2024.pdf",
+    "last_modified": "Mon, 21 Oct 2024 13:40:04 GMT",
+    "status": "downloaded",
+    "etag": "W/\"535976-1729518004000\"",
+    "checked_utc": "2026-12-04T09:28:39.1430677Z"
+  },
+  {
+    "symbol": "WAAREEENER",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE377N01017_25OCT2024.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "3695268",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE377N01017_25OCT2024.pdf",
+    "last_modified": "Fri, 25 Oct 2024 15:45:04 GMT",
+    "status": "downloaded",
+    "etag": "W/\"3695268-1729871104000\"",
+    "checked_utc": "2026-12-04T09:28:39.4516150Z"
+  },
+  {
+    "symbol": "GODAVARIB",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE497S01012_29OCT2024.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "2211811",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE497S01012_29OCT2024.pdf",
+    "last_modified": "Tue, 29 Oct 2024 14:30:05 GMT",
+    "status": "downloaded",
+    "etag": "W/\"2211811-1730212205000\"",
+    "checked_utc": "2026-12-04T09:28:39.6731773Z"
+  },
+  {
+    "symbol": "AFCONS",
+    "attempts": [
+      {
+        "status": "unavailable",
+        "error": "Response status code does not indicate success: 404 (Not Found).",
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE101I01011_01NOV2024.pdf"
+      },
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE101I01011_31OCT2024.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "538952",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE101I01011_31OCT2024.pdf",
+    "last_modified": "Thu, 31 Oct 2024 13:20:06 GMT",
+    "status": "downloaded",
+    "etag": "W/\"538952-1730380806000\"",
+    "checked_utc": "2026-12-04T09:28:39.8290012Z"
+  },
+  {
+    "symbol": "SWIGGY",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE00H001014_12NOV2024.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "2910008",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE00H001014_12NOV2024.pdf",
+    "last_modified": "Tue, 12 Nov 2024 17:55:04 GMT",
+    "status": "downloaded",
+    "etag": "W/\"2910008-1731434104000\"",
+    "checked_utc": "2026-12-04T09:28:39.9207472Z"
+  },
+  {
+    "symbol": "NTPCGREEN",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0ONG01011_26NOV2024.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "522461",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0ONG01011_26NOV2024.pdf",
+    "last_modified": "Tue, 26 Nov 2024 15:55:05 GMT",
+    "status": "downloaded",
+    "etag": "W/\"522461-1732636505786\"",
+    "checked_utc": "2026-12-04T09:28:39.7408605Z"
+  },
+  {
+    "symbol": "MOBIKWIK",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0HLU01028_17DEC2024.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "506808",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0HLU01028_17DEC2024.pdf",
+    "last_modified": "Tue, 17 Dec 2024 13:45:06 GMT",
+    "status": "downloaded",
+    "etag": "W/\"506808-1734443106000\"",
+    "checked_utc": "2026-12-04T09:28:40.0723188Z"
+  },
+  {
+    "symbol": "SAILIFE",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE570L01029_17DEC2024.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "656270",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE570L01029_17DEC2024.pdf",
+    "last_modified": "Tue, 17 Dec 2024 14:55:04 GMT",
+    "status": "downloaded",
+    "etag": "W/\"656270-1734447304000\"",
+    "checked_utc": "2026-12-04T09:28:40.1675635Z"
+  },
+  {
+    "symbol": "VMM",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE01EA01019_17DEC2024.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "1544772",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE01EA01019_17DEC2024.pdf",
+    "last_modified": "Tue, 17 Dec 2024 14:45:05 GMT",
+    "status": "downloaded",
+    "etag": "W/\"1544772-1734446705000\"",
+    "checked_utc": "2026-12-04T09:28:40.2298317Z"
+  },
+  {
+    "symbol": "IKS",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE115Q01022_18DEC2024.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "585541",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE115Q01022_18DEC2024.pdf",
+    "last_modified": "Wed, 18 Dec 2024 14:25:05 GMT",
+    "status": "downloaded",
+    "etag": "W/\"585541-1734531905000\"",
+    "checked_utc": "2026-12-04T09:28:40.2619087Z"
+  },
+  {
+    "symbol": "CEWATER",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE037Z01029_26DEC2024.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "1516272",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE037Z01029_26DEC2024.pdf",
+    "last_modified": "Thu, 26 Dec 2024 16:20:09 GMT",
+    "status": "downloaded",
+    "etag": "W/\"1516272-1735230009000\"",
+    "checked_utc": "2026-12-04T09:28:40.4284821Z"
+  },
+  {
+    "symbol": "DAMCAPITAL",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE284H01025_26DEC2024.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "1522729",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE284H01025_26DEC2024.pdf",
+    "last_modified": "Thu, 26 Dec 2024 16:05:07 GMT",
+    "status": "downloaded",
+    "etag": "W/\"1522729-1735229107000\"",
+    "checked_utc": "2026-12-04T09:28:40.6800234Z"
+  },
+  {
+    "symbol": "MAMATA",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0TO701015_26DEC2024.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "4857465",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0TO701015_26DEC2024.pdf",
+    "last_modified": "Thu, 26 Dec 2024 16:05:09 GMT",
+    "status": "downloaded",
+    "etag": "W/\"4857465-1735229109000\"",
+    "checked_utc": "2026-12-04T09:28:40.7431941Z"
+  },
+  {
+    "symbol": "SANATHAN",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0JPD01013_26DEC2024.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "549785",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0JPD01013_26DEC2024.pdf",
+    "last_modified": "Thu, 26 Dec 2024 16:15:05 GMT",
+    "status": "downloaded",
+    "etag": "W/\"549785-1735229705000\"",
+    "checked_utc": "2026-12-04T09:28:40.5058169Z"
+  },
+  {
+    "symbol": "TRANSRAILL",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE454P01035_26DEC2024.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "4720137",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE454P01035_26DEC2024.pdf",
+    "last_modified": "Thu, 26 Dec 2024 16:20:07 GMT",
+    "status": "downloaded",
+    "etag": "W/\"4720137-1735230007000\"",
+    "checked_utc": "2026-12-04T09:28:41.0138557Z"
+  },
+  {
+    "symbol": "CARRARO",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0V7W01012_27DEC2024.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "543573",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0V7W01012_27DEC2024.pdf",
+    "last_modified": "Fri, 27 Dec 2024 14:00:08 GMT",
+    "status": "downloaded",
+    "etag": "W/\"543573-1735308008000\"",
+    "checked_utc": "2026-12-04T09:28:40.7821711Z"
+  },
+  {
+    "symbol": "SENORES",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0RB801010_27DEC2024.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "513535",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0RB801010_27DEC2024.pdf",
+    "last_modified": "Fri, 27 Dec 2024 14:35:05 GMT",
+    "status": "downloaded",
+    "etag": "W/\"513535-1735310105000\"",
+    "checked_utc": "2026-12-04T09:28:40.8633363Z"
+  },
+  {
+    "symbol": "VENTIVE",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE781S01027_27DEC2024.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "2897657",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE781S01027_27DEC2024.pdf",
+    "last_modified": "Fri, 27 Dec 2024 14:00:09 GMT",
+    "status": "downloaded",
+    "etag": "W/\"2897657-1735308009000\"",
+    "checked_utc": "2026-12-04T09:28:41.0758800Z"
+  },
+  {
+    "symbol": "INDOFARM",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE622H01018_06JAN2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "555068",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE622H01018_06JAN2025.pdf",
+    "last_modified": "Mon, 06 Jan 2025 15:45:05 GMT",
+    "status": "downloaded",
+    "etag": "W/\"555068-1736178305000\"",
+    "checked_utc": "2026-12-04T09:28:41.1355217Z"
+  },
+  {
+    "symbol": "LAXMIDENTL",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0WO601020_17JAN2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "2261516",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0WO601020_17JAN2025.pdf",
+    "last_modified": "Fri, 17 Jan 2025 12:45:05 GMT",
+    "status": "downloaded",
+    "etag": "W/\"2261516-1737117905000\"",
+    "checked_utc": "2026-12-04T09:28:41.2765666Z"
+  },
+  {
+    "symbol": "STALLION",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0RYC01010_22JAN2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "1539710",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0RYC01010_22JAN2025.pdf",
+    "last_modified": "Wed, 22 Jan 2025 13:50:05 GMT",
+    "status": "downloaded",
+    "etag": "W/\"1539710-1737553805000\"",
+    "checked_utc": "2026-12-04T09:28:41.4235216Z"
+  },
+  {
+    "symbol": "DENTA",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0R4L01018_28JAN2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "534261",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0R4L01018_28JAN2025.pdf",
+    "last_modified": "Tue, 28 Jan 2025 17:35:05 GMT",
+    "status": "downloaded",
+    "etag": "W/\"534261-1738085705000\"",
+    "checked_utc": "2026-12-04T09:28:41.3872261Z"
+  },
+  {
+    "symbol": "AGARWALEYE",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE943P01029_03FEB2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "1470037",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE943P01029_03FEB2025.pdf",
+    "last_modified": "Mon, 03 Feb 2025 14:00:06 GMT",
+    "status": "downloaded",
+    "etag": "W/\"1470037-1738591206000\"",
+    "checked_utc": "2026-12-04T09:28:41.4349158Z"
+  },
+  {
+    "symbol": "AJAXENGG",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE274Y01021_14FEB2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "1612885",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE274Y01021_14FEB2025.pdf",
+    "last_modified": "Fri, 14 Feb 2025 12:50:05 GMT",
+    "status": "downloaded",
+    "etag": "W/\"1612885-1739537405000\"",
+    "checked_utc": "2026-12-04T09:28:41.6175982Z"
+  },
+  {
+    "symbol": "HEXT",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE093A01041_18FEB2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "1993650",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE093A01041_18FEB2025.pdf",
+    "last_modified": "Tue, 18 Feb 2025 13:15:05 GMT",
+    "status": "downloaded",
+    "etag": "W/\"1993650-1739884505000\"",
+    "checked_utc": "2026-12-04T09:28:41.6221702Z"
+  },
+  {
+    "symbol": "QPOWER",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0SII01026_21FEB2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "2638583",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0SII01026_21FEB2025.pdf",
+    "last_modified": "Fri, 21 Feb 2025 14:30:07 GMT",
+    "status": "downloaded",
+    "etag": "W/\"2638583-1740148207000\"",
+    "checked_utc": "2026-12-04T09:28:41.8437308Z"
+  },
+  {
+    "symbol": "BORANA",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE16SF01016_26MAY2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "522573",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE16SF01016_26MAY2025.pdf",
+    "last_modified": "Mon, 26 May 2025 13:00:34 GMT",
+    "status": "downloaded",
+    "etag": "W/\"522573-1748264434720\"",
+    "checked_utc": "2026-12-04T09:28:41.8773224Z"
+  },
+  {
+    "symbol": "AEGISVOPAK",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0INX01018_30MAY2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "2865759",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0INX01018_30MAY2025.pdf",
+    "last_modified": "Fri, 30 May 2025 13:45:05 GMT",
+    "status": "downloaded",
+    "etag": "W/\"2865759-1748612705000\"",
+    "checked_utc": "2026-12-04T09:28:42.6224115Z"
+  },
+  {
+    "symbol": "SCODATUBES",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE090501011_03JUN2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "818191",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE090501011_03JUN2025.pdf",
+    "last_modified": "Tue, 03 Jun 2025 12:05:05 GMT",
+    "status": "downloaded",
+    "etag": "W/\"818191-1748952305000\"",
+    "checked_utc": "2026-12-04T09:28:42.2686544Z"
+  },
+  {
+    "symbol": "OSWALPUMPS",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0BYP01024_19JUN2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "568328",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0BYP01024_19JUN2025.pdf",
+    "last_modified": "Thu, 19 Jun 2025 13:05:05 GMT",
+    "status": "downloaded",
+    "etag": "W/\"568328-1750338305237\"",
+    "checked_utc": "2026-12-04T09:28:42.3509048Z"
+  },
+  {
+    "symbol": "ARIS",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0H9P01028_24JUN2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "829871",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0H9P01028_24JUN2025.pdf",
+    "last_modified": "Tue, 24 Jun 2025 13:45:06 GMT",
+    "status": "downloaded",
+    "etag": "W/\"829871-1750772706367\"",
+    "checked_utc": "2026-12-04T09:28:42.3795743Z"
+  },
+  {
+    "symbol": "ELLEN",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE236E01022_30JUN2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "538063",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE236E01022_30JUN2025.pdf",
+    "last_modified": "Mon, 30 Jun 2025 14:00:08 GMT",
+    "status": "downloaded",
+    "etag": "W/\"538063-1751292008523\"",
+    "checked_utc": "2026-12-04T09:28:42.4438566Z"
+  },
+  {
+    "symbol": "HDBFS",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE756I01012_01JUL2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "782879",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE756I01012_01JUL2025.pdf",
+    "last_modified": "Tue, 01 Jul 2025 14:40:06 GMT",
+    "status": "downloaded",
+    "etag": "W/\"782879-1751380806731\"",
+    "checked_utc": "2026-12-04T09:28:42.7214614Z"
+  },
+  {
+    "symbol": "SAMBHV",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE12NJ01018_01JUL2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "678903",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE12NJ01018_01JUL2025.pdf",
+    "last_modified": "Tue, 01 Jul 2025 14:05:06 GMT",
+    "status": "downloaded",
+    "etag": "W/\"678903-1751378706000\"",
+    "checked_utc": "2026-12-04T09:28:42.7040297Z"
+  },
+  {
+    "symbol": "TRAVELFOOD",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE103V01028_11JUL2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "1516028",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE103V01028_11JUL2025.pdf",
+    "last_modified": "Fri, 11 Jul 2025 13:10:35 GMT",
+    "status": "downloaded",
+    "etag": "W/\"1516028-1752239435637\"",
+    "checked_utc": "2026-12-04T09:28:43.2534141Z"
+  },
+  {
+    "symbol": "SMARTWORKS",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0NAZ01010_16JUL2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "615845",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0NAZ01010_16JUL2025.pdf",
+    "last_modified": "Wed, 16 Jul 2025 13:30:05 GMT",
+    "status": "downloaded",
+    "etag": "W/\"615845-1752672605000\"",
+    "checked_utc": "2026-12-04T09:28:43.2192526Z"
+  },
+  {
+    "symbol": "ANTHEM",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0CZ201020_18JUL2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "834711",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0CZ201020_18JUL2025.pdf",
+    "last_modified": "Fri, 18 Jul 2025 12:50:05 GMT",
+    "status": "downloaded",
+    "etag": "W/\"834711-1752843005000\"",
+    "checked_utc": "2026-12-04T09:28:43.2818502Z"
+  },
+  {
+    "symbol": "EBGNG",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE18JU01028_29JUL2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "810802",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE18JU01028_29JUL2025.pdf",
+    "last_modified": "Tue, 29 Jul 2025 13:40:05 GMT",
+    "status": "downloaded",
+    "etag": "W/\"810802-1753796405547\"",
+    "checked_utc": "2026-12-04T09:28:43.3188398Z"
+  },
+  {
+    "symbol": "INDIQUBE",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE06ST01018_29JUL2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "816136",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE06ST01018_29JUL2025.pdf",
+    "last_modified": "Tue, 29 Jul 2025 14:05:06 GMT",
+    "status": "downloaded",
+    "etag": "W/\"816136-1753797906187\"",
+    "checked_utc": "2026-12-04T09:28:43.4812810Z"
+  },
+  {
+    "symbol": "BRIGHOTEL",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE03NU01014_30JUL2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "858676",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE03NU01014_30JUL2025.pdf",
+    "last_modified": "Wed, 30 Jul 2025 13:30:05 GMT",
+    "status": "downloaded",
+    "etag": "W/\"858676-1753882205670\"",
+    "checked_utc": "2026-12-04T09:28:43.5632176Z"
+  },
+  {
+    "symbol": "SHANTIGOLD",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE06ZD01017_31JUL2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "524670",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE06ZD01017_31JUL2025.pdf",
+    "last_modified": "Thu, 31 Jul 2025 13:30:06 GMT",
+    "status": "downloaded",
+    "etag": "W/\"524670-1753968606445\"",
+    "checked_utc": "2026-12-04T09:28:43.7095463Z"
+  },
+  {
+    "symbol": "CPPLUS",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE819V01029_04AUG2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "633611",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE819V01029_04AUG2025.pdf",
+    "last_modified": "Mon, 04 Aug 2025 14:10:05 GMT",
+    "status": "downloaded",
+    "etag": "W/\"633611-1754316605586\"",
+    "checked_utc": "2026-12-04T09:28:43.7356766Z"
+  },
+  {
+    "symbol": "LAXMIINDIA",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE06WU01026_04AUG2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "496997",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE06WU01026_04AUG2025.pdf",
+    "last_modified": "Mon, 04 Aug 2025 14:20:35 GMT",
+    "status": "downloaded",
+    "etag": "W/\"496997-1754317235737\"",
+    "checked_utc": "2026-12-04T09:28:43.5897856Z"
+  },
+  {
+    "symbol": "MBEL",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE08N601015_05AUG2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "828718",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE08N601015_05AUG2025.pdf",
+    "last_modified": "Tue, 05 Aug 2025 13:25:05 GMT",
+    "status": "downloaded",
+    "etag": "W/\"828718-1754400305683\"",
+    "checked_utc": "2026-12-04T09:28:43.8316187Z"
+  },
+  {
+    "symbol": "LOTUSDEV",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0V9Q01010_05AUG2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "514721",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0V9Q01010_05AUG2025.pdf",
+    "last_modified": "Tue, 05 Aug 2025 13:40:35 GMT",
+    "status": "downloaded",
+    "etag": "W/\"514721-1754401235665\"",
+    "checked_utc": "2026-12-04T09:28:43.8024158Z"
+  },
+  {
+    "symbol": "ALLTIME",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0GV601021_13AUG2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "821449",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0GV601021_13AUG2025.pdf",
+    "last_modified": "Wed, 13 Aug 2025 13:50:09 GMT",
+    "status": "downloaded",
+    "etag": "W/\"821449-1755093009478\"",
+    "checked_utc": "2026-12-04T09:28:43.9892912Z"
+  },
+  {
+    "symbol": "JSWCEMENT",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE718I01012_13AUG2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "550478",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE718I01012_13AUG2025.pdf",
+    "last_modified": "Wed, 13 Aug 2025 13:50:07 GMT",
+    "status": "downloaded",
+    "etag": "W/\"550478-1755093007996\"",
+    "checked_utc": "2026-12-04T09:28:44.0663899Z"
+  },
+  {
+    "symbol": "GEMAROMA",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE06XZ01023_25AUG2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "545038",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE06XZ01023_25AUG2025.pdf",
+    "last_modified": "Mon, 25 Aug 2025 14:05:05 GMT",
+    "status": "downloaded",
+    "etag": "W/\"545038-1756130705334\"",
+    "checked_utc": "2026-12-04T09:28:44.2237415Z"
+  },
+  {
+    "symbol": "SHREEJISPG",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE1B6101010_25AUG2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "844150",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE1B6101010_25AUG2025.pdf",
+    "last_modified": "Mon, 25 Aug 2025 13:35:05 GMT",
+    "status": "downloaded",
+    "etag": "W/\"844150-1756128905584\"",
+    "checked_utc": "2026-12-04T09:28:44.4476977Z"
+  },
+  {
+    "symbol": "VIKRAMSOLR",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE078V01014_25AUG2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "545051",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE078V01014_25AUG2025.pdf",
+    "last_modified": "Mon, 25 Aug 2025 13:50:07 GMT",
+    "status": "downloaded",
+    "etag": "W/\"545051-1756129807639\"",
+    "checked_utc": "2026-12-04T09:28:44.4981395Z"
+  },
+  {
+    "symbol": "MEIL",
+    "attempts": [
+      {
+        "status": "unavailable",
+        "error": "Response status code does not indicate success: 404 (Not Found).",
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0PKD01011_27AUG2025.pdf"
+      },
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0PKD01011_26AUG2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "486945",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0PKD01011_26AUG2025.pdf",
+    "last_modified": "Tue, 26 Aug 2025 12:45:05 GMT",
+    "status": "downloaded",
+    "etag": "W/\"486945-1756212305737\"",
+    "checked_utc": "2026-12-04T09:28:45.0750618Z"
+  },
+  {
+    "symbol": "VIKRAN",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE01R501028_02SEP2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "544069",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE01R501028_02SEP2025.pdf",
+    "last_modified": "Tue, 02 Sep 2025 14:15:06 GMT",
+    "status": "downloaded",
+    "etag": "W/\"544069-1756822506022\"",
+    "checked_utc": "2026-12-04T09:28:44.6564767Z"
+  },
+  {
+    "symbol": "DEVX",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0VOV01021_16SEP2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "822814",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0VOV01021_16SEP2025.pdf",
+    "last_modified": "Tue, 16 Sep 2025 13:25:10 GMT",
+    "status": "downloaded",
+    "etag": "W/\"822814-1758029110116\"",
+    "checked_utc": "2026-12-04T09:28:44.7263913Z"
+  },
+  {
+    "symbol": "SHRINGARMS",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE1B3L01017_16SEP2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "583169",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE1B3L01017_16SEP2025.pdf",
+    "last_modified": "Tue, 16 Sep 2025 13:25:08 GMT",
+    "status": "downloaded",
+    "etag": "W/\"583169-1758029108516\"",
+    "checked_utc": "2026-12-04T09:28:44.8323018Z"
+  },
+  {
+    "symbol": "EUROPRATIK",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE198501012_22SEP2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "852972",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE198501012_22SEP2025.pdf",
+    "last_modified": "Mon, 22 Sep 2025 13:15:06 GMT",
+    "status": "downloaded",
+    "etag": "W/\"852972-1758546906351\"",
+    "checked_utc": "2026-12-04T09:28:44.9633734Z"
+  },
+  {
+    "symbol": "VMSTMT",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0SJA01013_23SEP2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "517414",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0SJA01013_23SEP2025.pdf",
+    "last_modified": "Tue, 23 Sep 2025 14:35:04 GMT",
+    "status": "downloaded",
+    "etag": "W/\"517414-1758638104849\"",
+    "checked_utc": "2026-12-04T09:28:45.0333078Z"
+  },
+  {
+    "symbol": "IVALUE",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/ADV_INE056801025_24SEP2025.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "content_length": "795538",
+    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE056801025_24SEP2025.pdf",
+    "last_modified": "Wed, 24 Sep 2025 13:00:05 GMT",
+    "status": "downloaded",
+    "etag": "W/\"795538-1758718805886\"",
+    "checked_utc": "2026-12-04T09:28:45.0430789Z"
+  }
+]

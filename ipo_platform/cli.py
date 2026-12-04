@@ -34,11 +34,12 @@ def handler(web, model_path):
             try:
                 model = load_model(model_path)
                 if parsed.path == "/api/health":
-                    return self.reply(200, {"status": "ok", "version": "2.0.0", "model_version": model["version"], "model_status": model["status"]})
+                    return self.reply(200, {"status": "ok", "version": "2.1.0", "model_version": model["version"], "model_status": model["status"]})
                 data = json.loads((web / "data/platform.json").read_text(encoding="utf-8"))
                 if parsed.path == "/api/ipos":
                     query = parse_qs(parsed.query)
-                    rows = data["verified"] if query.get("cohort") == ["verified"] else data["legacy"] if query.get("cohort") == ["legacy"] else data["verified"] + data["legacy"]
+                    reviewed = data['verified'] + data.get('verified_extension', [])
+                    rows = reviewed if query.get("cohort") == ["verified"] else data["legacy"] if query.get("cohort") == ["legacy"] else reviewed + data["legacy"]
                     search = query.get("query", [""])[0].casefold()
                     rows = [r for r in rows if search in (r["company"] + r["id"] + r["symbol"]).casefold()]
                     return self.reply(200, {"count": len(rows), "records": rows})
@@ -54,7 +55,7 @@ def handler(web, model_path):
                 if not 0 < length <= 16384:
                     return self.reply(413, {"error": "JSON body must be 1–16384 bytes"})
                 body = json.loads(self.rfile.read(length))
-                result = predict(load_model(model_path), body["features"], body["context"], official=body.get("official", False))
+                result = predict(load_model(model_path), body["features"], body.get("context",0), official=body.get("official", False),level=body.get('level',.9),asof=body.get('asof'))
                 self.reply(200, result)
             except (ValueError, KeyError, TypeError) as error:
                 self.reply(422, {"error": str(error)})
@@ -63,12 +64,13 @@ def handler(web, model_path):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--model',type=Path,default=ROOT/'platform_data/verified_model.json',help='Calibrated verified model by default; choose an older research artifact explicitly')
     commands = parser.add_subparsers(dest="command", required=True)
     serve = commands.add_parser("serve", help="Serve the app plus read-only research API on loopback")
     serve.add_argument("--port", type=int, default=8765)
     infer = commands.add_parser("predict", help="Research inference from a feature JSON file")
     infer.add_argument("--features", type=Path, required=True)
-    infer.add_argument("--context", type=float, required=True)
+    infer.add_argument("--context", type=float, default=0, help='Used by the older Huber artifact only')
     forecast = commands.add_parser("forecast", help="Record a contemporaneous, explicitly experimental forecast")
     forecast.add_argument("--snapshot", type=Path, required=True)
     forecast.add_argument("--context", type=float, required=True, help="Strictly lagged recent-outcome median, in percentage points")
@@ -100,7 +102,7 @@ def main():
     capture.add_argument("--directory", type=Path, default=ROOT / "work/source-cache")
     capture.add_argument("--db", type=Path, default=ROOT / "work/atlas.sqlite")
     args = parser.parse_args()
-    model_path = ROOT / "platform_data/model.json"
+    model_path = args.model
     if args.command == "serve":
         load_model(model_path)
         server = ThreadingHTTPServer(("127.0.0.1", args.port), handler(ROOT / "web", model_path))
@@ -123,7 +125,7 @@ def main():
                 snapshot = json.loads(args.snapshot.read_text())
                 model = load_model(model_path)
                 inputs = {name: record["value"] for name, record in snapshot["features"].items()}
-                result = predict(model, inputs, args.context, official=not args.experimental)
+                result = predict(model, inputs, args.context, official=not args.experimental,asof=snapshot['asof'])
                 print(ledger.forecast(snapshot, result["prediction_pp"], {**model, "context_pp": args.context}, experimental=args.experimental))
             elif args.command == "outcome":
                 print(ledger.outcome(args.forecast_id, args.close, json.loads(args.source.read_text())))

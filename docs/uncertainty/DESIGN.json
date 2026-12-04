@@ -1,0 +1,29 @@
+{
+  "scope": "retrospective; existing labels were inspected before this extension",
+  "selection": "last 40 legacy records listed in 2024 and first 60 in 2025, chronological; unique official identity and same listing date required; source availability determines inclusion",
+  "fit_years": [
+    2024
+  ],
+  "calibration_years": [
+    2025
+  ],
+  "test_years": [
+    2026
+  ],
+  "test_cohort": "original frozen 26 reviewed IPOs; no model selection on its outcomes",
+  "primary": "log1p, training-only standardization, Ridge alpha=10 fixed",
+  "comparators": [
+    "training historical median"
+  ],
+  "levels": [
+    0.8,
+    0.9
+  ],
+  "method": "split conformal absolute residual rank ceil((n_cal+1)*level); insufficient rank returns unbounded",
+  "minimum_train": 20,
+  "minimum_calibration": 20,
+  "promotion": "research only; no unconditional coverage claim under temporal shift",
+  "source_identity_sha256": "e790cd2563d2ca8f9b3d7c4f3b4449d6f6bdb60c69aae9755d00fd0dbf7c17ab",
+  "registered_candidates": 87,
+  "identity_exclusions": 13
+}
