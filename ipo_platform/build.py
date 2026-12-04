@@ -30,6 +30,9 @@ def build(output, ledger_path=None):
     plan, features, timing = audit()
     legacy = pd.read_csv(ROOT / "OUTPUT/IPO_MASTER_DATABASE.csv")
     data, _ = load_data(ROOT / "OUTPUT/IPO_MASTER_DATABASE.csv")
+    from evaluate_2026 import training_fingerprint
+    if training_fingerprint(data) != plan["training_sha256_canonical"]:
+        raise ValueError("Legacy training snapshot differs from the frozen research design")
     contextual = add_market_context(data)
     columns, estimator = models()["subscription_huber"]
     estimator = clone(estimator).fit(contextual[columns], contextual[TARGET] - contextual.recent_gain_median)
@@ -55,7 +58,8 @@ def build(output, ledger_path=None):
                     "observed_at": metadata[row["symbol"]]["checked_utc"], "timing_evidence": "archive_metadata", "review_status": "reviewed"}
         snapshot = {"schema_version": 1, "contract": CONTRACT, "isin": row["ISIN"], "symbol": row["symbol"],
                     "opening_at": row["Opening Date"] + "T00:00:00+05:30", "listing_at": row["Listing Date"] + "T00:00:00+05:30",
-                    "asof": row["prediction_asof_utc"], "features": {name: {**evidence, "value": row[name],
+                    "asof": row["prediction_asof_utc"], "features": {name: {**evidence,
+                    "source_page": 1 if name in FEATURES[:2] else int(row["source_page"]), "value": row[name],
                     "unit": "INR" if name == "Issue_Price" else "INR_crore" if name == "Issue_Amount_Cr" else "multiple"} for name in FEATURES}}
         snapshot["revision"] = 1
         snapshot_hash = validate_snapshot(snapshot)
