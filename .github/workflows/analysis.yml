@@ -28,3 +28,6 @@ jobs:
       - run: python stability_analysis.py
       - run: python verify_2026_sources.py
       - run: python evaluate_2026.py
+      - run: python -m ipo_platform.build
+      - run: python -m unittest test_platform
+      - run: node scripts/test-model.mjs

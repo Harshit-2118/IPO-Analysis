@@ -1,0 +1,133 @@
+"""Build the app from checked repository evidence. No network calls or invented records."""
+import argparse
+from datetime import datetime, timezone
+import json
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+from sklearn.base import clone
+
+from predictive_analysis import load_data, FEATURES, TARGET, models
+from stability_analysis import add_market_context
+from verify_2026_sources import audit
+from .contracts import CONTRACT, fingerprint, validate_snapshot
+from .inference import predict
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def records(frame):
+    return json.loads(frame.to_json(orient="records", date_format="iso"))
+
+
+def write(path, value):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(value, ensure_ascii=False, allow_nan=False, indent=2) + "\n", encoding="utf-8", newline="\n")
+
+
+def build(output, ledger_path=None):
+    plan, features, timing = audit()
+    legacy = pd.read_csv(ROOT / "OUTPUT/IPO_MASTER_DATABASE.csv")
+    data, _ = load_data(ROOT / "OUTPUT/IPO_MASTER_DATABASE.csv")
+    contextual = add_market_context(data)
+    columns, estimator = models()["subscription_huber"]
+    estimator = clone(estimator).fit(contextual[columns], contextual[TARGET] - contextual.recent_gain_median)
+    imputer, _, scaler, huber = estimator.steps[0][1], estimator.steps[1][1], estimator.steps[2][1], estimator.steps[3][1]
+    model = {"version": "legacy-centered-huber-research-v1", "status": "research_only", "features": FEATURES,
+             "contract": "legacy-semantics-unverified", "evaluation_contract": CONTRACT,
+             "trained_until": data["Listing Date"].max().date().isoformat() + "T23:59:59+05:30",
+             "training_n": len(data), "training_fingerprint": plan["training_sha256_canonical"],
+             "historical_median": float(data[TARGET].median()), "imputation_medians": imputer.statistics_.tolist(),
+             "missing_indicators": imputer.indicator_.features_.tolist(), "means": scaler.mean_.tolist(),
+             "scales": scaler.scale_.tolist(), "coefficients": huber.coef_.tolist(), "intercept": float(huber.intercept_),
+             "warning": "Legacy training definitions remain unresolved. Scenario estimates are experimental; no calibrated interval is available."}
+    model["artifact_hash"] = fingerprint(model)
+    metadata = {x["symbol"]: x for x in json.loads((ROOT / "data/evaluation_2026/publication_metadata.json").read_text())}
+    outcomes = pd.read_csv(ROOT / "data/evaluation_2026/outcomes.csv")
+    predictions = pd.read_csv(ROOT / "docs/evaluation_2026/predictions.csv")
+    predictions = predictions.loc[predictions.scenario.eq("primary_anchor_inclusive")].set_index("symbol")
+    counts = pd.read_csv(ROOT / "data/evaluation_2026/subscription_counts.csv")
+    snapshots, verified, parity = [], [], []
+    for row in features.to_dict("records"):
+        evidence = {"source_url": row["source_url"], "source_sha256": row["source_sha256"],
+                    "source_page": int(row["source_page"]), "published_at": row["source_last_modified_utc"],
+                    "observed_at": metadata[row["symbol"]]["checked_utc"], "timing_evidence": "archive_metadata", "review_status": "reviewed"}
+        snapshot = {"schema_version": 1, "contract": CONTRACT, "isin": row["ISIN"], "symbol": row["symbol"],
+                    "opening_at": row["Opening Date"] + "T00:00:00+05:30", "listing_at": row["Listing Date"] + "T00:00:00+05:30",
+                    "asof": row["prediction_asof_utc"], "features": {name: {**evidence, "value": row[name],
+                    "unit": "INR" if name == "Issue_Price" else "INR_crore" if name == "Issue_Amount_Cr" else "multiple"} for name in FEATURES}}
+        snapshot["revision"] = 1
+        snapshot_hash = validate_snapshot(snapshot)
+        snapshots.append({"snapshot_hash": snapshot_hash, "snapshot": snapshot})
+        prediction = predictions.loc[row["symbol"]]
+        point = predict(model, {name: row[name] for name in FEATURES}, float(prediction.recent_gain_median))
+        if not np.isclose(point["prediction_pp"], prediction.conservative_huber, atol=1e-6):
+            raise ValueError("Portable model does not reproduce recorded prediction")
+        parity.append({"features": {name: row[name] for name in FEATURES}, "context": float(prediction.recent_gain_median), "expected": point["prediction_pp"]})
+        price = outcomes.loc[outcomes.symbol.eq(row["symbol"])].iloc[0]
+        verified.append({"id": row["ISIN"], "symbol": row["symbol"], "company": row["Company"], "year": 2026,
+                         "listing_date": row["Listing Date"], "opening_date": row["Opening Date"], "cohort": "verified",
+                         "features": {name: row[name] for name in FEATURES}, "actual": float(prediction[TARGET]),
+                         "predictions": {name: float(prediction[name]) for name in ["historical_median", "annual_booster", "conservative_huber"]},
+                         "context": float(prediction.recent_gain_median), "listing_open": float(price.listing_open),
+                         "listing_close": float(price.listing_close), "price_source": price.source_url,
+                         "snapshot_hash": snapshot_hash, "snapshot": snapshot,
+                         "counts": records(counts.loc[counts.symbol.eq(row["symbol"])]), "timing": records(timing.loc[timing.symbol.eq(row["symbol"])])[0]})
+    legacy_records = []
+    for row in legacy.to_dict("records"):
+        identity = str(row["Company"]) + str(row["Opening Date"]) + str(row["Listing Date"])
+        legacy_records.append({"id": "legacy-" + fingerprint(identity)[:16], "company": row["Company"],
+                               "symbol": "", "year": int(row["Data_Year"]), "listing_date": str(row["Listing Date"])[:10],
+                               "opening_date": str(row["Opening Date"])[:10], "cohort": "legacy",
+                               "features": {name: None if pd.isna(row[name]) else float(row[name]) for name in FEATURES},
+                               "actual": None if pd.isna(row[TARGET]) else float(row[TARGET]),
+                               "listing_open": None if pd.isna(row["Listing_Open"]) else float(row["Listing_Open"]),
+                               "listing_close": None if pd.isna(row["Listing_Close"]) else float(row["Listing_Close"]), "source_file": row["Source_File"]})
+    contract = {"version": 1, "id": CONTRACT, "prediction_point": "After required final issue and subscription publication; before listing trading",
+                "feature_definitions": {"QIB_Subscription": "gross applied QIB plus anchor shares / original QIB plus anchor reserved shares",
+                  "NII_Subscription": "sum gross NII applied shares / sum original NII reserved shares",
+                  "RII_Subscription": "gross retail applied shares / original retail reserved shares",
+                  "Total_Subscription": "gross applied shares across included categories / original reserved shares across those categories"},
+                "legacy_policy": "Separate research track; never silently combine gross and accepted bids",
+                "timing_policy": "Retrospective archive metadata is not contemporaneous capture"}
+    exclusions = records(pd.read_csv(ROOT / "data/evaluation_2026/exclusions.csv"))
+    benchmarks = {"verified_2026": records(pd.read_csv(ROOT / "docs/evaluation_2026/metrics.csv")),
+                  "legacy_2019_2025": records(pd.read_csv(ROOT / "docs/stability/summary.csv")),
+                  "yearly": records(pd.read_csv(ROOT / "docs/stability/evaluation_years.csv")),
+                  "monthly": records(pd.read_csv(ROOT / "docs/evaluation_2026/monthly_metrics.csv"))}
+    from .verified_benchmark import evaluate
+    verified_benchmark = evaluate()
+    benchmarks["verified_only"] = verified_benchmark
+    write(ROOT / "docs/v2/verified_benchmark.json", verified_benchmark)
+    events = []
+    if ledger_path:
+        if not ledger_path.is_file():
+            raise ValueError("Requested ledger does not exist")
+        from .ledger import Ledger
+        ledger = Ledger(ledger_path)
+        try:
+            events = ledger.export()
+        finally:
+            ledger.close()
+    payload = {"schema_version": 1, "version": "2.0.0", "evidence_date": "2026-12-01", "contract": contract,
+               "legacy": legacy_records, "verified": verified, "exclusions": exclusions, "model": model,
+               "benchmarks": benchmarks, "ledger": events,
+               "prospective_status": "Recorded prospective events" if any(e["kind"] == "forecast" for e in events) else "No prospective forecasts published",
+               "coverage": {"registered": 28, "accepted": 26, "excluded": 2, "complete_universe": False,
+                            "missing_months": [6, 7, 8, 9], "selection": plan["sample_bias"]}}
+    payload["dataset_hash"] = fingerprint({"legacy": legacy_records, "verified": verified})
+    write(output / "data/platform.json", payload)
+    write(ROOT / "platform_data/model.json", model)
+    write(ROOT / "platform_data/contract.json", contract)
+    write(ROOT / "platform_data/snapshots.json", snapshots)
+    write(ROOT / "platform_data/parity_cases.json", parity)
+    print(json.dumps({"legacy": len(legacy_records), "verified": len(verified), "portable_parity_cases": len(parity), "dataset_hash": payload["dataset_hash"]}))
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output", type=Path, default=ROOT / "web")
+    parser.add_argument("--ledger", type=Path, help="Include an existing integrity-checked local ledger export")
+    args = parser.parse_args()
+    build(args.output, args.ledger)
