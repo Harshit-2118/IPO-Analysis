@@ -1,0 +1,106 @@
+{
+  "version": "verified-ridge-split-conformal-v1",
+  "model_type": "ridge",
+  "status": "research_only",
+  "features": [
+    "Issue_Price",
+    "Issue_Amount_Cr",
+    "QIB_Subscription",
+    "NII_Subscription",
+    "RII_Subscription",
+    "Total_Subscription"
+  ],
+  "contract": "nse-gross-pre-rejection-anchor-inclusive-v1",
+  "requires_complete_features": true,
+  "training_n": 23,
+  "trained_until": "2024-12-30T18:29:59+00:00",
+  "calibrated_until": "2025-09-25T18:29:59+00:00",
+  "training_fingerprint": "767d7e802a6b179559c00471aefe00ee2dfe847367eb417cf2cf30f24b630e75",
+  "calibration_fingerprint": "6d0c6fddcec9ed093639d572f298340eb9b046e3438a78a16325753e9fe836ae",
+  "historical_median": 22.96577946768059,
+  "imputation_medians": [
+    352.0,
+    838.912,
+    32.87623879866889,
+    44.72747533747793,
+    11.727211010636742,
+    26.314550942000785
+  ],
+  "missing_indicators": [],
+  "means": [
+    5.87512422649646,
+    7.14323896237841,
+    2.9832570747210383,
+    3.2794685591159296,
+    2.6252899613925047,
+    3.0151763371480578
+  ],
+  "scales": [
+    0.8238067691157906,
+    1.4100221430971025,
+    1.300280032563557,
+    1.8290359113759198,
+    1.542837018056134,
+    1.4118484934568427
+  ],
+  "coefficients": [
+    1.4601875865656317,
+    1.624801776591319,
+    8.220726442542512,
+    1.2039137119196772,
+    6.53678201964726,
+    5.750537997067201
+  ],
+  "intercept": 30.694698677295065,
+  "feature_ranges": {
+    "Issue_Price": {
+      "min": 61.0,
+      "max": 1960.0
+    },
+    "Issue_Amount_Cr": {
+      "min": 143.35,
+      "max": 27858.747
+    },
+    "QIB_Subscription": {
+      "min": 1.057168103633166,
+      "max": 110.3484093484148
+    },
+    "NII_Subscription": {
+      "min": 0.2160953304812034,
+      "max": 515.5639087775126
+    },
+    "RII_Subscription": {
+      "min": 0.1103062351066852,
+      "max": 200.93143559928444
+    },
+    "Total_Subscription": {
+      "min": 1.1407216653644543,
+      "max": 163.12838578512395
+    }
+  },
+  "warning": "Chronological split calibration; future nominal coverage is not guaranteed under market shift. Retrospective research only.",
+  "calibration": {
+    "method": "chronological_split_conformal_absolute_residual",
+    "model_fit_hash": "6050f1073ebdd0238ea341cb49f0212f2b4ec9b7a9dd162afb7cf19c6f0c97e3",
+    "cutoff": "2026-01-16T18:29:59+00:00",
+    "n": 39,
+    "levels": [
+      {
+        "level": 0.8,
+        "n": 39,
+        "rank": 32,
+        "radius_pp": 30.592671118404166,
+        "status": "calibrated"
+      },
+      {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated"
+      }
+    ],
+    "assumption": "Exchangeability is not established across IPO years"
+  },
+  "artifact_hash": "844914f8f8728bca01cede430a6bd25fb3f0519beb3db8f765ca2c4f00559c61"
+}

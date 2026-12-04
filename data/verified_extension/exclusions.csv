@@ -1,0 +1,26 @@
+symbol,company,isin,listing_date,year,reason
+BAJAJHFL,Bajaj Housing Finance Limited,INE377Y01014,2024-09-16,2024,Primary publication timing does not predate listing
+KROSS,Kross Limited,INE0O6601022,2024-09-16,2024,Primary publication timing does not predate listing
+TOLINS,Tolins Tyres Limited,INE0RWQ01014,2024-09-16,2024,Primary publication timing does not predate listing
+PNGJL,P N Gadgil Jewellers Limited,INE953R01016,2024-09-17,2024,Printed subscription ratio contradicts primary counts
+KRN,KRN Heat Exchanger and Refrigeration Limited,INE0Q3J01015,2024-10-03,2024,Initial-offer description unavailable
+GARUDA,Garuda Construction and Engineering Limited,INE0JVO01026,2024-10-15,2024,Primary category counts do not sum to the grand total
+DBEIL,Deepak Builders & Engineers India Limited,INE0OPA01027,2024-10-28,2024,Primary archive URL unavailable
+ACMESOLAR,Acme Solar Holdings Limited,INE622W01025,2024-11-13,2024,Official company identity is absent from source document
+EIEL,Enviro Infra Engineers Limited,INE0LLY01014,2024-11-29,2024,Primary archive URL unavailable
+SURAKSHA,Suraksha Diagnostic Limited,INE877V01027,2024-12-06,2024,Expected one identifiable primary subscription summary; found 0
+UNIMECH,Unimech Aerospace and Manufacturing Limited,INE0U3I01011,2024-12-31,2024,Expected one identifiable primary subscription summary; found 2
+QUADFUTURE,Quadrant Future Tek Limited,INE0LRY01011,2025-01-14,2025,Expected one identifiable primary subscription summary; found 2
+ATHERENERG,Ather Energy Limited,INE0LEZ01016,2025-05-06,2025,Separate anchor component could not be reconciled
+BELRISE,Belrise Industries Limited,INE894V01022,2025-05-28,2025,Official company identity is absent from source document
+PROSTARM,Prostarm Info Systems Limited,INE0BX301013,2025-06-03,2025,Opening date missing or ambiguous across source notices
+GLOBECIVIL,Globe Civil Projects Limited,INE0V3U01015,2025-07-01,2025,Opening date missing or ambiguous across source notices
+KALPATARU,Kalpataru Limited,INE227J01012,2025-07-01,2025,Opening date missing or ambiguous across source notices
+IGCL,Indogulf Cropsciences Limited,INE05J901018,2025-07-03,2025,No /Root object! - Is this really a PDF?
+CRIZAC,Crizac Limited,INE0S4R01014,2025-07-09,2025,Official company identity is absent from source document
+HILINFRA,Highway Infrastructure Limited,INE00RL01028,2025-08-12,2025,Expected one identifiable primary subscription summary; found 2
+BLUESTONE,BlueStone Jewellery and Lifestyle Limited,INE304W01038,2025-08-19,2025,Official company identity is absent from source document
+REGAAL,Regaal Resources Limited,INE0MHO01029,2025-08-20,2025,Expected one primary grand total
+PATELRMART,Patel Retail Limited,INE0R8B01010,2025-08-26,2025,Published issue amount fails gross-share reconciliation
+AHCL,Anlon Healthcare Limited,INE0Y8W01025,2025-09-03,2025,Primary archive URL unavailable
+AMANTA,Amanta Healthcare Limited,INE084K01015,2025-09-09,2025,Gross pre-rejection subscription definition not established

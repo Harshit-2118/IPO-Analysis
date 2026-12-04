@@ -104,6 +104,51 @@ def build(output, ledger_path=None):
     verified_benchmark = evaluate()
     benchmarks["verified_only"] = verified_benchmark
     write(ROOT / "docs/v2/verified_benchmark.json", verified_benchmark)
+    from .calibrated_model import run as calibrated_run
+    from .verified_data import load_extension, FOLDER
+    calibrated_model,uncertainty,calibration_rows=calibrated_run()
+    extension,extension_manifest=load_extension()
+    extension_counts=pd.read_csv(FOLDER/'subscription_counts.csv')
+    uncertainty_by_id={row['id']:row for row in uncertainty['predictions']}
+    for row in verified:
+        row['calibrated_prediction']=uncertainty_by_id[row['id']]
+        row['partition']='evaluation'
+    extension_rows=[]
+    for row in extension.to_dict('records'):
+        partition='training' if row['Listing Date'].year==2024 else 'calibration'
+        source={"source_url":row['source_url'],"source_sha256":row['source_sha256'],
+                "published_at":row['source_last_modified_utc'],"observed_at":row['observed_at'],
+                "timing_evidence":"archive_metadata","review_status":"reviewed"}
+        snapshot={"schema_version":1,"contract":CONTRACT,"isin":row['ISIN'],"symbol":row['symbol'],"revision":1,
+                  "opening_at":row['Opening Date'].date().isoformat()+'T00:00:00+05:30',
+                  "listing_at":row['Listing Date'].date().isoformat()+'T00:00:00+05:30',"asof":row['prediction_asof_utc'],
+                  "features":{name:{**source,"value":row[name],"source_page":int(row['pricing_source_page']) if name=='Issue_Price' else int(row['amount_source_page']) if name=='Issue_Amount_Cr' else int(row['source_page']),
+                  "unit":"INR" if name=='Issue_Price' else "INR_crore" if name=='Issue_Amount_Cr' else "multiple"} for name in FEATURES}}
+        snapshot_hash=validate_snapshot(snapshot)
+        snapshots.append({'snapshot_hash':snapshot_hash,'snapshot':snapshot})
+        modified=pd.Timestamp(row['source_last_modified_utc']);asof=pd.Timestamp(row['prediction_asof_utc'])
+        midnight=row['Listing Date'].tz_localize('Asia/Kolkata')
+        extension_rows.append({'id':row['ISIN'],'symbol':row['symbol'],'company':row['Company'],'year':row['Listing Date'].year,
+                               'listing_date':row['Listing Date'].date().isoformat(),'opening_date':row['Opening Date'].date().isoformat(),
+                               'cohort':'verified','partition':partition,'features':{name:row[name] for name in FEATURES},
+                               'actual':float(row[TARGET]),'predictions':{},'context':None,'calibrated_prediction':None,
+                               'listing_open':float(row['listing_open']),'listing_close':float(row['listing_close']),
+                               'price_source':row['source_url_price'],'snapshot_hash':snapshot_hash,'snapshot':snapshot,
+                               'counts':records(extension_counts.loc[extension_counts.symbol.eq(row['symbol'])]),
+                               'timing':{'source_modified_utc':modified.isoformat(),'prediction_asof_utc':asof.isoformat(),
+                               'listing_midnight_utc':midnight.tz_convert('UTC').isoformat(),
+                               'hours_before_listing_midnight':(midnight-asof).total_seconds()/3600}})
+    calibrated_parity=[]
+    for row in verified:
+        output_point=predict(calibrated_model,row['features'],0)
+        if abs(output_point['prediction_pp']-row['calibrated_prediction']['prediction_pp'])>1e-8:
+            raise ValueError('Portable calibrated model prediction mismatch')
+        calibrated_parity.append({'features':row['features'],'context':0,'expected':output_point['prediction_pp'],
+                                  'intervals':output_point['intervals']})
+    write(ROOT/'platform_data/verified_model.json',calibrated_model)
+    write(ROOT/'platform_data/verified_parity_cases.json',calibrated_parity)
+    write(ROOT/'docs/uncertainty/report.json',uncertainty)
+    write(ROOT/'docs/uncertainty/calibration_scores.json',calibration_rows)
     events = []
     if ledger_path:
         if not ledger_path.is_file():
@@ -114,13 +159,17 @@ def build(output, ledger_path=None):
             events = ledger.export()
         finally:
             ledger.close()
-    payload = {"schema_version": 1, "version": "2.0.0", "evidence_date": "2026-12-01", "contract": contract,
+    payload = {"schema_version": 1, "version": "2.1.0", "evidence_date": "2026-12-04", "contract": contract,
                "legacy": legacy_records, "verified": verified, "exclusions": exclusions, "model": model,
-               "benchmarks": benchmarks, "ledger": events,
+               "benchmarks": benchmarks, "ledger": events,"verified_extension":extension_rows,
+               "calibrated_model":calibrated_model,"uncertainty":uncertainty,"extension_audit":extension_manifest,
                "prospective_status": "Recorded prospective events" if any(e["kind"] == "forecast" for e in events) else "No prospective forecasts published",
                "coverage": {"registered": 28, "accepted": 26, "excluded": 2, "complete_universe": False,
                             "missing_months": [6, 7, 8, 9], "selection": plan["sample_bias"]}}
-    payload["dataset_hash"] = fingerprint({"legacy": legacy_records, "verified": verified})
+    payload['coverage']['all_registered']=28+extension_manifest['registered']+extension_manifest['identity_exclusions']
+    payload['coverage']['all_accepted']=len(verified)+len(extension_rows)
+    payload['coverage']['all_excluded']=payload['coverage']['all_registered']-payload['coverage']['all_accepted']
+    payload["dataset_hash"] = fingerprint({"legacy": legacy_records, "verified": verified,"verified_extension":extension_rows})
     write(output / "data/platform.json", payload)
     write(ROOT / "platform_data/model.json", model)
     write(ROOT / "platform_data/contract.json", contract)

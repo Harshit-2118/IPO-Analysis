@@ -49,11 +49,16 @@ class Ledger:
             raise ValueError("Invalid prediction")
         if not model.get("version") or instant(model["trained_until"]) >= instant(snapshot["asof"]):
             raise ValueError("Model training history is not available at prediction time")
+        if model.get('calibrated_until') and instant(model['calibrated_until'])>=instant(snapshot['asof']):
+            raise ValueError('Calibration outcomes are not available at prediction time')
         if model.get("contract") != snapshot["contract"] or model.get("status") != "approved":
             if not experimental:
                 raise ValueError("Model not approved for this contract; experimental opt-in required")
         payload = {"snapshot": snapshot, "snapshot_hash": snapshot_hash, "prediction_pp": prediction,
                    "model": model, "mode": "experimental" if experimental else "official"}
+        if model.get('calibration'):
+            from .uncertainty import intervals
+            payload['intervals']=intervals(prediction,model['calibration']['levels'])
         self.db.execute("BEGIN IMMEDIATE")
         try:
             events = self.export()

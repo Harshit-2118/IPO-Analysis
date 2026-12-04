@@ -1,0 +1,1281 @@
+{
+  "status": "retrospective_chronological_evaluation",
+  "design": {
+    "scope": "retrospective; existing labels were inspected before this extension",
+    "selection": "last 40 legacy records listed in 2024 and first 60 in 2025, chronological; unique official identity and same listing date required; source availability determines inclusion",
+    "fit_years": [
+      2024
+    ],
+    "calibration_years": [
+      2025
+    ],
+    "test_years": [
+      2026
+    ],
+    "test_cohort": "original frozen 26 reviewed IPOs; no model selection on its outcomes",
+    "primary": "log1p, training-only standardization, Ridge alpha=10 fixed",
+    "comparators": [
+      "training historical median"
+    ],
+    "levels": [
+      0.8,
+      0.9
+    ],
+    "method": "split conformal absolute residual rank ceil((n_cal+1)*level); insufficient rank returns unbounded",
+    "minimum_train": 20,
+    "minimum_calibration": 20,
+    "promotion": "research only; no unconditional coverage claim under temporal shift",
+    "source_identity_sha256": "e790cd2563d2ca8f9b3d7c4f3b4449d6f6bdb60c69aae9755d00fd0dbf7c17ab",
+    "registered_candidates": 87,
+    "identity_exclusions": 13
+  },
+  "data_manifest": {
+    "scope": "primary-source reconstruction, not recovered original CSV provenance",
+    "selection_plan": "docs/uncertainty/DESIGN.json",
+    "registered": 87,
+    "accepted": 62,
+    "excluded": 25,
+    "identity_exclusions": 13,
+    "accepted_by_year": {
+      "2025": 39,
+      "2024": 23
+    },
+    "review_status": "reviewed",
+    "universe_complete": false,
+    "reference_listing_count": 739,
+    "reference_is_not_an_IPO_universe": true,
+    "source_reference_sha256": "e790cd2563d2ca8f9b3d7c4f3b4449d6f6bdb60c69aae9755d00fd0dbf7c17ab",
+    "label_availability": "retrospective end of listing day convention; first archive release not certified",
+    "sha256": {
+      "candidate_registry.json": "492e8e7d8c8e184ef0acb507e327257e0d1b68f1c9899d7eb1815482626edd36",
+      "exclusions.csv": "d2d5cec9f11763ade661a4e00736adc22fa58af5f7b1c31264e1b177ca2ef15c",
+      "features.csv": "e7f80b04b592aa1bdc53698cc0d308c5927fa9c626256335d9ee726caca26b68",
+      "identity_exclusions.json": "9801c7f8a4d2e3eb0dfa3bb140a1c4a20ea70e36562f6e9c37d856567e7d458f",
+      "identity_snapshot.csv": "77d5b41922b4ed74016d277dda37f63bee2e2a6ad5d6bb8fff44c99a2d2cc5aa",
+      "legacy_reconciliation.csv": "0ab1c2c62e48f7a2cf3a71f24e81a2c8f62357bd99b1a6ae2b7d82c2ae380c62",
+      "listing_reference_coverage.csv": "daef20dbe2cdd3acf17e92b28d317c3184229a71d72941ac392059123cbb0634",
+      "outcomes.csv": "3b48cca1d7784c2f70503fadbef4072d87378b038c6d192cceff2943715bc8f1",
+      "price_sources.json": "7cb6a593af7f29c336080a6566baf5b4600e77b46e3140f2f0dc2229bf8ea4ae",
+      "publication_metadata.json": "50ecb802bd122ad54b122e247b068a91625cd8f7452f33e2e25745088b1ef799",
+      "subscription_counts.csv": "d63c5cc50f5b48ea3ceed912432687044f192965d148dd847454e6f141befa22"
+    },
+    "review_method": "Rendered subscription tables inspected for all 62 accepted notices; individual ratios and exact category totals checked; pricing matched to official NSE issue reference; source field locators recorded",
+    "reviewed_source_hashes": [
+      "dcfa09d400c5bf997e73f959ad0f34dfc1f3a44ea60204b8bcc0f7219c59c2cd",
+      "0d5c0f572067be020d9970878bf2436034f7e39aa7301ca1239184ec57419520",
+      "a7f6d617c6614eb7b2d1073cd5f4920817911e60bc329b4b44a9b728d073c563",
+      "a1a7a54b597b2066dc7d84470b01717e698972486572547766878de5893c7e7d",
+      "455fa4b8ed963f783c8ef2b167232b9f0b00a8664ebb9d8541cf965afd9ffa5c",
+      "19a1d4466eeb27a021918b49e51d37b01d8af8d43c7d0b4e8180bcb7d153949c",
+      "54963429fdb7830dcb1e282b19b1db3e8b8f65f43e60acf64411ab288e717e74",
+      "7d17cb199f7f4a8b6d024379471b56c7b4e180d14e960995e7140c6b595dc722",
+      "bd3ba6ba5c55480c4fa76607899a5de7f556b390d41121d465ac2995159214c8",
+      "6e9ae96be34766710b46ef00e93a187cc0fb817a1e24e14d7672128e4e8062d3",
+      "dd40f1b99f327a8ecb067289c79088f5c043877cb88e39faee784410bbc9b56f",
+      "91a7f6a2d0a4cda7ee91108c8d2a811ce57944329641c8e7f85972590f6bdb22",
+      "63c136dc9e1c50387241a316024f613ab57e38632dc51e6e62d0ec80c0f0840d",
+      "b10a5ff9997ab1194107a78ff2e86eb37e15440cdef02407ad58af14299f5b22",
+      "70f8045e9a5a24b8ec23d3bd43f44a5152237f849b1a75ae4f832822f272ab6c",
+      "89498c9c5934dd0188d4b3b5ebf1d15e2d70358209ca8f621fece64f7d1f8b02",
+      "2aa91cecae3a118c00e7cbee62d4e2510858fe57609ff681f6535f0c0d616ae5",
+      "2562e6b7a5138a683ce2b32031b76b8ad6ff5d14db91320b507844551b2b4b7e",
+      "b25cb02c53f35578935e928946f2dea3e08ec633b59f5f53738da157c41b1643",
+      "75b9b2114ed62f7e845f39cf7b08edcf2ac451d2ce6797818f4fbfe4ab4e379b",
+      "f6ccc06a04afa8171d8579321efc701aaaa625445aabc3ccb28822f79e67b692",
+      "6f8067ec6ae3862b7b696a4f1b1f7266c7e755caeb4d6445f6134f76779213a6",
+      "66dabe4fc650350a775d3198a17dca2dd0ca88ec5f663a8c06e530a03127e63c",
+      "7c00752625115d04bac8c029a237fc49f2f24ab1e222b35f40494bfce0f17995",
+      "6c9efa7ac9ef28ab6aa5e764fbc87be746197b52b1516289f87f22905e292a72",
+      "458a953fe01ecff8e398d6cb676e7219e1aca1f5f1b386e6d28b056bd943f73b",
+      "1529a1262ca6aca249ad2048ba16306fa903631f2dafb56374693d5710e00a27",
+      "ca3a7f140e160e8f6596ff05b7bcd03ec3ae89abd2aef74edb4d2ff75d06f988",
+      "d59d954ba3f5308420888bbd58a8d06bed7d401a1c443ba8906b2472aa358b72",
+      "f2e4d7da5d959b96df81c79cd6929a900059e1c79b5046c65598e5a7e6d2217c",
+      "b6649fb42a9a89475dd2a9792eb46c30779252ab3d9f20f2f555d3173e0d13db",
+      "c1ccf1ff64e665ea92b9893f5d038d5e7edd2a9ec65a147d7dd05bb173b30081",
+      "e8b0267e4928127455895cf75984075a21115fbf95bdae7bcfda2ee60842029b",
+      "98a46139457eb7b9e14c207efec137afbac9476fb30926131ccd8cf39e6b510d",
+      "9b1e99997c2c6bcfe7a6a6caba0801f93f24422a3529980764a5e64cd12d1c15",
+      "c569a83a8d90109323758f2217779cef7ef50c677e8b886e1e288f310514c81d",
+      "bf978b25d5a1917f920956b9491b02dc103e80b2ee8c26f11190139726e4e2b9",
+      "b400d45a0459e58e6ffdfd89bc780f8b51fbc8f0a4d949b6a4d7fb6499b10162",
+      "f6724d4cce2bb1d1cb74f51226c51207767759019cfd136f3399b383f1d52092",
+      "ab2d32da25db6272739216787d24b75f4d5c450ca917638126d6d1a51ff4854a",
+      "97c37dcc23d5a6a615b2346b45760e27e6e8b7a44674da960fba37a3a436ce71",
+      "76504d0ff00b9e31c697334557cab61e1d62b4b8864533b50fc145aeaf5d023e",
+      "088f22abb63c385aa8b79123d2fb7742b1bd5a5e3a1ae0edec0985760539bc87",
+      "758ede8ec1dee36bc684d60a4cc9efd11ecb2efb9f6100c1b3a3221d31d28e1d",
+      "be031f1b676278d4d0359e039f662afa511ca76e8a9d056ead84063490227a1e",
+      "fa03ccf34d1d0a793908adf7060ef383a2d62eebb6f42557c52eef1b6fabb6ab",
+      "6fc58a05df31ed20334dac57c883fc9625351d7fe2ee1f6fb7304044eb4aa854",
+      "f6eb3e89f719e4a22fb17b6a30eab402e0a2fa6e3e8593ee109c5ea521fc9d7a",
+      "b89d95b4cbe353580847d7f0a1872e4330329ca3567673b8b16c9bfb95ecb186",
+      "ec50dccd258de75c8ca531a6dbe55eef4ad1054a197093c4fd922ae2822da075",
+      "8c913ecc7d975dbbbf2bfbe22d538d146c4888c2c8031e5040c4daf4a00c8f6e",
+      "1317af6e329645c8df69c9ca708bfe667b504e2c5d4d5cd11e2c6f5e8b6a5645",
+      "425f8729c370e46a4136e58262dde27644f67afc838b77c396d4cc50eddd0d6b",
+      "e49ac904957e16902100203fa518854741e7d6296fbfd33c2a5ae372355d3a57",
+      "645fd920998498c94615844a17b69c43969bcb6d8b46cd99951b24237eb37a30",
+      "5f98b85fe2831023b013962335b4dc65a14c64aeeb64d1b4290bd8d59a974ef0",
+      "62ceccfcc109ea2fdc663bc75a93b8064304de1662ab533746342c866b1a4346",
+      "77a8877da6c172484e3787d05054b35273fc5cdb72756d444a0499ac328ba9aa",
+      "5ccf2f838349bc8d72571ff0570bf824c91468ea3a5a43e0cb62a1ba02647487",
+      "02c3b0641e4ad22481853a9eb27050d80674b76f7bfcf1cf389245696de64960",
+      "e456687bcccbea91a9d0ba72daa004c1aba09adc2f55a89fa5e241677c388801",
+      "a378a0caa175783534ae489be1876ae3c494ae63e093ace9ff3f9fc372777fb6"
+    ]
+  },
+  "fit_n": 23,
+  "calibration_n": 39,
+  "test_n": 26,
+  "training_last_label_available": "2024-12-30T18:29:59+00:00",
+  "calibration_first_prediction": "2025-01-06T18:29:59+00:00",
+  "calibration_last_label_available": "2025-09-25T18:29:59+00:00",
+  "test_first_prediction": "2026-01-16T18:29:59+00:00",
+  "fit_ids": [
+    "INE0QRL01017",
+    "INE850M01015",
+    "INE0CJF01024",
+    "INE939X01013",
+    "INE184O01015",
+    "INE0V6F01027",
+    "INE377N01017",
+    "INE497S01012",
+    "INE101I01011",
+    "INE00H001014",
+    "INE0ONG01011",
+    "INE0HLU01028",
+    "INE570L01029",
+    "INE01EA01019",
+    "INE115Q01022",
+    "INE037Z01029",
+    "INE284H01025",
+    "INE0TO701015",
+    "INE0JPD01013",
+    "INE454P01035",
+    "INE0V7W01012",
+    "INE0RB801010",
+    "INE781S01027"
+  ],
+  "calibration_ids": [
+    "INE622H01018",
+    "INE0WO601020",
+    "INE0RYC01010",
+    "INE0R4L01018",
+    "INE943P01029",
+    "INE274Y01021",
+    "INE093A01041",
+    "INE0SII01026",
+    "INE16SF01016",
+    "INE0INX01018",
+    "INE090501011",
+    "INE0BYP01024",
+    "INE0H9P01028",
+    "INE236E01022",
+    "INE756I01012",
+    "INE12NJ01018",
+    "INE103V01028",
+    "INE0NAZ01010",
+    "INE0CZ201020",
+    "INE18JU01028",
+    "INE06ST01018",
+    "INE03NU01014",
+    "INE06ZD01017",
+    "INE819V01029",
+    "INE06WU01026",
+    "INE08N601015",
+    "INE0V9Q01010",
+    "INE0GV601021",
+    "INE718I01012",
+    "INE06XZ01023",
+    "INE1B6101010",
+    "INE078V01014",
+    "INE0PKD01011",
+    "INE01R501028",
+    "INE0VOV01021",
+    "INE1B3L01017",
+    "INE198501012",
+    "INE0SJA01013",
+    "INE056801025"
+  ],
+  "test_ids": [
+    "INE05XR01022",
+    "INE121R01077",
+    "INE12UN01015",
+    "INE501X01029",
+    "INE212S01015",
+    "INE0P8B01020",
+    "INE647U01026",
+    "INE0UH301010",
+    "INE00XB01019",
+    "INE313L01016",
+    "INE0ADB01012",
+    "INE713R01022",
+    "INE05HV01027",
+    "INE05TO01019",
+    "INE921L01032",
+    "INE0H9F01037",
+    "INE25E901019",
+    "INE12F801023",
+    "INE0N2201019",
+    "INE28SO01013",
+    "INE18AK01028",
+    "INE0LDG01026",
+    "INE09PO01019",
+    "INE528L01027",
+    "INE0PKN01028",
+    "INE03K401026"
+  ],
+  "point_metrics": [
+    {
+      "model": "verified_ridge",
+      "n": 26,
+      "mae_pp": 13.413518044405814,
+      "rmse_pp": 17.642186173453798,
+      "r2": 0.36820323833302715,
+      "direction_accuracy": 0.6153846153846154
+    },
+    {
+      "model": "historical_median",
+      "n": 26,
+      "mae_pp": 26.02074439182001,
+      "rmse_pp": 28.852087576916297,
+      "r2": -0.6897679850856011,
+      "direction_accuracy": 0.46153846153846156
+    }
+  ],
+  "interval_metrics": [
+    {
+      "model": "verified_ridge",
+      "calibration_n": 39,
+      "radius_pp": 30.592671118404166,
+      "n": 26,
+      "covered": 22,
+      "nominal_coverage": 0.8,
+      "coverage": 0.8461538461538461,
+      "coverage_wilson_low": 0.6646880067178652,
+      "coverage_wilson_high": 0.9384996627642165,
+      "mean_width_pp": 61.18534223680833,
+      "interval_score_pp": 71.305205797208,
+      "status": "evaluated"
+    },
+    {
+      "model": "verified_ridge",
+      "calibration_n": 39,
+      "radius_pp": 32.28689789801256,
+      "n": 26,
+      "covered": 23,
+      "nominal_coverage": 0.9,
+      "coverage": 0.8846153846153846,
+      "coverage_wilson_low": 0.7102409678828635,
+      "coverage_wilson_high": 0.9599675537638938,
+      "mean_width_pp": 64.57379579602512,
+      "interval_score_pp": 80.15196057879217,
+      "status": "evaluated"
+    },
+    {
+      "model": "historical_median",
+      "calibration_n": 39,
+      "radius_pp": 28.165779467680593,
+      "n": 26,
+      "covered": 15,
+      "nominal_coverage": 0.8,
+      "coverage": 0.5769230769230769,
+      "coverage_wilson_low": 0.3894861374659171,
+      "coverage_wilson_high": 0.7445555668634343,
+      "mean_width_pp": 56.33155893536119,
+      "interval_score_pp": 95.97814182616864,
+      "status": "evaluated"
+    },
+    {
+      "model": "historical_median",
+      "calibration_n": 39,
+      "radius_pp": 31.695191232386478,
+      "n": 26,
+      "covered": 18,
+      "nominal_coverage": 0.9,
+      "coverage": 0.6923076923076923,
+      "coverage_wilson_low": 0.5001174167780164,
+      "coverage_wilson_high": 0.8349868440453624,
+      "mean_width_pp": 63.390382464772955,
+      "interval_score_pp": 116.2960990421306,
+      "status": "evaluated"
+    }
+  ],
+  "monthly": [
+    {
+      "month": "2026-01",
+      "n": 3,
+      "covered": 2,
+      "nominal_coverage": 0.8,
+      "coverage": 0.6666666666666666,
+      "coverage_wilson_low": 0.2076596008020477,
+      "coverage_wilson_high": 0.9385080552796037,
+      "mean_width_pp": 61.18534223680833,
+      "interval_score_pp": 64.44317790553093,
+      "status": "evaluated"
+    },
+    {
+      "month": "2026-01",
+      "n": 3,
+      "covered": 3,
+      "nominal_coverage": 0.9,
+      "coverage": 1.0,
+      "coverage_wilson_low": 0.4385029682449546,
+      "coverage_wilson_high": 1.0,
+      "mean_width_pp": 64.57379579602512,
+      "interval_score_pp": 64.57379579602512,
+      "status": "evaluated"
+    },
+    {
+      "month": "2026-02",
+      "n": 3,
+      "covered": 3,
+      "nominal_coverage": 0.8,
+      "coverage": 1.0,
+      "coverage_wilson_low": 0.4385029682449546,
+      "coverage_wilson_high": 1.0,
+      "mean_width_pp": 61.18534223680833,
+      "interval_score_pp": 61.18534223680833,
+      "status": "evaluated"
+    },
+    {
+      "month": "2026-02",
+      "n": 3,
+      "covered": 3,
+      "nominal_coverage": 0.9,
+      "coverage": 1.0,
+      "coverage_wilson_low": 0.4385029682449546,
+      "coverage_wilson_high": 1.0,
+      "mean_width_pp": 64.57379579602512,
+      "interval_score_pp": 64.57379579602512,
+      "status": "evaluated"
+    },
+    {
+      "month": "2026-03",
+      "n": 7,
+      "covered": 6,
+      "nominal_coverage": 0.8,
+      "coverage": 0.8571428571428571,
+      "coverage_wilson_low": 0.4868721707256811,
+      "coverage_wilson_high": 0.9743203756552565,
+      "mean_width_pp": 61.18534223680833,
+      "interval_score_pp": 73.87484549255706,
+      "status": "evaluated"
+    },
+    {
+      "month": "2026-03",
+      "n": 7,
+      "covered": 6,
+      "nominal_coverage": 0.9,
+      "coverage": 0.8571428571428571,
+      "coverage_wilson_low": 0.4868721707256811,
+      "coverage_wilson_high": 0.9743203756552565,
+      "mean_width_pp": 64.57379579602512,
+      "interval_score_pp": 85.11215436578432,
+      "status": "evaluated"
+    },
+    {
+      "month": "2026-04",
+      "n": 4,
+      "covered": 4,
+      "nominal_coverage": 0.8,
+      "coverage": 1.0,
+      "coverage_wilson_low": 0.5101091635454027,
+      "coverage_wilson_high": 1.0,
+      "mean_width_pp": 61.18534223680833,
+      "interval_score_pp": 61.18534223680833,
+      "status": "evaluated"
+    },
+    {
+      "month": "2026-04",
+      "n": 4,
+      "covered": 4,
+      "nominal_coverage": 0.9,
+      "coverage": 1.0,
+      "coverage_wilson_low": 0.5101091635454027,
+      "coverage_wilson_high": 1.0,
+      "mean_width_pp": 64.57379579602512,
+      "interval_score_pp": 64.57379579602512,
+      "status": "evaluated"
+    },
+    {
+      "month": "2026-05",
+      "n": 1,
+      "covered": 1,
+      "nominal_coverage": 0.8,
+      "coverage": 1.0,
+      "coverage_wilson_low": 0.20654931437723745,
+      "coverage_wilson_high": 1.0,
+      "mean_width_pp": 61.18534223680833,
+      "interval_score_pp": 61.18534223680833,
+      "status": "evaluated"
+    },
+    {
+      "month": "2026-05",
+      "n": 1,
+      "covered": 1,
+      "nominal_coverage": 0.9,
+      "coverage": 1.0,
+      "coverage_wilson_low": 0.20654931437723745,
+      "coverage_wilson_high": 1.0,
+      "mean_width_pp": 64.57379579602512,
+      "interval_score_pp": 64.57379579602512,
+      "status": "evaluated"
+    },
+    {
+      "month": "2026-10",
+      "n": 5,
+      "covered": 3,
+      "nominal_coverage": 0.8,
+      "coverage": 0.6,
+      "coverage_wilson_low": 0.2307242812760128,
+      "coverage_wilson_high": 0.882379225767352,
+      "mean_width_pp": 61.18534223680833,
+      "interval_score_pp": 94.08862679160487,
+      "status": "evaluated"
+    },
+    {
+      "month": "2026-10",
+      "n": 5,
+      "covered": 3,
+      "nominal_coverage": 0.9,
+      "coverage": 0.6,
+      "coverage_wilson_low": 0.2307242812760128,
+      "coverage_wilson_high": 0.882379225767352,
+      "mean_width_pp": 64.57379579602512,
+      "interval_score_pp": 116.82655066875103,
+      "status": "evaluated"
+    },
+    {
+      "month": "2026-11",
+      "n": 3,
+      "covered": 3,
+      "nominal_coverage": 0.8,
+      "coverage": 1.0,
+      "coverage_wilson_low": 0.4385029682449546,
+      "coverage_wilson_high": 1.0,
+      "mean_width_pp": 61.18534223680833,
+      "interval_score_pp": 61.18534223680833,
+      "status": "evaluated"
+    },
+    {
+      "month": "2026-11",
+      "n": 3,
+      "covered": 3,
+      "nominal_coverage": 0.9,
+      "coverage": 1.0,
+      "coverage_wilson_low": 0.4385029682449546,
+      "coverage_wilson_high": 1.0,
+      "mean_width_pp": 64.57379579602512,
+      "interval_score_pp": 64.57379579602512,
+      "status": "evaluated"
+    }
+  ],
+  "predictions": [
+    {
+      "id": "INE05XR01022",
+      "symbol": "BHARATCOAL",
+      "listing_date": "2026-01-19",
+      "prediction_asof": "2026-01-16T18:29:59+00:00",
+      "actual_pp": 76.43478260869566,
+      "prediction_pp": 51.31018479636347,
+      "baseline_pp": 22.96577946768059,
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": 20.717513677959307,
+          "upper_pp": 81.90285591476764
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": 19.02328689835091,
+          "upper_pp": 83.59708269437604
+        }
+      ],
+      "outside_source_range": [
+        "Issue_Price",
+        "QIB_Subscription"
+      ]
+    },
+    {
+      "id": "INE121R01077",
+      "symbol": "AMAGI",
+      "listing_date": "2026-01-21",
+      "prediction_asof": "2026-01-20T18:29:59+00:00",
+      "actual_pp": -3.5318559556786755,
+      "prediction_pp": 28.03816586334227,
+      "baseline_pp": 22.96577946768059,
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -2.554505255061894,
+          "upper_pp": 58.63083698174644
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -4.24873203467029,
+          "upper_pp": 60.32506376135483
+        }
+      ],
+      "outside_source_range": []
+    },
+    {
+      "id": "INE12UN01015",
+      "symbol": "SHADOWFAX",
+      "listing_date": "2026-01-28",
+      "prediction_asof": "2026-01-27T18:29:59+00:00",
+      "actual_pp": -11.306451612903224,
+      "prediction_pp": 2.441891833563112,
+      "baseline_pp": 22.96577946768059,
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -28.150779284841054,
+          "upper_pp": 33.034562951967274
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -29.84500606444945,
+          "upper_pp": 34.728789731575674
+        }
+      ],
+      "outside_source_range": []
+    },
+    {
+      "id": "INE501X01029",
+      "symbol": "AYE",
+      "listing_date": "2026-02-16",
+      "prediction_asof": "2026-02-13T18:29:59+00:00",
+      "actual_pp": -0.06976744186046879,
+      "prediction_pp": -5.259021707985909,
+      "baseline_pp": 22.96577946768059,
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -35.85169282639008,
+          "upper_pp": 25.333649410418257
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -37.54591960599847,
+          "upper_pp": 27.027876190026653
+        }
+      ],
+      "outside_source_range": [
+        "NII_Subscription",
+        "Total_Subscription"
+      ]
+    },
+    {
+      "id": "INE212S01015",
+      "symbol": "FRACTAL",
+      "listing_date": "2026-02-16",
+      "prediction_asof": "2026-02-13T18:29:59+00:00",
+      "actual_pp": -5.872222222222224,
+      "prediction_pp": 4.68138222528605,
+      "baseline_pp": 22.96577946768059,
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -25.911288893118115,
+          "upper_pp": 35.27405334369021
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -27.60551567272651,
+          "upper_pp": 36.96828012329861
+        }
+      ],
+      "outside_source_range": []
+    },
+    {
+      "id": "INE0P8B01020",
+      "symbol": "GAUDIUMIVF",
+      "listing_date": "2026-02-27",
+      "prediction_asof": "2026-02-26T18:29:59+00:00",
+      "actual_pp": 1.5949367088607724,
+      "prediction_pp": 4.8264550387048395,
+      "baseline_pp": 22.96577946768059,
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -25.766216079699326,
+          "upper_pp": 35.419126157109005
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -27.460442859307722,
+          "upper_pp": 37.113352936717405
+        }
+      ],
+      "outside_source_range": []
+    },
+    {
+      "id": "INE647U01026",
+      "symbol": "CLEANMAX",
+      "listing_date": "2026-03-02",
+      "prediction_asof": "2026-02-27T18:29:59+00:00",
+      "actual_pp": -17.616334283000946,
+      "prediction_pp": -0.8323725328875469,
+      "baseline_pp": 22.96577946768059,
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -31.425043651291713,
+          "upper_pp": 29.76029858551662
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -33.11927043090011,
+          "upper_pp": 31.454525365125015
+        }
+      ],
+      "outside_source_range": [
+        "RII_Subscription",
+        "Total_Subscription"
+      ]
+    },
+    {
+      "id": "INE0UH301010",
+      "symbol": "OMNI",
+      "listing_date": "2026-03-05",
+      "prediction_asof": "2026-03-04T18:29:59+00:00",
+      "actual_pp": -9.722466960352417,
+      "prediction_pp": -3.8049211747784355,
+      "baseline_pp": 22.96577946768059,
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -34.3975922931826,
+          "upper_pp": 26.78774994362573
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -36.091819072791,
+          "upper_pp": 28.481976723234126
+        }
+      ],
+      "outside_source_range": []
+    },
+    {
+      "id": "INE00XB01019",
+      "symbol": "SEDEMAC",
+      "listing_date": "2026-03-11",
+      "prediction_asof": "2026-03-10T18:29:59+00:00",
+      "actual_pp": 7.3298816568047265,
+      "prediction_pp": 4.575048500656813,
+      "baseline_pp": 22.96577946768059,
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -26.017622617747353,
+          "upper_pp": 35.167719619060975
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -27.71184939735575,
+          "upper_pp": 36.861946398669375
+        }
+      ],
+      "outside_source_range": []
+    },
+    {
+      "id": "INE313L01016",
+      "symbol": "RSL",
+      "listing_date": "2026-03-19",
+      "prediction_asof": "2026-03-18T18:29:59+00:00",
+      "actual_pp": -7.352459016393443,
+      "prediction_pp": -4.705381432176779,
+      "baseline_pp": 22.96577946768059,
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -35.29805255058095,
+          "upper_pp": 25.887289686227387
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -36.99227933018934,
+          "upper_pp": 27.581516465835783
+        }
+      ],
+      "outside_source_range": [
+        "Total_Subscription"
+      ]
+    },
+    {
+      "id": "INE0ADB01012",
+      "symbol": "INNOVISION",
+      "listing_date": "2026-03-23",
+      "prediction_asof": "2026-03-20T18:29:59+00:00",
+      "actual_pp": -27.89980732177264,
+      "prediction_pp": 11.575516075655639,
+      "baseline_pp": 22.96577946768059,
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -19.017155042748527,
+          "upper_pp": 42.168187194059804
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -20.711381822356923,
+          "upper_pp": 43.8624139736682
+        }
+      ],
+      "outside_source_range": []
+    },
+    {
+      "id": "INE713R01022",
+      "symbol": "GSPCROP",
+      "listing_date": "2026-03-24",
+      "prediction_asof": "2026-03-23T18:29:59+00:00",
+      "actual_pp": 11.328125,
+      "prediction_pp": -2.982509524057491,
+      "baseline_pp": 22.96577946768059,
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -33.57518064246166,
+          "upper_pp": 27.610161594346675
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -35.26940742207005,
+          "upper_pp": 29.30438837395507
+        }
+      ],
+      "outside_source_range": []
+    },
+    {
+      "id": "INE05HV01027",
+      "symbol": "CMPDI",
+      "listing_date": "2026-03-30",
+      "prediction_asof": "2026-03-27T18:29:59+00:00",
+      "actual_pp": -10.43023255813953,
+      "prediction_pp": -3.274023391359691,
+      "baseline_pp": 22.96577946768059,
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -33.86669450976386,
+          "upper_pp": 27.318647727044475
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -35.56092128937225,
+          "upper_pp": 29.01287450665287
+        }
+      ],
+      "outside_source_range": [
+        "Total_Subscription"
+      ]
+    },
+    {
+      "id": "INE05TO01019",
+      "symbol": "AEROPLANE",
+      "listing_date": "2026-04-02",
+      "prediction_asof": "2026-04-01T18:29:59+00:00",
+      "actual_pp": -15.094339622641506,
+      "prediction_pp": 0.10913473995271517,
+      "baseline_pp": 22.96577946768059,
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -30.48353637845145,
+          "upper_pp": 30.70180585835688
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -32.17776315805985,
+          "upper_pp": 32.39603263796528
+        }
+      ],
+      "outside_source_range": []
+    },
+    {
+      "id": "INE921L01032",
+      "symbol": "POWERICA",
+      "listing_date": "2026-04-02",
+      "prediction_asof": "2026-04-01T18:29:59+00:00",
+      "actual_pp": -1.2658227848101222,
+      "prediction_pp": -1.3241542250960805,
+      "baseline_pp": 22.96577946768059,
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -31.916825343500246,
+          "upper_pp": 29.268516893308085
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -33.61105212310864,
+          "upper_pp": 30.96274367291648
+        }
+      ],
+      "outside_source_range": []
+    },
+    {
+      "id": "INE0H9F01037",
+      "symbol": "SAIPARENT",
+      "listing_date": "2026-04-02",
+      "prediction_asof": "2026-04-01T18:29:59+00:00",
+      "actual_pp": 3.4948979591836737,
+      "prediction_pp": -5.1926919978929575,
+      "baseline_pp": 22.96577946768059,
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -35.78536311629712,
+          "upper_pp": 25.399979120511208
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -37.47958989590552,
+          "upper_pp": 27.094205900119604
+        }
+      ],
+      "outside_source_range": [
+        "Total_Subscription"
+      ]
+    },
+    {
+      "id": "INE25E901019",
+      "symbol": "OMPOWER",
+      "listing_date": "2026-04-17",
+      "prediction_asof": "2026-04-16T18:29:59+00:00",
+      "actual_pp": 10.502857142857147,
+      "prediction_pp": 0.3169015650257947,
+      "baseline_pp": 22.96577946768059,
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -30.27576955337837,
+          "upper_pp": 30.90957268342996
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -31.969996332986767,
+          "upper_pp": 32.60379946303836
+        }
+      ],
+      "outside_source_range": []
+    },
+    {
+      "id": "INE12F801023",
+      "symbol": "KISSHT",
+      "listing_date": "2026-05-08",
+      "prediction_asof": "2026-05-07T18:29:59+00:00",
+      "actual_pp": 22.00584795321636,
+      "prediction_pp": 15.15725664770483,
+      "baseline_pp": 22.96577946768059,
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -15.435414470699335,
+          "upper_pp": 45.749927766108996
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -17.12964125030773,
+          "upper_pp": 47.444154545717396
+        }
+      ],
+      "outside_source_range": []
+    },
+    {
+      "id": "INE0N2201019",
+      "symbol": "FUSIONCX",
+      "listing_date": "2026-10-22",
+      "prediction_asof": "2026-10-21T18:29:59+00:00",
+      "actual_pp": 0.22491349480968648,
+      "prediction_pp": 7.922322920257258,
+      "baseline_pp": 22.96577946768059,
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -22.670348198146907,
+          "upper_pp": 38.51499403866143
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -24.364574977755304,
+          "upper_pp": 40.20922081826982
+        }
+      ],
+      "outside_source_range": []
+    },
+    {
+      "id": "INE28SO01013",
+      "symbol": "BONFIG",
+      "listing_date": "2026-10-23",
+      "prediction_asof": "2026-10-22T18:29:59+00:00",
+      "actual_pp": -1.9624573378839605,
+      "prediction_pp": 37.7125670903213,
+      "baseline_pp": 22.96577946768059,
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": 7.119895971917135,
+          "upper_pp": 68.30523820872547
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": 5.425669192308739,
+          "upper_pp": 69.99946498833387
+        }
+      ],
+      "outside_source_range": []
+    },
+    {
+      "id": "INE18AK01028",
+      "symbol": "HDFIRE",
+      "listing_date": "2026-10-21",
+      "prediction_asof": "2026-10-19T18:29:59+00:00",
+      "actual_pp": 13.191881918819192,
+      "prediction_pp": 51.153842004820525,
+      "baseline_pp": 22.96577946768059,
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": 20.56117088641636,
+          "upper_pp": 81.74651312322469
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": 18.866944106807964,
+          "upper_pp": 83.44073990283309
+        }
+      ],
+      "outside_source_range": []
+    },
+    {
+      "id": "INE0LDG01026",
+      "symbol": "TONBO",
+      "listing_date": "2026-10-23",
+      "prediction_asof": "2026-10-22T18:29:59+00:00",
+      "actual_pp": 61.97142857142857,
+      "prediction_pp": 53.95242090226971,
+      "baseline_pp": 22.96577946768059,
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": 23.359749783865542,
+          "upper_pp": 84.54509202067388
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": 21.665523004257146,
+          "upper_pp": 86.23931880028226
+        }
+      ],
+      "outside_source_range": [
+        "QIB_Subscription"
+      ]
+    },
+    {
+      "id": "INE09PO01019",
+      "symbol": "ZETWERK",
+      "listing_date": "2026-10-23",
+      "prediction_asof": "2026-10-22T18:29:59+00:00",
+      "actual_pp": -8.443708609271528,
+      "prediction_pp": 1.9143431326305844,
+      "baseline_pp": 22.96577946768059,
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -28.67832798577358,
+          "upper_pp": 32.50701425103475
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -30.372554765381977,
+          "upper_pp": 34.201241030643146
+        }
+      ],
+      "outside_source_range": []
+    },
+    {
+      "id": "INE528L01027",
+      "symbol": "EDELALTS",
+      "listing_date": "2026-11-02",
+      "prediction_asof": "2026-10-30T18:29:59+00:00",
+      "actual_pp": 3.7717717717717703,
+      "prediction_pp": 12.394766740245895,
+      "baseline_pp": 22.96577946768059,
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -18.19790437815827,
+          "upper_pp": 42.98743785865006
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -19.892131157766666,
+          "upper_pp": 44.681664638258454
+        }
+      ],
+      "outside_source_range": []
+    },
+    {
+      "id": "INE0PKN01028",
+      "symbol": "SFCTECH",
+      "listing_date": "2026-11-03",
+      "prediction_asof": "2026-11-02T18:29:59+00:00",
+      "actual_pp": 29.121212121212125,
+      "prediction_pp": 15.185257590534338,
+      "baseline_pp": 22.96577946768059,
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -15.407413527869828,
+          "upper_pp": 45.777928708938504
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -17.101640307478224,
+          "upper_pp": 47.4721554885469
+        }
+      ],
+      "outside_source_range": []
+    },
+    {
+      "id": "INE03K401026",
+      "symbol": "MAHACOAL",
+      "listing_date": "2026-11-27",
+      "prediction_asof": "2026-11-26T18:29:59+00:00",
+      "actual_pp": -2.573529411764708,
+      "prediction_pp": 0.4606687640048506,
+      "baseline_pp": 22.96577946768059,
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -30.132002354399315,
+          "upper_pp": 31.053339882409016
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -31.82622913400771,
+          "upper_pp": 32.74756666201741
+        }
+      ],
+      "outside_source_range": []
+    }
+  ],
+  "caveats": [
+    "All periods were inspected before this extension; this is not a prospective validation",
+    "Market shift and dependence can invalidate exchangeability-based nominal guarantees",
+    "Wilson coverage intervals treat observations as independent; IPOs can share market conditions",
+    "Primary-source availability sampling is not a complete IPO universe",
+    "Listing-day-end outcome availability is a retrospective convention, not first-release proof"
+  ]
+}

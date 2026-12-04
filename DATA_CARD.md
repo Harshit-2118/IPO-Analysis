@@ -38,3 +38,7 @@ The additional 2025 file contains 103 records dated January 7 through December 1
 ## Independently sourced 2026 evaluation
 
 The separate 26-record 2026 cohort has primary allotment-notice URLs, source hashes, reviewed category counts, observed archive timestamps and official listing-day bhavcopies. Publication gates pass at date level for all accepted records; exact first-publication times remain unproven. Two legacy retail checks match after-rejection figures, while the new cohort explicitly uses gross bids. Original legacy export provenance and full feature equivalence remain unresolved. See [the 2026 verification report](EVALUATION_2026.md) for the sample selection, exclusions and measured transfer performance.
+
+## V2.1 primary-source reconstruction
+
+A separate [reviewed extension](docs/uncertainty/README.md) adds 62 IPOs (23 in 2024, 39 in 2025) under the gross-bid contract. Together with the original 26 reviewed 2026 records, the platform displays 88 accepted of 128 registered candidates. This is an availability sample, not a complete IPO universe. Legacy CSV values and their unresolved original provenance remain unchanged. Primary-source reconstruction is not recovery of the original CSV export. Exact first publication remains uncertified.

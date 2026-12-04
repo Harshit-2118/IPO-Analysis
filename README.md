@@ -4,9 +4,11 @@
 
 [Open the interactive app](https://ipo-atlas-harshit-v2.christuniver-9180.chatgpt.site) · [V2 release and reproduction](docs/v2/RELEASE.md) · [Architecture](docs/v2/ARCHITECTURE.md) · [Product requirements](docs/v2/PRD.md)
 
-The v2 research app includes a searchable explorer, source and timing drill-downs, separate chronological model comparisons, a saved-model scenario calculator and a prospective ledger. It keeps the 747 legacy records and 26 primary-source-reviewed records in distinct evidence tracks. Historical estimates are not relabelled as prospective forecasts.
+The v2 research app includes a searchable explorer, source and timing drill-downs, separate chronological model comparisons, a saved-model scenario calculator and a prospective ledger. It keeps the 747 legacy records and 88 primary-source-reviewed records across 2024–2026 in distinct evidence tracks. Historical estimates are not relabelled as prospective forecasts.
 
-The saved model remains research-only. Original legacy provenance, full feature equivalence, population completeness and calibrated per-IPO uncertainty remain unresolved. No prospective forecasts have been published. [Read the implemented scope and remaining research gates](docs/v2/RELEASE.md).
+The saved model remains research-only. Original legacy provenance, full feature equivalence, population completeness and prospective coverage remain unresolved. No prospective forecasts have been published. [Read the implemented scope and remaining research gates](docs/v2/RELEASE.md).
+
+**V2.1: primary-source expansion and calibrated uncertainty.** Fit on 23 reviewed 2024 IPOs, calibrate on 39 from 2025, and evaluate on the fixed 26-record 2026 cohort. The verified Ridge has 13.41 pp MAE; its 90% nominal intervals cover 23/26 outcomes (88.5%), with mean width 64.57 pp. The earlier legacy-trained models retain lower point errors. Temporal-shift coverage is not guaranteed. [Read the design, source exclusions and full uncertainty report](docs/uncertainty/README.md).
 
 ```bash
 python -m pip install -r requirements-analysis.txt

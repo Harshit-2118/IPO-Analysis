@@ -17,3 +17,4 @@ platform_data/snapshots.json
 platform_data/parity_cases.json
 *.sqlite
 *.sqlite-*
+platform_data/verified_parity_cases.json
