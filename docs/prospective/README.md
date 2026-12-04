@@ -4,7 +4,7 @@ The [protocol](PROTOCOL.json) was independently published in GitHub commit [4cb8
 
 ## What is operationally configured
 
-`.github/workflows/prospective.yml` runs at **01:17 and 13:17 UTC daily** (06:47 and 18:47 IST) after merge into the default branch. It can also be dispatched manually on `main`. The three modes are `collect`, `forecast`, and `monitor`.
+`.github/workflows/prospective.yml` runs at **01:17 and 13:17 UTC daily** (06:47 and 18:47 IST) after merge into the default branch. It can also be dispatched manually on `main`. The three modes are `collect`, `forecast`, and `monitor`. A maintainer can also commit an auditable request under `data/prospective/collection_requests/` on `main` to start collection with existing repository access. This path always runs collect mode; request-file contents cannot select forecast mode or supply arbitrary commands.
 
 1. **Collect** captures current, upcoming and past NSE issue feeds plus the official IPO advertisement register. It keeps security types, conflicting metadata, missing dates and discovery failures. For pending candidates it archives available basis notices; it never treats live subscription bids or price ranges as final reviewed inputs.
 2. **Review** is a maintainer operation against the archived documents. Extraction or a successful download does not grant review. The initial committed observation contains ten corroborated in-scope candidates awaiting final facts/review; it contains no forecast.

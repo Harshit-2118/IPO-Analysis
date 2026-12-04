@@ -1,5 +1,8 @@
 name: Prospective IPO study
 on:
+  push:
+    branches: [main]
+    paths: ["data/prospective/collection_requests/**"]
   schedule:
     - cron: '17 1,13 * * *'
   workflow_dispatch:
