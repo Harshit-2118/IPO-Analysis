@@ -43,7 +43,8 @@ def category_counts(rows, page, symbol):
             raise ValueError("Non-integer or non-positive reserved share counts")
         if reported is not None and abs(demand / allocation - reported) > .025:
             raise ValueError("Printed subscription ratio contradicts primary counts")
-        role = "total" if "total" in label else "nii" if "noninstitution" in label else "retail" if "retail" in label else "qib" if "qualified" in label or "qib" in label else "anchor" if "anchor" in label else "other"
+        anchor = 'anchor' in label and not any(term in label for term in ['excluding','exanchor','including','inclusive','inclanchor'])
+        role = "total" if "total" in label else "nii" if "noninstitution" in label else "retail" if "retail" in label else "anchor" if anchor else "qib" if "qualified" in label or "qib" in label else "other"
         parsed.append({"symbol": symbol, "role": role, "applied_shares": int(demand),
                        "reserved_shares": int(allocation), "reported_times": reported, "source_page": page})
         if is_total and str(row[applied] or '').strip() in {'','-'}:

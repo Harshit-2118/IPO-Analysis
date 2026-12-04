@@ -1,0 +1,90 @@
+{
+  "study_id": "ipo-atlas-prospective-v1",
+  "asof": "2026-12-04T13:55:07.607588+00:00",
+  "universe_complete": false,
+  "forecast_count": 0,
+  "resolved_count": 0,
+  "unresolved_count": 0,
+  "mae_pp": null,
+  "rmse_pp": null,
+  "direction_accuracy": null,
+  "baseline_mae_pp": {
+    "frozen_2024_training_median": null,
+    "zero_listing_gain": null
+  },
+  "paired_mae_improvement_pp": {
+    "frozen_2024_training_median": null,
+    "zero_listing_gain": null
+  },
+  "strata": [],
+  "intervals": [
+    {
+      "level": 0.8,
+      "n": 0,
+      "covered": 0,
+      "coverage": null,
+      "mean_width_pp": null,
+      "interval_score_pp": null
+    },
+    {
+      "level": 0.9,
+      "n": 0,
+      "covered": 0,
+      "coverage": null,
+      "mean_width_pp": null,
+      "interval_score_pp": null
+    }
+  ],
+  "eligible_observed_candidates": 10,
+  "missing_forecasts": [
+    {
+      "candidate_key": "ENCUBE:2026-12-03",
+      "status": "awaiting_final_facts_review_or_listing_date"
+    },
+    {
+      "candidate_key": "GUJVICTORY:2026-12-07",
+      "status": "awaiting_final_facts_review_or_listing_date"
+    },
+    {
+      "candidate_key": "INTEGRIS:2026-12-04",
+      "status": "awaiting_final_facts_review_or_listing_date"
+    },
+    {
+      "candidate_key": "MATANGI:2026-12-01",
+      "status": "awaiting_final_facts_review_or_listing_date"
+    },
+    {
+      "candidate_key": "MEHTAHITEC:2026-12-08",
+      "status": "awaiting_final_facts_review_or_listing_date"
+    },
+    {
+      "candidate_key": "MILEGEARS:2026-12-08",
+      "status": "awaiting_final_facts_review_or_listing_date"
+    },
+    {
+      "candidate_key": "MONOMARK:2026-12-02",
+      "status": "awaiting_final_facts_review_or_listing_date"
+    },
+    {
+      "candidate_key": "SWARA:2026-12-02",
+      "status": "awaiting_final_facts_review_or_listing_date"
+    },
+    {
+      "candidate_key": "TMCINDIA:2026-12-04",
+      "status": "awaiting_final_facts_review_or_listing_date"
+    },
+    {
+      "candidate_key": "TRAVELPLUS:2026-12-04",
+      "status": "awaiting_final_facts_review_or_listing_date"
+    }
+  ],
+  "duplicate_publications_ignored": [],
+  "promotion_status": "insufficient_evidence",
+  "status": "registered_pending_default_branch_workflow_activation",
+  "protocol_commit": "68560330db13dce70aac86a1d475521a4de43e48",
+  "scheduler": "17 1,13 * * * (UTC; default branch after merge)",
+  "initial_capture_status": "complete_capture",
+  "current_observed_candidates": 209,
+  "discovery_errors": [],
+  "protocol_initial_commit": "4cb8363a7dcf4d32bc14b0586c06691b31479226"
+}

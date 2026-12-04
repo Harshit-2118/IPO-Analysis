@@ -42,3 +42,7 @@ The separate 26-record 2026 cohort has primary allotment-notice URLs, source has
 ## V2.1 primary-source reconstruction
 
 A separate [reviewed extension](docs/uncertainty/README.md) adds 62 IPOs (23 in 2024, 39 in 2025) under the gross-bid contract. Together with the original 26 reviewed 2026 records, the platform displays 88 accepted of 128 registered candidates. This is an availability sample, not a complete IPO universe. Legacy CSV values and their unresolved original provenance remain unchanged. Primary-source reconstruction is not recovery of the original CSV export. Exact first publication remains uncertified.
+
+## V2.2 coverage census
+
+The platform adds 65 reviewed 2026 IPOs, covering all twelve months and bringing the 2026 reviewed set to 91 of 110 classified dated mainboard register entries. Every official issue-feed row has a decision. All 747 legacy rows now trace to a raw repository file and LF-normalized SHA-256; 62 have primary-source comparisons. Original provider attribution remains unverified. See [coverage and provenance](docs/coverage/README.md) and the [registered prospective protocol](docs/prospective/README.md).

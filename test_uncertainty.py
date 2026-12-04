@@ -48,6 +48,27 @@ class ConformalTests(unittest.TestCase):
 
 
 class VerifiedModelTests(unittest.TestCase):
+    def test_frozen_build_preserves_hash_under_fit_roundoff(self):
+        from sklearn.linear_model import Ridge
+        original=Ridge.fit
+        def roundoff(estimator,*args,**kwargs):
+            result=original(estimator,*args,**kwargs)
+            estimator.coef_=estimator.coef_+1e-12
+            return result
+        with patch.object(Ridge,'fit',roundoff):
+            reproduced,_,_=run(frozen=self.model)
+        self.assertEqual(reproduced,self.model)
+
+    def test_frozen_build_rejects_material_fit_drift(self):
+        from sklearn.linear_model import Ridge
+        original=Ridge.fit
+        def changed(estimator,*args,**kwargs):
+            result=original(estimator,*args,**kwargs)
+            estimator.coef_=estimator.coef_+1e-3
+            return result
+        with patch.object(Ridge,'fit',changed),self.assertRaisesRegex(ValueError,'Fresh fit differs'):
+            run(frozen=self.model)
+
     @classmethod
     def setUpClass(cls):
         cls.model=load_model(ROOT/'platform_data/verified_model.json')
@@ -104,7 +125,7 @@ class VerifiedModelTests(unittest.TestCase):
             result=json.loads(response.read());self.assertEqual(result['interval']['level'],.8)
             self.assertAlmostEqual(result['prediction_pp'],self.cases[0]['expected'],places=8)
             connection.request('GET','/api/ipos?cohort=verified');response=connection.getresponse()
-            self.assertEqual(json.loads(response.read())['count'],88)
+            self.assertEqual(json.loads(response.read())['count'],153)
             connection.close()
         finally:server.shutdown();server.server_close();thread.join()
 

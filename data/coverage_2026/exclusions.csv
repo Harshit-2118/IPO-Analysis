@@ -1,0 +1,20 @@
+symbol,company,isin,listing_date,reason
+BCSSL,Bombay Coated and Special Steels Limited,INE0XFY01011,2026-11-05,Official company identity is absent from source document
+BLSPOLY,BLS Polymers Limited,INE0ZCQ01019,2026-11-03,Expected one identifiable primary subscription summary; found 3
+PARASHLTH,Paras Healthcare Limited,INE661T01029,2026-10-28,Opening date missing or ambiguous across source notices
+SHAHINVEST,Shah Investor's Home Limited,INE029N01014,2026-10-06,Expected one identifiable primary subscription summary; found 0
+ACEVECTOR,AceVector Limited,INE580P01029,2026-10-05,Final offer price unavailable
+GERMAN,German Green Steel and Power Limited,INE0D4501011,2026-10-05,Separate anchor component could not be reconciled
+SONA,Sonaselection India Limited,INE0LLZ01011,2026-09-24,Printed subscription ratio contradicts primary counts
+HEROMOTORS,Hero Motors Limited,INE012G01022,2026-09-23,Opening date missing or ambiguous across source notices
+LUMINO,Lumino Industries Limited,INE185Q01025,2026-09-03,Opening date missing or ambiguous across source notices
+HTEL,Hy-Tech Engineers Limited,INE0LEG01024,2026-09-01,Unexpected EOF
+BLEL,Behari Lal Engineering Limited,INE1EEM01017,2026-08-19,Official company identity is absent from source document
+DHOOTTRANS,Dhoot Transmission Limited,INE01NH01023,2026-08-17,Opening date missing or ambiguous across source notices
+MVELECTRO,MV Electrosystems Limited,INE0OWZ01020,2026-08-06,Initial-offer description unavailable
+XTRANET,Xtranet Technologies Limited,INE0NG701011,2026-07-30,Separate anchor component could not be reconciled
+CMLL,Caliber Mining and Logistics Limited,INE11XY01018,2026-07-24,Expected one identifiable primary subscription summary; found 2
+AASTHA,Aastha Spintex Limited,INE2FMX01012,2026-07-06,Initial-offer description unavailable
+CORDELIA,Waterways Leisure Tourism Limited,INE0LZF01039,2026-07-01,Missing or ambiguous official price: CORDELIA
+PNGSREVA,PNGS Reva Diamond Jewellery Limited,INE1RDG01013,2026-03-04,Official company identity is absent from source document
+SRTL,Shree Ram Twistex Limited,INE19GK01015,2026-03-02,Printed subscription ratio contradicts primary counts

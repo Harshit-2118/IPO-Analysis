@@ -1,0 +1,354 @@
+{
+  "2026-12-03": {
+    "sha256": "934552530dacbcbd0eda9609d648ddf0f06ca9f3ea6d52bfbf60b44a8647867a",
+    "retrieved_utc": "2026-12-04T13:51:18.5474129Z",
+    "listing_date": "2026-12-03",
+    "last_modified": "Thu, 03 Dec 2026 11:03:02 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261203_F_0000.csv.zip"
+  },
+  "2026-11-26": {
+    "sha256": "0790eb579c1cf37fee8aa96724f644594ef0a53ce79e6103e811ef1c1d74e737",
+    "retrieved_utc": "2026-12-04T13:51:16.7242636Z",
+    "listing_date": "2026-11-26",
+    "last_modified": "Thu, 26 Nov 2026 11:03:02 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261126_F_0000.csv.zip"
+  },
+  "2026-11-04": {
+    "sha256": "786376fb2ac82733f8582989a89ae0270cee84635676405e7461b9afef0d6a96",
+    "retrieved_utc": "2026-12-04T13:51:18.5474128Z",
+    "listing_date": "2026-11-04",
+    "last_modified": "Wed, 04 Nov 2026 11:08:03 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261104_F_0000.csv.zip"
+  },
+  "2026-10-28": {
+    "sha256": "4e93e09854c535af09dcf656677f7e960dddbe55c38d379b02c98ff2e88edccf",
+    "retrieved_utc": "2026-12-04T13:51:18.8884834Z",
+    "listing_date": "2026-10-28",
+    "last_modified": "Wed, 28 Oct 2026 11:03:02 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261028_F_0000.csv.zip"
+  },
+  "2026-10-23": {
+    "sha256": "009b57f15cb36e14fa956b2e585b69b23f279eb8532c2c63c0adf0aa2ed77689",
+    "retrieved_utc": "2026-12-04T13:51:24.5132283Z",
+    "listing_date": "2026-10-23",
+    "last_modified": "Fri, 23 Oct 2026 11:03:02 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261023_F_0000.csv.zip"
+  },
+  "2026-10-08": {
+    "sha256": "07fdfc3409b83fac6ee4a736ceb4fde20069c5d1a490d960b332c178cb703e39",
+    "retrieved_utc": "2026-12-04T13:51:26.3668130Z",
+    "listing_date": "2026-10-08",
+    "last_modified": "Thu, 08 Oct 2026 11:03:02 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261008_F_0000.csv.zip"
+  },
+  "2026-10-06": {
+    "sha256": "f444e5ba9821fe09ac3bff69f53144369ce536be6481acc78ab00d175ae55b56",
+    "retrieved_utc": "2026-12-04T13:51:29.7493275Z",
+    "listing_date": "2026-10-06",
+    "last_modified": "Tue, 06 Oct 2026 11:04:03 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261006_F_0000.csv.zip"
+  },
+  "2026-10-05": {
+    "sha256": "43913a4ef72663e2d3fbb0c3b9c686ed8c3d23e5df6ee6b756f8a5c954559ceb",
+    "retrieved_utc": "2026-12-04T13:51:29.5759681Z",
+    "listing_date": "2026-10-05",
+    "last_modified": "Mon, 05 Oct 2026 11:03:02 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261005_F_0000.csv.zip"
+  },
+  "2026-10-01": {
+    "sha256": "ccc5fb27872716bbcc99d2d87e522ab304f6620e11c3a5045c30e1ff25cbfb73",
+    "retrieved_utc": "2026-12-04T13:51:29.6373506Z",
+    "listing_date": "2026-10-01",
+    "last_modified": "Thu, 01 Oct 2026 11:05:03 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261001_F_0000.csv.zip"
+  },
+  "2026-09-30": {
+    "sha256": "0ece4833d287f504885258a40edc21fd6368632849b87add88d288f1ef0d4a59",
+    "retrieved_utc": "2026-12-04T13:51:29.7493282Z",
+    "listing_date": "2026-09-30",
+    "last_modified": "Wed, 30 Sep 2026 11:03:02 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260930_F_0000.csv.zip"
+  },
+  "2026-09-29": {
+    "sha256": "a30fa5330e5434937fa583473b3ee89d7678bce9209177fa29805c66c33369a7",
+    "retrieved_utc": "2026-12-04T13:51:35.6085601Z",
+    "listing_date": "2026-09-29",
+    "last_modified": "Tue, 29 Sep 2026 11:09:02 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260929_F_0000.csv.zip"
+  },
+  "2026-09-23": {
+    "sha256": "364b21265ccf12193f8a304f6f4e68b3cae6e61013fb12a798063229d2753d0a",
+    "retrieved_utc": "2026-12-04T13:51:38.5316499Z",
+    "listing_date": "2026-09-23",
+    "last_modified": "Wed, 23 Sep 2026 11:03:02 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260923_F_0000.csv.zip"
+  },
+  "2026-09-21": {
+    "sha256": "28f51df070f406b2ed37f11317f20a9026b4e47be09444115fc886bff8ce2a4c",
+    "retrieved_utc": "2026-12-04T13:51:37.1428863Z",
+    "listing_date": "2026-09-21",
+    "last_modified": "Mon, 21 Sep 2026 11:03:02 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260921_F_0000.csv.zip"
+  },
+  "2026-09-18": {
+    "sha256": "cb157bc6b30f2c4a12335a650381280bdad8d199edff541cba6cbd5e205d3320",
+    "retrieved_utc": "2026-12-04T13:51:37.1440711Z",
+    "listing_date": "2026-09-18",
+    "last_modified": "Fri, 18 Sep 2026 11:03:02 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260918_F_0000.csv.zip"
+  },
+  "2026-09-17": {
+    "sha256": "e4cda994812c889efa32f0436bb5b0670cce5966310d4525a5ccf1fa7192e76e",
+    "retrieved_utc": "2026-12-04T13:51:38.3203946Z",
+    "listing_date": "2026-09-17",
+    "last_modified": "Thu, 17 Sep 2026 11:03:02 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260917_F_0000.csv.zip"
+  },
+  "2026-09-16": {
+    "sha256": "634717ad747859d4fb31c2d1b66ab98b5c475c80841d1981437b97423046bce8",
+    "retrieved_utc": "2026-12-04T13:51:44.1798989Z",
+    "listing_date": "2026-09-16",
+    "last_modified": "Wed, 16 Sep 2026 11:03:02 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260916_F_0000.csv.zip"
+  },
+  "2026-09-15": {
+    "sha256": "1838e677dc64454862d7aef4e802a624d964796446e7ed474f562a04167078ca",
+    "retrieved_utc": "2026-12-04T13:51:45.1090520Z",
+    "listing_date": "2026-09-15",
+    "last_modified": "Tue, 15 Sep 2026 11:03:02 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260915_F_0000.csv.zip"
+  },
+  "2026-09-08": {
+    "sha256": "87d13e23fa3e73e0d59c93531d08ed44665029780c399ea10d1260dba19a5143",
+    "retrieved_utc": "2026-12-04T13:51:47.2973018Z",
+    "listing_date": "2026-09-08",
+    "last_modified": "Tue, 08 Sep 2026 11:03:02 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260908_F_0000.csv.zip"
+  },
+  "2026-09-07": {
+    "sha256": "5b6a0655456a2793a6357a5fb3a2fa80c7f621415d513c1a593d588e873d664b",
+    "retrieved_utc": "2026-12-04T13:51:51.0232697Z",
+    "listing_date": "2026-09-07",
+    "last_modified": "Mon, 07 Sep 2026 11:03:02 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260907_F_0000.csv.zip"
+  },
+  "2026-09-04": {
+    "sha256": "ecda2bca1411bcae37c112fdbb781dee5c7b5e8b4442cff5b329a1a9b6ecc2fe",
+    "retrieved_utc": "2026-12-04T13:51:49.9575532Z",
+    "listing_date": "2026-09-04",
+    "last_modified": "Fri, 04 Sep 2026 11:03:02 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260904_F_0000.csv.zip"
+  },
+  "2026-09-02": {
+    "sha256": "6647705d6435c19590848e7e457746c59f526131ff8a31d1da633227625754a4",
+    "retrieved_utc": "2026-12-04T13:52:00.3396451Z",
+    "listing_date": "2026-09-02",
+    "last_modified": "Wed, 02 Sep 2026 11:03:02 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260902_F_0000.csv.zip"
+  },
+  "2026-09-01": {
+    "sha256": "c5a3ac986df7627ad79897a0d67f069b53361c1e92801cb4699932509453c919",
+    "retrieved_utc": "2026-12-04T13:51:59.8612522Z",
+    "listing_date": "2026-09-01",
+    "last_modified": "Tue, 01 Sep 2026 11:02:03 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260901_F_0000.csv.zip"
+  },
+  "2026-08-31": {
+    "sha256": "572449d8de5539fc6a91c5987a7f50808f53403f7e5431cea7b120f32ac692a3",
+    "retrieved_utc": "2026-12-04T13:52:01.1703422Z",
+    "listing_date": "2026-08-31",
+    "last_modified": "Mon, 31 Aug 2026 11:03:02 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260831_F_0000.csv.zip"
+  },
+  "2026-08-28": {
+    "sha256": "05c6583a4337fe8301a70bb0c4f446038e1235dd82ed328ec454ae5fc462f748",
+    "retrieved_utc": "2026-12-04T13:52:00.4200057Z",
+    "listing_date": "2026-08-28",
+    "last_modified": "Fri, 28 Aug 2026 11:03:02 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260828_F_0000.csv.zip"
+  },
+  "2026-08-26": {
+    "sha256": "8ab9df940288237ba462691463539c7f4d18b31682948ad46d726f4f134f4469",
+    "retrieved_utc": "2026-12-04T13:52:00.4020706Z",
+    "listing_date": "2026-08-26",
+    "last_modified": "Wed, 26 Aug 2026 11:03:02 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260826_F_0000.csv.zip"
+  },
+  "2026-08-25": {
+    "sha256": "98580922a29c9eff93bab99b379fa6b563f60acabad783357349202b726562c7",
+    "retrieved_utc": "2026-12-04T13:52:00.3737091Z",
+    "listing_date": "2026-08-25",
+    "last_modified": "Tue, 25 Aug 2026 11:03:02 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260825_F_0000.csv.zip"
+  },
+  "2026-08-24": {
+    "sha256": "5bf18f2f3db4e765d61d28a78fd9c35d5876456a9776dca6e90436e23a401528",
+    "retrieved_utc": "2026-12-04T13:52:01.7220479Z",
+    "listing_date": "2026-08-24",
+    "last_modified": "Mon, 24 Aug 2026 11:03:02 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260824_F_0000.csv.zip"
+  },
+  "2026-08-19": {
+    "sha256": "43908340cf8ad8db5884e81cfebdffa6e015361d081a72412a5678c92bfb3124",
+    "retrieved_utc": "2026-12-04T13:52:04.7965008Z",
+    "listing_date": "2026-08-19",
+    "last_modified": "Wed, 19 Aug 2026 11:03:02 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260819_F_0000.csv.zip"
+  },
+  "2026-08-18": {
+    "sha256": "4d9999c92b283168ddd9bd945d2bf0307dc09ce674eb8681fbdbaa8a6e60e07f",
+    "retrieved_utc": "2026-12-04T13:52:05.8162404Z",
+    "listing_date": "2026-08-18",
+    "last_modified": "Tue, 18 Aug 2026 11:04:02 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260818_F_0000.csv.zip"
+  },
+  "2026-08-17": {
+    "sha256": "17e5c41a74a03f52e25218494330748d5bfc7678078d44d9d9bcf18d8272dd56",
+    "retrieved_utc": "2026-12-04T13:52:06.2889206Z",
+    "listing_date": "2026-08-17",
+    "last_modified": "Mon, 17 Aug 2026 11:05:03 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260817_F_0000.csv.zip"
+  },
+  "2026-08-14": {
+    "sha256": "b24b9ec30dd0cde7501d1121af5c58cee8c632ee8c1fdacc064ac499f36333a6",
+    "retrieved_utc": "2026-12-04T13:52:06.3780907Z",
+    "listing_date": "2026-08-14",
+    "last_modified": "Fri, 14 Aug 2026 12:15:03 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260814_F_0000.csv.zip"
+  },
+  "2026-08-12": {
+    "sha256": "95a3b3a7fc369b053b14037d837f8aaeef574937a1145a53ae3091d25f01e504",
+    "retrieved_utc": "2026-12-04T13:52:07.3569379Z",
+    "listing_date": "2026-08-12",
+    "last_modified": "Wed, 12 Aug 2026 11:03:02 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260812_F_0000.csv.zip"
+  },
+  "2026-08-06": {
+    "sha256": "e023dccea5a78af3e2bdb992534eaae15b9b085812e199145f297673bdac254e",
+    "retrieved_utc": "2026-12-04T13:52:06.3780278Z",
+    "listing_date": "2026-08-06",
+    "last_modified": "Thu, 06 Aug 2026 11:03:02 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260806_F_0000.csv.zip"
+  },
+  "2026-08-05": {
+    "sha256": "1dcf48b6becd8e89e7ed978da7af640be7ee54a003e63679b9ed869cbe8e4d4d",
+    "retrieved_utc": "2026-12-04T13:52:09.8923234Z",
+    "listing_date": "2026-08-05",
+    "last_modified": "Wed, 05 Aug 2026 11:03:02 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260805_F_0000.csv.zip"
+  },
+  "2026-07-30": {
+    "sha256": "33b05d9d4e9c463341d95057d4f0eaa3b0efa5ee49e867c9e53c569f2a4f4c65",
+    "retrieved_utc": "2026-12-04T13:52:09.0788110Z",
+    "listing_date": "2026-07-30",
+    "last_modified": "Thu, 30 Jul 2026 11:03:02 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260730_F_0000.csv.zip"
+  },
+  "2026-07-21": {
+    "sha256": "8874aaffe410342c43da666873a16618993a299e6370abf5b4af8915ba0e6217",
+    "retrieved_utc": "2026-12-04T13:52:10.8005290Z",
+    "listing_date": "2026-07-21",
+    "last_modified": "Tue, 21 Jul 2026 11:03:02 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260721_F_0000.csv.zip"
+  },
+  "2026-07-16": {
+    "sha256": "74ce6b6aecdb0660f7a07c8abe854b53f728bb43a8e533204e830b99e27cf9e8",
+    "retrieved_utc": "2026-12-04T13:52:11.1503381Z",
+    "listing_date": "2026-07-16",
+    "last_modified": "Thu, 16 Jul 2026 11:03:02 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260716_F_0000.csv.zip"
+  },
+  "2026-07-15": {
+    "sha256": "a2ac7c63056bc1fbb10dc0894719f16215fd79c7e40397f7e749ffdb6ddc70a3",
+    "retrieved_utc": "2026-12-04T13:52:11.4084614Z",
+    "listing_date": "2026-07-15",
+    "last_modified": "Wed, 15 Jul 2026 11:03:02 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260715_F_0000.csv.zip"
+  },
+  "2026-07-08": {
+    "sha256": "df1b518cbe9fe9834cea314aca83ea1f01fbd50a101b1d7de05e58d3a3bea893",
+    "retrieved_utc": "2026-12-04T13:52:12.6177596Z",
+    "listing_date": "2026-07-08",
+    "last_modified": "Wed, 08 Jul 2026 11:02:03 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260708_F_0000.csv.zip"
+  },
+  "2026-07-02": {
+    "sha256": "2f762a107cd63db03dd38b8928ccd523119888434267f74ba77537d0a3805940",
+    "retrieved_utc": "2026-12-04T13:52:14.4174427Z",
+    "listing_date": "2026-07-02",
+    "last_modified": "Thu, 02 Jul 2026 11:04:02 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260702_F_0000.csv.zip"
+  },
+  "2026-07-01": {
+    "sha256": "b485d7848189c7780d572f68a28205a929bd70341b36b29e5bf0596679d89320",
+    "retrieved_utc": "2026-12-04T13:52:14.7052078Z",
+    "listing_date": "2026-07-01",
+    "last_modified": "Wed, 01 Jul 2026 11:03:02 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260701_F_0000.csv.zip"
+  },
+  "2026-06-29": {
+    "sha256": "69a6961134a7e06823e30c9b602db02519b17b6f3c1bc43f06332edfb9993550",
+    "retrieved_utc": "2026-12-04T13:52:14.8729137Z",
+    "listing_date": "2026-06-29",
+    "last_modified": "Mon, 29 Jun 2026 11:03:02 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260629_F_0000.csv.zip"
+  },
+  "2026-06-12": {
+    "sha256": "c085e3b01dd00bb89b81608ed29ce03a05cadc992072e966a8a34e154c753cca",
+    "retrieved_utc": "2026-12-04T13:52:14.7346054Z",
+    "listing_date": "2026-06-12",
+    "last_modified": "Fri, 12 Jun 2026 11:20:03 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260612_F_0000.csv.zip"
+  },
+  "2026-06-10": {
+    "sha256": "a08ca8d8103629fb179f6d421bc1c8c0cb8543f915e65c98d1110fafdee9da2f",
+    "retrieved_utc": "2026-12-04T13:52:15.5521452Z",
+    "listing_date": "2026-06-10",
+    "last_modified": "Wed, 10 Jun 2026 11:03:02 GMT",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20260610_F_0000.csv.zip"
+  }
+}
