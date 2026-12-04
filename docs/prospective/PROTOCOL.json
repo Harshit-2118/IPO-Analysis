@@ -17,7 +17,7 @@
   ],
   "target": "issue-to-listing-day-close percentage points from official ISIN/date matched bhavcopy",
   "prediction_deadline": "before listing-date 00:00 Asia/Kolkata; all required final facts observed and manually reviewed before forecast",
-  "publication": "GitHub Actions artifact created_at and downloadable bundle hash verified before listing; local clock or git author time is not external proof",
+  "publication": "GitHub release asset created_at and downloaded SHA-256 verified before listing; local clock, workflow start and git author time are not external proof",
   "update_policy": "no refit, recalibration, candidate deletion or retrospective forecast publication; corrections append revisions",
   "metrics": [
     "paired point MAE versus baselines",
