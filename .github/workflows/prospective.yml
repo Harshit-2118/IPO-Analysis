@@ -35,6 +35,7 @@ jobs:
       REVIEWED_SNAPSHOT: ${{ inputs.reviewed_snapshot }}
       CAPTURE_ASSET_ID: ${{ inputs.capture_asset_id }}
       OMP_NUM_THREADS: '1'
+      IPO_SOURCE_TRANSPORT: powershell
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7

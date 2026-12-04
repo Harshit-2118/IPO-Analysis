@@ -12,6 +12,8 @@ import math
 import os
 from pathlib import Path
 import re
+import subprocess
+import tempfile
 from urllib.parse import urlparse
 from urllib.request import Request, urlopen
 import zipfile
@@ -41,6 +43,17 @@ def official_bytes(url):
     parsed=urlparse(url)
     if parsed.scheme!='https' or parsed.hostname not in HOSTS:
         raise ValueError('Unsupported official-source host')
+    transport=os.environ.get('IPO_SOURCE_TRANSPORT','urllib')
+    if transport=='powershell':
+        with tempfile.TemporaryDirectory(prefix='ipo-source-') as folder:
+            content=Path(folder)/'source.bin';metadata=Path(folder)/'headers.json'
+            result=subprocess.run(['pwsh','-NoProfile','-NonInteractive','-File',str(ROOT/'scripts/fetch-official.ps1'),
+                                   '-Url',url,'-Output',str(content),'-Metadata',str(metadata)],capture_output=True,text=True,timeout=55)
+            if result.returncode:raise ValueError('PowerShell official fetch failed: '+result.stderr.strip()[-2000:])
+            data=content.read_bytes()
+            if len(data)>40_000_000:raise ValueError('Source exceeds size limit')
+            return data,json.loads(metadata.read_text(encoding='utf-8-sig'))
+    if transport!='urllib':raise ValueError('Unknown official-source transport')
     request=Request(url,headers={'User-Agent':'IPO-Atlas research (+https://github.com/'+REPOSITORY+')','Accept':'application/json,application/pdf,*/*'})
     with urlopen(request,timeout=40) as response:
         if urlparse(response.geturl()).hostname not in HOSTS:raise ValueError('Source redirected outside NSE')
@@ -115,6 +128,7 @@ def collect(output, *, fetch=official_bytes, now=None):
         'past':'https://www.nseindia.in/api/public-past-issues?from_date=01-01-'+str(first_year)+'&to_date='+stamp,
         'advertisements':'https://www.nseindia.in/api/public-issue-advertisement?from_date=01-01-2020&to_date='+stamp}
     manifest={'kind':'source_capture','observed_at':now.isoformat(),'repository':REPOSITORY,
+              'transport':os.environ.get('IPO_SOURCE_TRANSPORT','urllib'),
               'run_id':os.environ.get('GITHUB_RUN_ID'),'commit':os.environ.get('GITHUB_SHA'),
               'sources':[],'captures':[],'errors':[],'manual_review_granted':False}
     feeds={};advertisements=[]

@@ -12,7 +12,7 @@ import zipfile
 from ipo_platform.contracts import CONTRACT, FEATURES, fingerprint, validate_snapshot
 from ipo_platform.inference import load_model
 from ipo_platform.prospective import (ROOT,REPOSITORY,RELEASE,discover,collect,prepare_forecast,
-    verify_forecast_publication,published_asset,summarize,monitor,same_computation,feed_bytes)
+    verify_forecast_publication,published_asset,summarize,monitor,same_computation,feed_bytes,official_bytes)
 
 
 def fixture():
@@ -112,6 +112,25 @@ class ProspectiveTests(unittest.TestCase):
         self.assertEqual(len(records),2)
         self.assertEqual({r['decision'] for r in records},{'conflicting_feed_metadata','out_of_scope'})
         with self.assertRaises(ValueError):discover({'current':{}})
+
+    def test_powershell_transport_preserves_bytes_and_passes_url_as_argument(self):
+        from types import SimpleNamespace
+        def run(args,**kwargs):
+            Path(args[args.index('-Output')+1]).write_bytes(b'[]')
+            Path(args[args.index('-Metadata')+1]).write_text('{"transport":"fixture"}',encoding='utf-8')
+            self.assertEqual(args[args.index('-Url')+1],'https://www.nseindia.com/api/ipo-current-issue')
+            self.assertNotIn('shell',kwargs)
+            return SimpleNamespace(returncode=0,stderr='')
+        with patch.dict('os.environ',{'IPO_SOURCE_TRANSPORT':'powershell'}),patch('ipo_platform.prospective.subprocess.run',side_effect=run):
+            self.assertEqual(official_bytes('https://www.nseindia.com/api/ipo-current-issue'),(b'[]',{'transport':'fixture'}))
+            with self.assertRaisesRegex(ValueError,'Unsupported official'):
+                official_bytes('https://example.com/api/test')
+
+    def test_failed_transport_cannot_publish_partial_bytes(self):
+        from types import SimpleNamespace
+        with patch.dict('os.environ',{'IPO_SOURCE_TRANSPORT':'powershell'}),patch('ipo_platform.prospective.subprocess.run',return_value=SimpleNamespace(returncode=1,stderr='fixture timeout')):
+            with self.assertRaisesRegex(ValueError,'official fetch failed'):
+                official_bytes('https://www.nseindia.com/api/ipo-current-issue')
 
     def test_official_feed_host_fallback_retains_failures_and_actual_url(self):
         def fetch(url):
