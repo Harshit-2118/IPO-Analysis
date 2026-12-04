@@ -4,6 +4,7 @@ import hashlib
 import json
 import math
 import re
+from urllib.parse import urlparse
 
 CONTRACT = "nse-gross-pre-rejection-anchor-inclusive-v1"
 FEATURES = ("Issue_Price", "Issue_Amount_Cr", "QIB_Subscription", "NII_Subscription",
@@ -42,9 +43,10 @@ def validate_snapshot(snapshot, *, now=None, prospective=False):
             raise ValueError("Incorrect feature unit")
         if not re.fullmatch(r"[a-f0-9]{64}", feature.get("source_sha256", "")):
             raise ValueError("Source fingerprint required")
-        if not feature.get("source_url", "").startswith("https://nsearchives.nseindia.com/"):
+        source=urlparse(feature.get('source_url',''))
+        if source.scheme!='https' or source.hostname not in {'nsearchives.nseindia.com','nsearchives.nseindia.in'}:
             raise ValueError("Reviewed official source required")
-        if not isinstance(feature.get("source_page"), int) or feature["source_page"] < 1:
+        if isinstance(feature.get('source_page'),bool) or not isinstance(feature.get("source_page"), int) or feature["source_page"] < 1:
             raise ValueError("Source page required")
         if feature.get("review_status") != "reviewed":
             raise ValueError("Unreviewed feature")

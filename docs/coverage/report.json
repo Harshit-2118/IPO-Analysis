@@ -1,0 +1,3471 @@
+{
+  "status": "retrospective_coverage_audit_not_prospective",
+  "model_hash": "844914f8f8728bca01cede430a6bd25fb3f0519beb3db8f765ca2c4f00559c61",
+  "model_fit_or_calibration_changed": false,
+  "register_counts": {
+    "unresolved_listing_date": 4,
+    "out_of_scope_security_type": 91,
+    "reviewed_coverage_extension": 65,
+    "reviewed_frozen_26": 26,
+    "excluded_source_or_reconciliation": 19,
+    "unresolved_issue_classification": 1
+  },
+  "classified_dated_mainboard_ipo_n": 110,
+  "reviewed_2026_n": 91,
+  "additional_reviewed_n": 65,
+  "coverage_months": 12,
+  "monthly": [
+    {
+      "month": "2026-01",
+      "classified_register_n": 3,
+      "reviewed_n": 3,
+      "excluded_or_unresolved_n": 0
+    },
+    {
+      "month": "2026-02",
+      "classified_register_n": 3,
+      "reviewed_n": 3,
+      "excluded_or_unresolved_n": 0
+    },
+    {
+      "month": "2026-03",
+      "classified_register_n": 9,
+      "reviewed_n": 7,
+      "excluded_or_unresolved_n": 2
+    },
+    {
+      "month": "2026-04",
+      "classified_register_n": 4,
+      "reviewed_n": 4,
+      "excluded_or_unresolved_n": 0
+    },
+    {
+      "month": "2026-05",
+      "classified_register_n": 1,
+      "reviewed_n": 1,
+      "excluded_or_unresolved_n": 0
+    },
+    {
+      "month": "2026-06",
+      "classified_register_n": 3,
+      "reviewed_n": 3,
+      "excluded_or_unresolved_n": 0
+    },
+    {
+      "month": "2026-07",
+      "classified_register_n": 13,
+      "reviewed_n": 9,
+      "excluded_or_unresolved_n": 4
+    },
+    {
+      "month": "2026-08",
+      "classified_register_n": 18,
+      "reviewed_n": 15,
+      "excluded_or_unresolved_n": 3
+    },
+    {
+      "month": "2026-09",
+      "classified_register_n": 30,
+      "reviewed_n": 26,
+      "excluded_or_unresolved_n": 4
+    },
+    {
+      "month": "2026-10",
+      "classified_register_n": 18,
+      "reviewed_n": 14,
+      "excluded_or_unresolved_n": 4
+    },
+    {
+      "month": "2026-11",
+      "classified_register_n": 7,
+      "reviewed_n": 5,
+      "excluded_or_unresolved_n": 2
+    },
+    {
+      "month": "2026-12",
+      "classified_register_n": 1,
+      "reviewed_n": 1,
+      "excluded_or_unresolved_n": 0
+    }
+  ],
+  "metrics": [
+    {
+      "cohort": "new_coverage_65",
+      "n": 65,
+      "point": {
+        "n": 65,
+        "mae_pp": 16.71533020621265,
+        "rmse_pp": 21.44789509931803,
+        "r2": 0.3203212080954967,
+        "direction_accuracy": 0.8307692307692308
+      },
+      "training_median": {
+        "n": 65,
+        "mae_pp": 20.588109183916607,
+        "rmse_pp": 26.47197320759257,
+        "r2": -0.03539721923510575,
+        "direction_accuracy": 0.7846153846153846
+      },
+      "intervals": [
+        {
+          "n": 65,
+          "covered": 55,
+          "nominal_coverage": 0.8,
+          "coverage": 0.8461538461538461,
+          "coverage_wilson_low": 0.7394468036002149,
+          "coverage_wilson_high": 0.914229059330115,
+          "mean_width_pp": 61.18534223680833,
+          "interval_score_pp": 77.0697094833063,
+          "status": "evaluated"
+        },
+        {
+          "n": 65,
+          "covered": 56,
+          "nominal_coverage": 0.9,
+          "coverage": 0.8615384615384616,
+          "coverage_wilson_low": 0.7573190275365485,
+          "coverage_wilson_high": 0.9254090959684629,
+          "mean_width_pp": 64.57379579602512,
+          "interval_score_pp": 91.36802879251044,
+          "status": "evaluated"
+        }
+      ]
+    },
+    {
+      "cohort": "combined_reviewed_91",
+      "n": 91,
+      "point": {
+        "n": 91,
+        "mae_pp": 15.771955302839267,
+        "rmse_pp": 20.43300721491843,
+        "r2": 0.3689406326846637,
+        "direction_accuracy": 0.7692307692307693
+      },
+      "training_median": {
+        "n": 91,
+        "mae_pp": 22.14029067188901,
+        "rmse_pp": 27.173287152247752,
+        "r2": -0.11606630698943898,
+        "direction_accuracy": 0.6923076923076923
+      },
+      "intervals": [
+        {
+          "n": 91,
+          "covered": 77,
+          "nominal_coverage": 0.8,
+          "coverage": 0.8461538461538461,
+          "coverage_wilson_low": 0.7581785928776223,
+          "coverage_wilson_high": 0.9060878659408453,
+          "mean_width_pp": 61.18534223680833,
+          "interval_score_pp": 75.42270843013542,
+          "status": "evaluated"
+        },
+        {
+          "n": 91,
+          "covered": 79,
+          "nominal_coverage": 0.9,
+          "coverage": 0.8681318681318682,
+          "coverage_wilson_low": 0.7835131821428026,
+          "coverage_wilson_high": 0.9229289248546154,
+          "mean_width_pp": 64.57379579602512,
+          "interval_score_pp": 88.16343787430525,
+          "status": "evaluated"
+        }
+      ]
+    }
+  ],
+  "predictions": [
+    {
+      "id": "INE0PJD01021",
+      "symbol": "FOODLINK",
+      "actual_pp": 0.356020942408386,
+      "listing_date": "2026-12-03",
+      "prediction_pp": 3.9592556438722184,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -1.094739713498464,
+        -1.4430191211861678,
+        -13.446296015513052,
+        -1.2406076490490574,
+        -2.0067032886989447,
+        -7.504077245477162
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": -28.327642254140343,
+        "upper_pp": 36.24615354188478
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -26.633415474531947,
+          "upper_pp": 34.55192676227638
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -28.327642254140343,
+          "upper_pp": 36.24615354188478
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE101P01016",
+      "symbol": "CRYSTALCP",
+      "actual_pp": 2.150735294117645,
+      "listing_date": "2026-11-26",
+      "prediction_pp": 21.02852599188453,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -0.47086573828274814,
+        -1.1744219392066129,
+        -5.736999311452326,
+        0.2774665174353857,
+        -0.9885427811511103,
+        -1.5728094327531268
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": -11.258371906128033,
+        "upper_pp": 53.31542388989709
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -9.564145126519637,
+          "upper_pp": 51.62119711028869
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -11.258371906128033,
+          "upper_pp": 53.31542388989709
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE2IXO01012",
+      "symbol": "MKJEWELS",
+      "actual_pp": 0.12345679012344402,
+      "listing_date": "2026-11-04",
+      "prediction_pp": 3.4781697549159887,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -1.384976059375575,
+        -1.7531334359205595,
+        -12.871550254775777,
+        -0.3676792704058463,
+        -5.122529935449902,
+        -5.716659966451418
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": -28.808728143096573,
+        "upper_pp": 35.76506765292855
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -27.114501363488177,
+          "upper_pp": 34.07084087332015
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -28.808728143096573,
+          "upper_pp": 35.76506765292855
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE0BJO01010",
+      "symbol": "JPL",
+      "actual_pp": 26.675603217158184,
+      "listing_date": "2026-10-28",
+      "prediction_pp": 32.50206198021187,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        2.0311998475381348,
+        3.655148168846683,
+        2.652817739276013,
+        -0.3720602876884108,
+        -5.540651723211332,
+        -0.6190904418442833
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": 0.21516408219930838,
+        "upper_pp": 64.78895987822443
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": 1.9093908618077045,
+          "upper_pp": 63.09473309861603
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": 0.21516408219930838,
+          "upper_pp": 64.78895987822443
+        }
+      ],
+      "outside_source_range": [
+        "Issue_Amount_Cr"
+      ],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE356Y01018",
+      "symbol": "SMT",
+      "actual_pp": 9.78197674418604,
+      "listing_date": "2026-10-23",
+      "prediction_pp": 20.086410534371396,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -0.0559748323220753,
+        -1.125602488906181,
+        -1.5445261372825894,
+        -0.3464848058681923,
+        -5.144476592070049,
+        -2.3912232864745806
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": -12.200487363641166,
+        "upper_pp": 52.37330843238396
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -10.50626058403277,
+          "upper_pp": 50.679081652775565
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -12.200487363641166,
+          "upper_pp": 52.37330843238396
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE211501023",
+      "symbol": "NITYAS",
+      "actual_pp": 11.986666666666657,
+      "listing_date": "2026-10-08",
+      "prediction_pp": -2.302977158970954,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -2.737414264354216,
+        -2.821677735727769,
+        -14.31001216755378,
+        -1.423015485151747,
+        -4.2432081249522104,
+        -7.462348058526293
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": -34.589875056983516,
+        "upper_pp": 29.983920739041608
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -32.895648277375116,
+          "upper_pp": 28.28969395943321
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -34.589875056983516,
+          "upper_pp": 29.983920739041608
+        }
+      ],
+      "outside_source_range": [
+        "Issue_Amount_Cr",
+        "QIB_Subscription"
+      ],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE1O5L01025",
+      "symbol": "VNL",
+      "actual_pp": -7.159090909090904,
+      "listing_date": "2026-10-08",
+      "prediction_pp": -2.366229458161669,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -0.8454085644268751,
+        -2.2537757290207847,
+        -13.585325071471921,
+        -1.4579440620704702,
+        -6.82373640925533,
+        -8.094738299211349
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": -34.65312735617423,
+        "upper_pp": 29.920668439850893
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -32.95890057656584,
+          "upper_pp": 28.226441660242497
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -34.65312735617423,
+          "upper_pp": 29.920668439850893
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE307K01028",
+      "symbol": "SRIT",
+      "actual_pp": 19.300000000000004,
+      "listing_date": "2026-10-06",
+      "prediction_pp": 45.27489122424599,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -1.7723584053964,
+        -2.0192655003861306,
+        4.178172815763054,
+        1.6293368856387487,
+        6.554430497000643,
+        6.0098762543310125
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": 12.987993326233429,
+        "upper_pp": 77.56178912225855
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": 14.682220105841825,
+          "upper_pp": 75.86756234265016
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": 12.987993326233429,
+          "upper_pp": 77.56178912225855
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE0J1N01028",
+      "symbol": "ORIENTCABL",
+      "actual_pp": 48.89705882352941,
+      "listing_date": "2026-10-05",
+      "prediction_pp": 47.74462209305361,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -0.47086573828274814,
+        -0.9539867601302234,
+        8.732287300664922,
+        1.012170640761339,
+        3.735180475063521,
+        4.995137497681729
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": 15.457724195041045,
+        "upper_pp": 80.03151999106618
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": 17.15195097464944,
+          "upper_pp": 78.33729321145778
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": 15.457724195041045,
+          "upper_pp": 80.03151999106618
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE804W01029",
+      "symbol": "RUNWALENTR",
+      "actual_pp": -1.163934426229507,
+      "listing_date": "2026-10-05",
+      "prediction_pp": 1.503621558607584,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -0.2686012750001897,
+        -1.0677809044690767,
+        -11.403854527760528,
+        -1.0783920937962437,
+        -7.782360202750391,
+        -7.590088114911055
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": -30.783276339404978,
+        "upper_pp": 33.790519456620146
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -29.08904955979658,
+          "upper_pp": 32.096292677011746
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -30.783276339404978,
+          "upper_pp": 33.790519456620146
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE0OTC01025",
+      "symbol": "AONESTEELS",
+      "actual_pp": 2.851851851851861,
+      "listing_date": "2026-10-01",
+      "prediction_pp": 16.27023297595385,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        0.23260170503847508,
+        -1.3100603286098773,
+        -9.105144628303128,
+        0.008777832625057373,
+        -1.3093268113449295,
+        -2.9413134707468136
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": -16.016664922058713,
+        "upper_pp": 48.557130873966415
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -14.322438142450316,
+          "upper_pp": 46.862904094358015
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -16.016664922058713,
+          "upper_pp": 48.557130873966415
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE0PTN01011",
+      "symbol": "MONEYVIEW",
+      "actual_pp": 58.470588235294116,
+      "listing_date": "2026-10-01",
+      "prediction_pp": 44.34061007630986,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -4.111775341916389,
+        -0.1692190523688,
+        9.843570973390216,
+        1.0040092421587998,
+        1.899697686128464,
+        5.1796278916224985
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": 12.053712178297296,
+        "upper_pp": 76.62750797432241
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": 13.747938957905692,
+          "upper_pp": 74.93328119471403
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": 12.053712178297296,
+          "upper_pp": 76.62750797432241
+        }
+      ],
+      "outside_source_range": [
+        "Issue_Price"
+      ],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE1QJA01015",
+      "symbol": "SWASTIKAIN",
+      "actual_pp": 13.513513513513509,
+      "listing_date": "2026-09-30",
+      "prediction_pp": 7.724089194534155,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -1.1510138992742434,
+        -2.3696549717230964,
+        -11.787079850255656,
+        -0.17404271209013436,
+        -3.087562612334317,
+        -4.401255437083464
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": -24.562808703478407,
+        "upper_pp": 40.01098709254671
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -22.86858192387001,
+          "upper_pp": 38.31676031293832
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -24.562808703478407,
+          "upper_pp": 40.01098709254671
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE0TWE01016",
+      "symbol": "ARMEE",
+      "actual_pp": -19.999999999999996,
+      "listing_date": "2026-09-30",
+      "prediction_pp": 3.4855934903389,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        0.09653840989493419,
+        -1.6548849752081884,
+        -11.587216932576244,
+        -1.3822461970167297,
+        -5.50279402229786,
+        -7.17850146975208
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": -28.801304407673662,
+        "upper_pp": 35.77249138835146
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -27.107077628065266,
+          "upper_pp": 34.07826460874307
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -28.801304407673662,
+          "upper_pp": 35.77249138835146
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE147X01013",
+      "symbol": "ELEVATE",
+      "actual_pp": -10.78729281767956,
+      "listing_date": "2026-09-30",
+      "prediction_pp": 0.34202687691052347,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        0.034171100317475556,
+        0.5841470956323604,
+        -12.63553704293177,
+        -1.7385182132146697,
+        -8.04552270806251,
+        -8.551412032125429
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": -31.94487102110204,
+        "upper_pp": 32.628924774923085
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -30.250644241493642,
+          "upper_pp": 30.93469799531469
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -31.94487102110204,
+          "upper_pp": 32.628924774923085
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE505M01015",
+      "symbol": "ADROITIND",
+      "actual_pp": 85.36567164179102,
+      "listing_date": "2026-09-30",
+      "prediction_pp": 52.84659061333875,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -1.7190464778674528,
+        -2.4443873379032675,
+        8.803242111041481,
+        1.6696043914285505,
+        8.440464812734808,
+        7.4020144366095595
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": 20.559692715326186,
+        "upper_pp": 85.13348851135132
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": 22.253919494934582,
+          "upper_pp": 83.43926173174292
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": 20.559692715326186,
+          "upper_pp": 85.13348851135132
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE0M5301040",
+      "symbol": "VARMORA",
+      "actual_pp": 2.831081081081077,
+      "listing_date": "2026-09-29",
+      "prediction_pp": -2.259812961022355,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -1.544152382535028,
+        -0.6676030698611881,
+        -12.20650293957059,
+        -1.718974697466039,
+        -8.153445333151382,
+        -8.663833215733193
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": -34.54671085903492,
+        "upper_pp": 30.027084936990207
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -32.85248407942652,
+          "upper_pp": 28.33285815738181
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -34.54671085903492,
+          "upper_pp": 30.027084936990207
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE1DLO01028",
+      "symbol": "JSIPL",
+      "actual_pp": 35.48387096774193,
+      "listing_date": "2026-09-23",
+      "prediction_pp": 51.10910522067211,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -2.360651665886876,
+        -2.6594553462361095,
+        6.1257281861712904,
+        1.6610114823962059,
+        10.144337756231494,
+        7.503436130701042
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": 18.82220732265955,
+        "upper_pp": 83.39600311868467
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": 20.516434102267947,
+          "upper_pp": 81.70177633907628
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": 18.82220732265955,
+          "upper_pp": 83.39600311868467
+        }
+      ],
+      "outside_source_range": [
+        "Issue_Amount_Cr"
+      ],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE1EQW01028",
+      "symbol": "SSRETAIL",
+      "actual_pp": 76.60377358490564,
+      "listing_date": "2026-09-23",
+      "prediction_pp": 50.412616696462706,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        0.3136682312867528,
+        -1.0677809044690767,
+        9.389756866841086,
+        1.1513873444442924,
+        4.4470344023066,
+        5.483852078757987
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": 18.125718798450144,
+        "upper_pp": 82.69951459447526
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": 19.81994557805854,
+          "upper_pp": 81.00528781486688
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": 18.125718798450144,
+          "upper_pp": 82.69951459447526
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE0KWF01020",
+      "symbol": "MANIKA",
+      "actual_pp": 0.32558139534883956,
+      "listing_date": "2026-09-21",
+      "prediction_pp": 20.380787938023445,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -3.706156408110571,
+        -2.6537973701792694,
+        -7.513526364311708,
+        0.6177298729031672,
+        2.607583980236222,
+        0.334255550190538
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": -11.906109959989116,
+        "upper_pp": 52.66768583603601
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -10.21188318038072,
+          "upper_pp": 50.973459056427615
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -11.906109959989116,
+          "upper_pp": 52.66768583603601
+        }
+      ],
+      "outside_source_range": [
+        "Issue_Price",
+        "Issue_Amount_Cr"
+      ],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE1JTV01015",
+      "symbol": "VEEGALAND",
+      "actual_pp": 4.500000000000015,
+      "listing_date": "2026-09-18",
+      "prediction_pp": 18.998626953306225,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -1.6419696401486081,
+        -2.064250386138591,
+        -4.602719989042147,
+        -0.1697298430365995,
+        -0.9559426470708492,
+        -2.2614592185520466
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": -13.288270944706337,
+        "upper_pp": 51.28552485131878
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -11.594044165097941,
+          "upper_pp": 49.59129807171039
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -13.288270944706337,
+          "upper_pp": 51.28552485131878
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE148G01016",
+      "symbol": "ARCIL",
+      "actual_pp": -1.4244604316546727,
+      "listing_date": "2026-09-17",
+      "prediction_pp": 23.018130213806266,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -1.6545852661345801,
+        -0.6277459710693588,
+        0.8813700869178992,
+        -0.30309695790559504,
+        -4.832023156318992,
+        -1.1404871989781722
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": -9.268767684206296,
+        "upper_pp": 55.30502811181883
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -7.5745409045978995,
+          "upper_pp": 53.61080133221043
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -9.268767684206296,
+          "upper_pp": 55.30502811181883
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE0FRO01022",
+      "symbol": "STEAMHOUSE",
+      "actual_pp": 26.60493827160493,
+      "listing_date": "2026-09-17",
+      "prediction_pp": 29.248689740813244,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -2.602730158465912,
+        -1.2847952183584173,
+        0.0966492033890705,
+        0.38825528975636625,
+        1.323820346685782,
+        0.6327916005112888
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": -3.0382081571993176,
+        "upper_pp": 61.5355876388258
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -1.3439813775909215,
+          "upper_pp": 59.84136085921741
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -3.0382081571993176,
+          "upper_pp": 61.5355876388258
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE08T701025",
+      "symbol": "RENTOMOJO",
+      "actual_pp": 32.24009900990099,
+      "listing_date": "2026-09-17",
+      "prediction_pp": 44.42822492881786,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        0.2282305857617184,
+        -0.008181824851163843,
+        8.219905856368353,
+        0.631954904204136,
+        0.8134944613966866,
+        3.848122268643065
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": 12.1413270308053,
+        "upper_pp": 76.71512282683042
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": 13.835553810413696,
+          "upper_pp": 75.02089604722202
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": 12.1413270308053,
+          "upper_pp": 76.71512282683042
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE1FPN01026",
+      "symbol": "LCCPROJECT",
+      "actual_pp": 16.506849315068493,
+      "listing_date": "2026-09-17",
+      "prediction_pp": 36.971959148505086,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -1.5681052871667327,
+        -1.248872613249976,
+        3.254967333959905,
+        0.6028656338920462,
+        2.911239738903882,
+        2.325165664870896
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": 4.685061250492524,
+        "upper_pp": 69.25885704651765
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": 6.37928803010092,
+          "upper_pp": 67.56463026690925
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": 4.685061250492524,
+          "upper_pp": 69.25885704651765
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE241U01028",
+      "symbol": "MPIMANIPAL",
+      "actual_pp": 1.8141592920353888,
+      "listing_date": "2026-09-17",
+      "prediction_pp": -0.584798159886077,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -0.08185102864953289,
+        -0.519876802186955,
+        -13.99395857417498,
+        -1.6313701803508445,
+        -6.126434564137971,
+        -8.92600568768086
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": -32.87169605789864,
+        "upper_pp": 31.702099738126485
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -31.177469278290243,
+          "upper_pp": 30.00787295851809
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -32.87169605789864,
+          "upper_pp": 31.702099738126485
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE590T01012",
+      "symbol": "KARAMTARA",
+      "actual_pp": 38.582677165354326,
+      "listing_date": "2026-09-17",
+      "prediction_pp": 41.85784349685997,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -0.5917640408021717,
+        -0.4239085875388119,
+        7.893451961159329,
+        0.44877290086382265,
+        0.38484171575284215,
+        3.4517508701298905
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": 9.570945598847409,
+        "upper_pp": 74.14474139487254
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": 11.265172378455805,
+          "upper_pp": 72.45051461526414
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": 9.570945598847409,
+          "upper_pp": 74.14474139487254
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE455U01024",
+      "symbol": "PRASOLCHEM",
+      "actual_pp": -0.7396449704141994,
+      "listing_date": "2026-09-16",
+      "prediction_pp": 6.448460769124203,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        1.138906908919692,
+        -1.0677809044690767,
+        -9.140001462950234,
+        -1.4561484342241853,
+        -6.804839733403069,
+        -6.916374282043988
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": -25.83843712888836,
+        "upper_pp": 38.735358667136765
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -24.144210349279962,
+          "upper_pp": 37.041131887528365
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -25.83843712888836,
+          "upper_pp": 38.735358667136765
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE644Q01039",
+      "symbol": "GLASSWALL",
+      "actual_pp": 18.04945054945055,
+      "listing_date": "2026-09-16",
+      "prediction_pp": 44.99272221998021,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -1.1798354768798138,
+        -1.2468584723660499,
+        7.822816219249855,
+        0.7355856645767296,
+        3.8868891413449114,
+        4.279426466759516
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": 12.705824321967647,
+        "upper_pp": 77.27962011799278
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": 14.400051101576043,
+          "upper_pp": 75.58539333838438
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": 12.705824321967647,
+          "upper_pp": 77.27962011799278
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE877D01025",
+      "symbol": "KANOHAR",
+      "actual_pp": 18.908227848101266,
+      "listing_date": "2026-09-16",
+      "prediction_pp": 48.385976561561044,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        1.0197942094652452,
+        -0.20775816530264063,
+        9.426291025064799,
+        0.7990412951822028,
+        1.9378473094966246,
+        4.716062210359748
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": 16.099078663548482,
+        "upper_pp": 80.6728744595736
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": 17.79330544315688,
+          "upper_pp": 78.9786476799652
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": 16.099078663548482,
+          "upper_pp": 80.6728744595736
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE0H4201019",
+      "symbol": "PRANAV",
+      "actual_pp": 6.451612903225801,
+      "listing_date": "2026-09-15",
+      "prediction_pp": 51.06533520568421,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -1.855458997318778,
+        -1.4744403991972321,
+        10.79337074088137,
+        1.3922406249576964,
+        5.141657612167215,
+        6.373266946898865
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": 18.778437307671645,
+        "upper_pp": 83.35223310369676
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": 20.47266408728004,
+          "upper_pp": 81.65800632408838
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": 18.778437307671645,
+          "upper_pp": 83.35223310369676
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE1M2N01020",
+      "symbol": "DEEPA",
+      "actual_pp": 9.813559322033893,
+      "listing_date": "2026-09-08",
+      "prediction_pp": 31.46387128460184,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -1.2289380065925997,
+        -1.1643736226807466,
+        -1.2116479504026074,
+        0.939185421131975,
+        1.620789147517148,
+        1.8141576183336057
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": -0.8230266134107218,
+        "upper_pp": 63.750769182614405
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": 0.8712001661976743,
+          "upper_pp": 62.056542403006006
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -0.8230266134107218,
+          "upper_pp": 63.750769182614405
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE0I1B01016",
+      "symbol": "PERNIASPOP",
+      "actual_pp": -1.1217391304347957,
+      "listing_date": "2026-09-07",
+      "prediction_pp": -0.8700623989438654,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        0.8525373501307089,
+        -0.7140680285639627,
+        -13.876677344673208,
+        -1.7387981081624562,
+        -7.013539182764348,
+        -9.074215762205666
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": -33.15696029695643,
+        "upper_pp": 31.416835499068696
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -31.46273351734803,
+          "upper_pp": 29.7226087194603
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -33.15696029695643,
+          "upper_pp": 31.416835499068696
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE0DRI01029",
+      "symbol": "ESDS",
+      "actual_pp": 111.74825174825176,
+      "listing_date": "2026-09-04",
+      "prediction_pp": 54.023175440304925,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        0.3343993210452403,
+        -0.6482970496576586,
+        10.935669297656876,
+        1.3459585745369744,
+        4.821486223757032,
+        6.53926039567139
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": 21.736277542292363,
+        "upper_pp": 86.3100733383175
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": 23.43050432190076,
+          "upper_pp": 84.6158465587091
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": 21.736277542292363,
+          "upper_pp": 86.3100733383175
+        }
+      ],
+      "outside_source_range": [
+        "QIB_Subscription"
+      ],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE15EH01014",
+      "symbol": "PRIORITY",
+      "actual_pp": 20.75,
+      "listing_date": "2026-09-04",
+      "prediction_pp": 41.02822064268318,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -1.0135428620438176,
+        -3.0145134449729087,
+        -0.7368092298500345,
+        1.2172688909699105,
+        8.736762647633432,
+        5.144355963651533
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": 8.741322744670619,
+        "upper_pp": 73.31511854069575
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": 10.435549524279015,
+          "upper_pp": 71.62089176108735
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": 8.741322744670619,
+          "upper_pp": 73.31511854069575
+        }
+      ],
+      "outside_source_range": [
+        "Issue_Amount_Cr"
+      ],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE103001017",
+      "symbol": "ANNU",
+      "actual_pp": -23.636363636363644,
+      "listing_date": "2026-09-02",
+      "prediction_pp": -0.18165345826533752,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -2.250978257255064,
+        -2.2728462236157063,
+        -12.862246500330182,
+        -1.1553582342519562,
+        -5.623974543645841,
+        -6.710948376461656
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": -32.4685513562779,
+        "upper_pp": 32.105244439747224
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -30.774324576669503,
+          "upper_pp": 30.41101766013883
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -32.4685513562779,
+          "upper_pp": 32.105244439747224
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE0PX301025",
+      "symbol": "SKYWAYS",
+      "actual_pp": -9.014492753623182,
+      "listing_date": "2026-09-01",
+      "prediction_pp": 42.224376945841406,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -1.667291327487209,
+        -0.8915381904673105,
+        6.7457644354354604,
+        0.7955010612809179,
+        2.784201043266526,
+        3.7630412465179575
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": 9.937479047828845,
+        "upper_pp": 74.51127484385397
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": 11.63170582743724,
+          "upper_pp": 72.81704806424557
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": 9.937479047828845,
+          "upper_pp": 74.51127484385397
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE899I01028",
+      "symbol": "SYMBIOTEC",
+      "actual_pp": 11.103238866396769,
+      "listing_date": "2026-09-01",
+      "prediction_pp": 46.19007219461571,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        1.8107207202399624,
+        0.37876083097568164,
+        8.347080379863975,
+        0.7177346074712381,
+        0.2800635677631197,
+        3.9610134110066646
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": 13.903174296603147,
+        "upper_pp": 78.47697009262828
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": 15.597401076211543,
+          "upper_pp": 76.78274331301988
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": 13.903174296603147,
+          "upper_pp": 78.47697009262828
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE16W401027",
+      "symbol": "AUGMONT",
+      "actual_pp": 15.247461928934003,
+      "listing_date": "2026-08-31",
+      "prediction_pp": 52.07653192651047,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        1.4102660394075972,
+        -0.4916321629568761,
+        10.052296034412555,
+        1.0435276917037668,
+        3.8278733666465867,
+        5.539502280001777
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": 19.789634028497908,
+        "upper_pp": 84.36342982452302
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": 21.483860808106304,
+          "upper_pp": 82.66920304491464
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": 19.789634028497908,
+          "upper_pp": 84.36342982452302
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE1KZI01025",
+      "symbol": "TEMPSENS",
+      "actual_pp": 95.55,
+      "listing_date": "2026-08-28",
+      "prediction_pp": 56.89742958919982,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -0.2978027257251798,
+        -0.7659832759732191,
+        11.6243455767579,
+        1.6289335276980443,
+        6.428870165042331,
+        7.584367644104877
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": 24.610531691187255,
+        "upper_pp": 89.18432748721239
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": 26.30475847079565,
+          "upper_pp": 87.49010070760399
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": 24.610531691187255,
+          "upper_pp": 89.18432748721239
+        }
+      ],
+      "outside_source_range": [
+        "QIB_Subscription"
+      ],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE18UN01038",
+      "symbol": "GAJA",
+      "actual_pp": 5.418749999999983,
+      "listing_date": "2026-08-26",
+      "prediction_pp": 29.408324917636378,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -1.4068589048307631,
+        -0.9581618501652175,
+        0.05703971923485585,
+        0.6104911010401208,
+        -0.33663003576504175,
+        0.747746210827359
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": -2.878572980376184,
+        "upper_pp": 61.69522281564894
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -1.1843462007677878,
+          "upper_pp": 60.00099603604055
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -2.878572980376184,
+          "upper_pp": 61.69522281564894
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE1B3O01011",
+      "symbol": "SUNSHINE",
+      "actual_pp": 2.5555555555555554,
+      "listing_date": "2026-08-25",
+      "prediction_pp": 47.73599592512324,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        0.024378324201012495,
+        -1.725376098361116,
+        5.984062996551897,
+        1.327043340095758,
+        6.088716774438835,
+        5.34247191090179
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": 15.44909802711068,
+        "upper_pp": 80.0228938231358
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": 17.143324806719075,
+          "upper_pp": 78.3286670435274
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": 15.44909802711068,
+          "upper_pp": 80.0228938231358
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE1WFC01025",
+      "symbol": "SHANKESH",
+      "actual_pp": 1.9569892473118244,
+      "listing_date": "2026-08-25",
+      "prediction_pp": -0.5771127538266008,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -2.360651665886876,
+        -1.422726534820693,
+        -13.394833397992464,
+        -0.9018952572326543,
+        -5.896403011276984,
+        -7.295301563911995
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": -32.864010651839166,
+        "upper_pp": 31.70978514418596
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -31.169783872230767,
+          "upper_pp": 30.015558364577565
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -32.864010651839166,
+          "upper_pp": 31.70978514418596
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE685T01010",
+      "symbol": "HORIZONIND",
+      "actual_pp": -3.066666666666673,
+      "listing_date": "2026-08-24",
+      "prediction_pp": -3.7313721480187567,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -3.1271125405089863,
+        0.8301480906787168,
+        -13.367775345400903,
+        -1.6904918542899394,
+        -8.172950106690907,
+        -8.897889069101799
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": -36.01827004603132,
+        "upper_pp": 28.555525749993805
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -34.32404326642292,
+          "upper_pp": 26.86129897038541
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -36.01827004603132,
+          "upper_pp": 28.555525749993805
+        }
+      ],
+      "outside_source_range": [
+        "Issue_Price"
+      ],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE0K9O01026",
+      "symbol": "LALITHAA",
+      "actual_pp": 23.601990049751254,
+      "listing_date": "2026-08-24",
+      "prediction_pp": 41.52096622946652,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -1.0047463776450607,
+        0.3407796856246165,
+        7.337549747720249,
+        0.7228417229675833,
+        -0.06375854741666494,
+        3.493601320920726
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": 9.234068331453955,
+        "upper_pp": 73.80786412747908
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": 10.92829511106235,
+          "upper_pp": 72.11363734787068
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": 9.234068331453955,
+          "upper_pp": 73.80786412747908
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE0FOO01011",
+      "symbol": "SHIPROCKET",
+      "actual_pp": 47.88659793814431,
+      "listing_date": "2026-08-19",
+      "prediction_pp": 45.27746920023293,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -2.2867873129049987,
+        0.2834794883799511,
+        6.078406986945983,
+        0.833752580028008,
+        5.426548128952874,
+        4.247370651536046
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": 12.990571302220367,
+        "upper_pp": 77.5643670982455
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": 14.684798081828763,
+          "upper_pp": 75.8701403186371
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": 12.990571302220367,
+          "upper_pp": 77.5643670982455
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE00IT01020",
+      "symbol": "MILKYMIST",
+      "actual_pp": 29.64285714285715,
+      "listing_date": "2026-08-18",
+      "prediction_pp": 38.857582414239225,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -1.6419696401486081,
+        0.2366279995194509,
+        7.739903979029947,
+        0.2346746436935382,
+        -1.4167537313497673,
+        3.010400486199599
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": 6.570684516226663,
+        "upper_pp": 71.14448031225179
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": 8.26491129583506,
+          "upper_pp": 69.45025353264339
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": 6.570684516226663,
+          "upper_pp": 71.14448031225179
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE869T01028",
+      "symbol": "MOLBIO",
+      "actual_pp": 29.083023543990084,
+      "listing_date": "2026-08-17",
+      "prediction_pp": 44.53753814431261,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        1.452443698136748,
+        -0.34180099641094364,
+        8.530053591988827,
+        0.43116890875444375,
+        0.0705705306307292,
+        3.700403733917745
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": 12.250640246300051,
+        "upper_pp": 76.82443604232517
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": 13.944867025908447,
+          "upper_pp": 75.13020926271678
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": 12.250640246300051,
+          "upper_pp": 76.82443604232517
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE1D0W01018",
+      "symbol": "TECHNOCRAF",
+      "actual_pp": 46.7688679245283,
+      "listing_date": "2026-08-14",
+      "prediction_pp": 32.2561112220357,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -0.9107611455365545,
+        -1.855627880111207,
+        -0.4296665097106053,
+        0.6040852969846398,
+        2.785751720572481,
+        1.3676310625418824
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": -0.03078667597686291,
+        "upper_pp": 64.54300912004825
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": 1.6634401036315332,
+          "upper_pp": 62.84878234043987
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -0.03078667597686291,
+          "upper_pp": 64.54300912004825
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE0XNF01022",
+      "symbol": "ARDEE",
+      "actual_pp": 26.641509433962263,
+      "listing_date": "2026-08-12",
+      "prediction_pp": 48.43160764696167,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -3.3431607756946433,
+        -1.2523120417247562,
+        9.0157976356845,
+        1.525172609227085,
+        5.368894985092422,
+        6.422516557082002
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": 16.14470974894911,
+        "upper_pp": 80.71850554497424
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": 17.838936528557507,
+          "upper_pp": 79.02427876536584
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": 16.14470974894911,
+          "upper_pp": 80.71850554497424
+        }
+      ],
+      "outside_source_range": [
+        "Issue_Price"
+      ],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE05C901015",
+      "symbol": "JNPR",
+      "actual_pp": 15.426666666666655,
+      "listing_date": "2026-08-06",
+      "prediction_pp": 13.263648526084616,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -0.80575393583092,
+        0.40660703809607474,
+        -3.0964109754858877,
+        -1.4487094501423052,
+        -8.235991953628712,
+        -4.250790874218701
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": -19.023249371927946,
+        "upper_pp": 45.55054642409718
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -17.32902259231955,
+          "upper_pp": 43.85631964448878
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -19.023249371927946,
+          "upper_pp": 45.55054642409718
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE459N01021",
+      "symbol": "MANIPALHOS",
+      "actual_pp": 13.042372881355945,
+      "listing_date": "2026-08-05",
+      "prediction_pp": 8.947912204605743,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        0.8981051030875545,
+        2.2953940446239143,
+        -8.64773516343466,
+        -1.680089046436507,
+        -8.251753578381063,
+        -6.3607078321485595
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": -23.33898569340682,
+        "upper_pp": 41.234810102618304
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -21.644758913798423,
+          "upper_pp": 39.54058332300991
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -23.33898569340682,
+          "upper_pp": 41.234810102618304
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE084101034",
+      "symbol": "INDOMIM",
+      "actual_pp": 52.9381443298969,
+      "listing_date": "2026-07-30",
+      "prediction_pp": 43.409181526178706,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        0.5513933515637005,
+        1.2709700027524464,
+        9.099474388071435,
+        0.44191295631172395,
+        -2.4654456289499835,
+        3.8161777791343154
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": 11.122283628166144,
+        "upper_pp": 75.69607942419127
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": 12.81651040777454,
+          "upper_pp": 74.00185264458287
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": 11.122283628166144,
+          "upper_pp": 75.69607942419127
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE0QJW01029",
+      "symbol": "LCL",
+      "actual_pp": 16.376470588235303,
+      "listing_date": "2026-07-30",
+      "prediction_pp": 10.8641481038811,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        0.31783389235435056,
+        -0.15913402712222946,
+        -8.347593641109063,
+        -0.8006938732017345,
+        -5.49596272140444,
+        -5.345000202930852
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": -21.422749794131462,
+        "upper_pp": 43.15104600189366
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -19.728523014523066,
+          "upper_pp": 41.45681922228526
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -21.422749794131462,
+          "upper_pp": 43.15104600189366
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE640G01020",
+      "symbol": "SBIFUNDS",
+      "actual_pp": 6.228222996515687,
+      "listing_date": "2026-07-21",
+      "prediction_pp": 37.73998296210358,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        0.8494574397668476,
+        2.3582569861574436,
+        6.7697275050677925,
+        -0.07523459196682183,
+        -4.647799249628917,
+        1.7908761954121681
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": 5.45308506409102,
+        "upper_pp": 70.02688086011614
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": 7.147311843699416,
+          "upper_pp": 68.33265408050775
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": 5.45308506409102,
+          "upper_pp": 70.02688086011614
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE1JCQ01037",
+      "symbol": "ALPINETEX",
+      "actual_pp": -5.000000000000004,
+      "listing_date": "2026-07-21",
+      "prediction_pp": -5.983733888444547,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -2.147697318671998,
+        -2.646967474250982,
+        -14.39253401746054,
+        -1.6691478348105586,
+        -7.142825021318015,
+        -8.679260899227517
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": -38.27063178645711,
+        "upper_pp": 26.303164009568015
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -36.57640500684872,
+          "upper_pp": 24.60893722995962
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -38.27063178645711,
+          "upper_pp": 26.303164009568015
+        }
+      ],
+      "outside_source_range": [
+        "Issue_Amount_Cr",
+        "QIB_Subscription"
+      ],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE17IR01028",
+      "symbol": "LASERPOWER",
+      "actual_pp": 22.626168224299082,
+      "listing_date": "2026-07-16",
+      "prediction_pp": 33.36869401740094,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -0.8941957168456647,
+        -0.6136617662085623,
+        4.537593707729251,
+        0.3740448778551961,
+        -2.3124423697060545,
+        1.582656607281711
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": 1.081796119388379,
+        "upper_pp": 65.65559191541351
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": 2.776022898996775,
+          "upper_pp": 63.96136513580511
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": 1.081796119388379,
+          "upper_pp": 65.65559191541351
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE0ISX01025",
+      "symbol": "KUSUMGAR",
+      "actual_pp": 43.86634844868733,
+      "listing_date": "2026-07-15",
+      "prediction_pp": 52.4251859496516,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        0.2926917974945924,
+        -0.7659832759732191,
+        11.457522586476188,
+        1.2446625583264261,
+        3.1671279481829235,
+        6.334465657849623
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": 20.138288051639037,
+        "upper_pp": 84.71208384766416
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": 21.832514831247433,
+          "upper_pp": 83.01785706805576
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": 20.138288051639037,
+          "upper_pp": 84.71208384766416
+        }
+      ],
+      "outside_source_range": [
+        "QIB_Subscription"
+      ],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE17QZ01016",
+      "symbol": "KNACK",
+      "actual_pp": 7.635294117647051,
+      "listing_date": "2026-07-08",
+      "prediction_pp": 43.45296899385174,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -1.300050212877681,
+        -1.2160799443520032,
+        7.584359166208831,
+        1.13179939074388,
+        1.9966241074618736,
+        4.561617809371778
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": 11.166071095839179,
+        "upper_pp": 75.7398668918643
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": 12.860297875447575,
+          "upper_pp": 74.04564011225591
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": 11.166071095839179,
+          "upper_pp": 75.7398668918643
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE0ZK601013",
+      "symbol": "CSM",
+      "actual_pp": -5.000000000000004,
+      "listing_date": "2026-07-02",
+      "prediction_pp": -5.646371078483902,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -2.0187322386159483,
+        -2.4824452211381685,
+        -14.432540154947674,
+        -1.5436097232966548,
+        -6.99703390702764,
+        -8.866708510752881
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": -37.933268976496464,
+        "upper_pp": 26.64052681952866
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -36.239042196888064,
+          "upper_pp": 24.946300039920263
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -37.933268976496464,
+          "upper_pp": 26.64052681952866
+        }
+      ],
+      "outside_source_range": [
+        "QIB_Subscription"
+      ],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE1SJO01012",
+      "symbol": "RAMBHAJO",
+      "actual_pp": 30.04347826086957,
+      "listing_date": "2026-07-01",
+      "prediction_pp": 53.23025711230839,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -1.667291327487209,
+        -2.339559600809935,
+        8.083499578029855,
+        1.9847121520370323,
+        8.31459177938401,
+        8.15960585385957
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": 20.943359214295825,
+        "upper_pp": 85.51715501032095
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": 22.63758599390422,
+          "upper_pp": 83.82292823071255
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": 20.943359214295825,
+          "upper_pp": 85.51715501032095
+        }
+      ],
+      "outside_source_range": [
+        "NII_Subscription"
+      ],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE0OC301013",
+      "symbol": "TURTLEMINT",
+      "actual_pp": -10.940789473684209,
+      "listing_date": "2026-06-29",
+      "prediction_pp": -3.670447108114061,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -1.4971963128910948,
+        -0.41386309275681116,
+        -13.583293420531614,
+        -1.8685338199053996,
+        -7.887819597700283,
+        -9.114439541623927
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": -35.95734500612662,
+        "upper_pp": 28.6164507898985
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -34.26311822651823,
+          "upper_pp": 26.922224010290105
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -35.95734500612662,
+          "upper_pp": 28.6164507898985
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE0JUI01012",
+      "symbol": "HEXAGON",
+      "actual_pp": 12.577777777777776,
+      "listing_date": "2026-06-12",
+      "prediction_pp": 26.71746512381487,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -3.627366193778439,
+        -2.5380303767983117,
+        -4.672641392672141,
+        1.196045210125921,
+        3.0153169417702754,
+        2.6494422578725
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": -5.5694327741976934,
+        "upper_pp": 59.00436302182743
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -3.8752059945892974,
+          "upper_pp": 57.31013624221903
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -5.5694327741976934,
+          "upper_pp": 59.00436302182743
+        }
+      ],
+      "outside_source_range": [
+        "Issue_Price",
+        "Issue_Amount_Cr"
+      ],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE00WV01027",
+      "symbol": "CMRGREEN",
+      "actual_pp": 25.624999999999986,
+      "listing_date": "2026-06-10",
+      "prediction_pp": 49.98084445701032,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -1.0855319630856206,
+        -0.8008066233050686,
+        10.834191173671844,
+        1.2394313364387308,
+        3.0268320617802034,
+        6.072029794215168
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": 17.69394655899776,
+        "upper_pp": 82.26774235502288
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": 19.388173338606155,
+          "upper_pp": 80.57351557541449
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": 17.69394655899776,
+          "upper_pp": 82.26774235502288
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    },
+    {
+      "id": "INE00GO01025",
+      "symbol": "LEAPIND",
+      "actual_pp": -8.849056603773576,
+      "listing_date": "2026-08-14",
+      "prediction_pp": 13.6852581337068,
+      "baseline_pp": 22.96577946768059,
+      "context_pp": 0,
+      "contributions_pp": [
+        -1.417902479300446,
+        0.7757189135978714,
+        -5.188203857683533,
+        -0.4033875168655005,
+        -6.70087371925308,
+        -4.074791884083578
+      ],
+      "interval": {
+        "level": 0.9,
+        "n": 39,
+        "rank": 36,
+        "radius_pp": 32.28689789801256,
+        "status": "calibrated",
+        "lower_pp": -18.601639764305762,
+        "upper_pp": 45.972156031719365
+      },
+      "intervals": [
+        {
+          "level": 0.8,
+          "n": 39,
+          "rank": 32,
+          "radius_pp": 30.592671118404166,
+          "status": "calibrated",
+          "lower_pp": -16.907412984697366,
+          "upper_pp": 44.277929252110965
+        },
+        {
+          "level": 0.9,
+          "n": 39,
+          "rank": 36,
+          "radius_pp": 32.28689789801256,
+          "status": "calibrated",
+          "lower_pp": -18.601639764305762,
+          "upper_pp": 45.972156031719365
+        }
+      ],
+      "outside_source_range": [],
+      "interval_status": "Chronologically split-calibrated; temporal-shift coverage is not guaranteed",
+      "model_version": "verified-ridge-split-conformal-v1",
+      "mode": "research"
+    }
+  ],
+  "universe_complete": false,
+  "scope": "official NSE public-past-issues closing-date query snapshot, reconciled to Main Board IPO advertisements and exact company/listing-date identity; not all Indian IPOs",
+  "limitations": [
+    "Closing-date query scope; NSE response retention and population completeness are not certified",
+    "BSE-only and SME coverage is not included in this mainboard study",
+    "All coverage evaluation is retrospective; nominal coverage is not guaranteed under shift",
+    "Original legacy export provenance and exact first publication remain unverified"
+  ]
+}

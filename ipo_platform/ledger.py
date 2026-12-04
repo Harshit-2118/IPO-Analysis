@@ -99,7 +99,9 @@ class Ledger:
         if source.get("isin") != snapshot["isin"] or source.get("trade_date") != instant(snapshot["listing_at"]).astimezone(__import__('zoneinfo').ZoneInfo('Asia/Kolkata')).date().isoformat():
             raise ValueError("Outcome identity/date mismatch")
         import re
-        if not source.get("url", "").startswith("https://nsearchives.nseindia.com/") or not re.fullmatch(r"[a-f0-9]{64}", source.get("sha256", "")):
+        from urllib.parse import urlparse
+        parsed=urlparse(source.get('url',''))
+        if parsed.scheme!='https' or parsed.hostname not in {'nsearchives.nseindia.com','nsearchives.nseindia.in'} or not re.fullmatch(r"[a-f0-9]{64}", source.get("sha256", "")):
             raise ValueError("Official outcome evidence required")
         issue = snapshot["features"]["Issue_Price"]["value"]
         payload = {"forecast_id": forecast_id, "listing_close": close_price,

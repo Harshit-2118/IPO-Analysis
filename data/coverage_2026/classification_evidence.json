@@ -1,0 +1,2940 @@
+[
+  {
+    "register_row": 0,
+    "company": "Matangi Rubber Limited",
+    "matches": [
+      {
+        "issuer": "Matangi Rubber Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "25-05-2026",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 1,
+    "company": "A J Packaging Limited",
+    "matches": [
+      {
+        "issuer": "A J Packaging Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "30-03-2026",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 2,
+    "company": "Airpro Technology India Limited",
+    "matches": [
+      {
+        "issuer": "Airpro Technology India Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "29-06-2026",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 3,
+    "company": "Foodlink F&B Holdings (India) Limited",
+    "matches": [
+      {
+        "issuer": "Foodlink F&B Holdings (India) Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "27-06-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_02122026185625_BasisofAllotmentFinal.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 4,
+    "company": "Shree Siddhivinayak Greentech Industries Limited",
+    "matches": [
+      {
+        "issuer": "Shree Siddhivinayak Greentech Industries Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "24-07-2026",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_01122026162329_Basis_Advertisement_Artwork.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 5,
+    "company": "Mahanadi Coalfields Limited",
+    "matches": [
+      {
+        "issuer": "Mahanadi Coalfields Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "31-08-2026",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 6,
+    "company": "Watrana Rentals Limited",
+    "matches": [
+      {
+        "issuer": "Watrana Rentals Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "24-08-2026",
+        "basis_urls": []
+      },
+      {
+        "issuer": "Watrana Rentals Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "30-06-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 7,
+    "company": "Crystal Crop Protection Limited",
+    "matches": [
+      {
+        "issuer": "Crystal Crop Protection Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "17-12-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_25112026182553_BOA.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 8,
+    "company": "Vedant Poly Fabs Limited",
+    "matches": [
+      {
+        "issuer": "Vedant Poly Fabs Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "05-06-2026",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 9,
+    "company": "Maxwell Engineering Solutions Limited",
+    "matches": [
+      {
+        "issuer": "Maxwell Engineering Solutions Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "15-08-2026",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 10,
+    "company": "HGS (India) Limited",
+    "matches": [
+      {
+        "issuer": "HGS (India) Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "30-03-2026",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_05112026212100_BOA.pdf"
+        ]
+      },
+      {
+        "issuer": "Hgs (India) Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "30-03-2026",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 11,
+    "company": "Bombay Coated and Special Steels Limited",
+    "matches": [
+      {
+        "issuer": "Bombay Coated And Special Steels Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "28-01-2026",
+        "basis_urls": []
+      },
+      {
+        "issuer": "Bombay Coated And Special Steels Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "26-09-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 12,
+    "company": "M. K. Sons Fine Jewels Limited",
+    "matches": [
+      {
+        "issuer": "M. K. Sons Fine Jewels Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "11-05-2026",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_03112026195122_MK_Sons_Basis_of_allotment_Artwork.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 13,
+    "company": "BLS Polymers Limited",
+    "matches": [
+      {
+        "issuer": "BLS Polymers Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "06-08-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_02112026171955_BasisofAllotmentAd.pdf"
+        ]
+      },
+      {
+        "issuer": "Bls Polymers Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "06-08-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 14,
+    "company": "SFC Environmental Technologies Limited",
+    "matches": [
+      {
+        "issuer": "SFC Environmental Technologies Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "25-08-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_02112026170656_BasisOfAllotmentAdSFCIPO.pdf"
+        ]
+      },
+      {
+        "issuer": "Sfc Environmental Technologies Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "25-08-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 15,
+    "company": "EAAA India Alternatives Limited",
+    "matches": [
+      {
+        "issuer": "EAAA India Alternatives Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "19-01-2026",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_30102026180004_BasisOfAllotmentEAAA.pdf"
+        ]
+      },
+      {
+        "issuer": "Eaaa India Alternatives Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "19-01-2026",
+        "basis_urls": []
+      },
+      {
+        "issuer": "Eaaa India Alternatives Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "05-12-2024",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 16,
+    "company": "Paras Healthcare Limited",
+    "matches": [
+      {
+        "issuer": "Paras Healthcare Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "04-06-2026",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_27102026180507_BOAAd.pdf"
+        ]
+      },
+      {
+        "issuer": "Paras Healthcare Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "31-07-2024",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 17,
+    "company": "Jio Platforms Limited",
+    "matches": [
+      {
+        "issuer": "Jio Platforms Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "19-06-2026",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_27102026142342_BOAAd.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 18,
+    "company": "Zetwerk Manufacturing Businesses Limited",
+    "matches": [
+      {
+        "issuer": "Zetwerk Manufacturing Businesses Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "29-03-2026",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_22102026182929_BasisofAllotment.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 19,
+    "company": "Bonfiglioli Transmissions Limited",
+    "matches": [
+      {
+        "issuer": "Bonfiglioli Transmissions Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "09-02-2026",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_22102026182959_BasisofAllotment.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 20,
+    "company": "Sahajanand Medical Technologies Limited",
+    "matches": [
+      {
+        "issuer": "Sahajanand Medical Technologies Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "25-07-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_22102026175223_BOASMTIPO.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 21,
+    "company": "Tonbo Imaging India Limited",
+    "matches": [
+      {
+        "issuer": "Tonbo Imaging India Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "04-08-2026",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_22102026193751_BasisofAllotment.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 22,
+    "company": "Fusion CX Limited",
+    "matches": [
+      {
+        "issuer": "Fusion CX Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "26-05-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_21102026173001_BOAADFusionCXOIPO.pdf"
+        ]
+      },
+      {
+        "issuer": "Fusion Cx Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "26-05-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 23,
+    "company": "Ravita Engineering Services Limited",
+    "matches": [
+      {
+        "issuer": "Ravita Engineering Services Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "25-03-2026",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 24,
+    "company": "HD Fire Protect Limited",
+    "matches": [
+      {
+        "issuer": "HD Fire Protect Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "24-09-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_19102026172028_BasisofAllotment.pdf"
+        ]
+      },
+      {
+        "issuer": "Hd Fire Protect Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "24-09-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 25,
+    "company": "Vaibhav Vyapaar Limited",
+    "matches": [
+      {
+        "issuer": "Vaibhav Vyapaar Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "01-07-2026",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_19102026120701_BasisofAllotment.zip"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 28,
+    "company": "R.K. Fashion Accessories Limited",
+    "matches": [
+      {
+        "issuer": "R.K. Fashion Accessories Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "26-05-2026",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 29,
+    "company": "Nityas Gems and Jewellery Limited",
+    "matches": [
+      {
+        "issuer": "Nityas Gems And Jewellery Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "30-03-2026",
+        "basis_urls": []
+      },
+      {
+        "issuer": "Nityas Gems and Jewellery Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "30-03-2026",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_07102026181756_BasisofAllotment.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 30,
+    "company": "Vishal Nirmiti Limited",
+    "matches": [
+      {
+        "issuer": "Vishal Nirmiti Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "30-12-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_07102026173651_BasisofAllotment.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 31,
+    "company": "Eventions Limited",
+    "matches": [
+      {
+        "issuer": "Eventions Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "31-03-2026",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_07102026161558_BasisofAllotment.zip"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 32,
+    "company": "Papadmalji Agro Foods Limited",
+    "matches": [
+      {
+        "issuer": "Papadmalji Agro Foods Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "27-12-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 33,
+    "company": "Shah Investor's Home Limited",
+    "matches": [
+      {
+        "issuer": "Shah Investor's Home Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "29-09-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_05102026194259_BOA.pdf"
+        ]
+      },
+      {
+        "issuer": "Shah Investors Home Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "29-09-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 34,
+    "company": "Srit India Limited",
+    "matches": [
+      {
+        "issuer": "SRIT India Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "29-01-2026",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_05102026194053_BasisofAllotment.pdf"
+        ]
+      },
+      {
+        "issuer": "Srit India Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "29-01-2026",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 35,
+    "company": "AceVector Limited",
+    "matches": [
+      {
+        "issuer": "AceVector Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "17-07-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_01102026183952_BOAAd.PDF"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 36,
+    "company": "German Green Steel and Power Limited",
+    "matches": [
+      {
+        "issuer": "German Green Steel And Power Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "29-06-2025",
+        "basis_urls": []
+      },
+      {
+        "issuer": "German Green Steel and Power Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "29-06-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_01102026201144_BasisOfAllotment.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 37,
+    "company": "Orient Cables (India) Limited",
+    "matches": [
+      {
+        "issuer": "Orient Cables (India) Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "10-07-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_01102026175308_BOA.pdf"
+        ]
+      },
+      {
+        "issuer": "Orient Cables India Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "10-07-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 38,
+    "company": "Runwal Enterprises Limited",
+    "matches": [
+      {
+        "issuer": "Runwal Enterprises Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "31-03-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_01102026174359_BasisofAllotment.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 39,
+    "company": "Bench Mark Infotech Services Limited",
+    "matches": [
+      {
+        "issuer": "Bench Mark Infotech Services Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "31-07-2026",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 40,
+    "company": "Himalayan Solar Limited",
+    "matches": [
+      {
+        "issuer": "Himalayan Solar Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "26-09-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 41,
+    "company": "A-One Steels India Limited",
+    "matches": [
+      {
+        "issuer": "A One Steels India Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "30-12-2024",
+        "basis_urls": []
+      },
+      {
+        "issuer": "A-One Steels India Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "30-12-2024",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_30092026195127_BasisofAllotment.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 42,
+    "company": "Moneyview Limited",
+    "matches": [
+      {
+        "issuer": "Moneyview Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "03-03-2026",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_30092026183531_BasisofAllotmentMONEYVIEWIPO.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 43,
+    "company": "Green Asia Impex Limited",
+    "matches": [
+      {
+        "issuer": "Green Asia Impex Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "26-02-2026",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 44,
+    "company": "Swastika Infra Limited",
+    "matches": [
+      {
+        "issuer": "Swastika Infra Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "30-03-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_29092026193928_BOA.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 45,
+    "company": "ArMee Infotech Limited",
+    "matches": [
+      {
+        "issuer": "ArMee Infotech Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "26-09-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 46,
+    "company": "Elevate Campuses Limited",
+    "matches": [
+      {
+        "issuer": "Elevate Campuses Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "28-09-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_29092026181536_BasisofAllotmentAd.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 47,
+    "company": "Adroit Industries (India) Limited",
+    "matches": [
+      {
+        "issuer": "Adroit Industries (India) Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "30-03-2026",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_29092026203526_BasisOfAllotment.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 48,
+    "company": "Coreintegra Consulting Services Limited",
+    "matches": [
+      {
+        "issuer": "Coreintegra Consulting Services Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "05-09-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 49,
+    "company": "Pooja Logistics Limited",
+    "matches": [
+      {
+        "issuer": "Pooja Logistics Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "26-09-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 50,
+    "company": "Varmora Granito Limited",
+    "matches": [
+      {
+        "issuer": "Varmora Granito Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "07-08-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_28092026192036_BAOADVARMORA.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 51,
+    "company": "Axiom Gas Engineering Limited",
+    "matches": [
+      {
+        "issuer": "Axiom Gas Engineering Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "30-09-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_24092026195441_Axiom_BOA_Advertisement_Final.pdf"
+        ]
+      },
+      {
+        "issuer": "Axiom Gas Engineering Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "19-12-2024",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 53,
+    "company": "Sonaselection India Limited",
+    "matches": [
+      {
+        "issuer": "Sonaselection India Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "11-12-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_23092026185132_BasisofAllotment.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 54,
+    "company": "SpectraA Technology Solutions Limited",
+    "matches": [
+      {
+        "issuer": "SpectraA Technology Solutions Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "20-03-2026",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_23092026181736_BasisofAllotmentAd.zip"
+        ]
+      },
+      {
+        "issuer": "Spectraa Technology Solutions Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "20-03-2026",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 55,
+    "company": "Kheria Autocomp Limited",
+    "matches": [
+      {
+        "issuer": "Kheria Autocomp Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "30-09-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 56,
+    "company": "Hero Motors Limited",
+    "matches": [
+      {
+        "issuer": "Hero Motors Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "30-06-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_22092026190727_BOA.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 57,
+    "company": "Jindal Supreme (India) Limited",
+    "matches": [
+      {
+        "issuer": "Jindal Supreme (India) Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "13-04-2026",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_22092026175055_Jindal_BOA_Advertisement.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 58,
+    "company": "SS Retail Limited",
+    "matches": [
+      {
+        "issuer": "SS Retail Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "28-12-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_22092026190318_BasisofAllotmentSSRetailLimited.pdf"
+        ]
+      },
+      {
+        "issuer": "Ss Retail Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "27-12-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 59,
+    "company": "Manika Plastech Limited",
+    "matches": [
+      {
+        "issuer": "Manika Plastech Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "24-06-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_18092026183312_BasisofAllotment.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 60,
+    "company": "Veegaland Developers Limited",
+    "matches": [
+      {
+        "issuer": "Veegaland Developers Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "30-12-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_17092026184906_BasisofAllotment.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 61,
+    "company": "Asset Reconstruction Company (India) Limited",
+    "matches": [
+      {
+        "issuer": "Asset Reconstruction Company (India) Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "01-08-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_16092026194156_BasisofallotmentARCIL.pdf"
+        ]
+      },
+      {
+        "issuer": "Asset Reconstruction Company India Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "01-08-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 62,
+    "company": "Steamhouse India Limited",
+    "matches": [
+      {
+        "issuer": "Steamhouse India Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "30-06-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_16092026194447_BOA.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 63,
+    "company": "Rentomojo Limited",
+    "matches": [
+      {
+        "issuer": "Rentomojo Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "27-03-2026",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_16092026192348_BasisofAllotment.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 64,
+    "company": "LCC Projects Limited",
+    "matches": [
+      {
+        "issuer": "LCC Projects Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "21-02-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_16092026163649_BasisofAllotment.pdf"
+        ]
+      },
+      {
+        "issuer": "Lcc Projects Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "21-02-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 65,
+    "company": "Manipal Payment and Identity Solutions Limited",
+    "matches": [
+      {
+        "issuer": "Manipal Payment And Identity Solutions Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "28-06-2025",
+        "basis_urls": []
+      },
+      {
+        "issuer": "Manipal Payment and Identity Solutions Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "28-06-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_16092026191428_BasisofAllotment.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 66,
+    "company": "Karamtara Engineering Limited",
+    "matches": [
+      {
+        "issuer": "Karamtara Engineering Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "22-01-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_16092026193908_BasisofallotmentKARAMTARA.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 67,
+    "company": "Vinod Texworld Limited",
+    "matches": [
+      {
+        "issuer": "Vinod Texworld Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "29-09-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_16092026173324_PostIssueAdvertisementArtWork.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 68,
+    "company": "Prasol Chemicals Limited",
+    "matches": [
+      {
+        "issuer": "Prasol Chemicals Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "14-10-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_15092026174753_BasisofAllotment.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 69,
+    "company": "Glass Wall Systems (India) Limited",
+    "matches": [
+      {
+        "issuer": "Glass Wall Systems (India) Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "05-09-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_15092026173050_BOA.pdf"
+        ]
+      },
+      {
+        "issuer": "Glass Wall Systems India Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "05-09-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 70,
+    "company": "Kanohar Electricals Limited",
+    "matches": [
+      {
+        "issuer": "Kanohar Electricals Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "23-01-2026",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_15092026181725_BOA.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 71,
+    "company": "Pranav Constructions Limited",
+    "matches": [
+      {
+        "issuer": "Pranav Constructions Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "28-02-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_11092026183551_BasisOfAllotment.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 72,
+    "company": "Qualiance International Limited",
+    "matches": [
+      {
+        "issuer": "Qualiance International Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "30-03-2026",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_10092026180829_BasisofAllotmentAD.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 73,
+    "company": "Deepa Jewellers Limited",
+    "matches": [
+      {
+        "issuer": "Deepa Jewellers Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "29-12-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_07092026175217_BasisofAllotment.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 75,
+    "company": "Purple Style Labs Limited",
+    "matches": [
+      {
+        "issuer": "Purple Style Labs Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "22-09-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 76,
+    "company": "Ashutosh Fibre Limited",
+    "matches": [
+      {
+        "issuer": "Ashutosh Fibre Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "29-09-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 77,
+    "company": "Shanti Inorganics Limited",
+    "matches": [
+      {
+        "issuer": "Shanti Inorganics Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "26-09-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 78,
+    "company": "ESDS Software Solution Limited",
+    "matches": [
+      {
+        "issuer": "ESDS Software Solution Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "30-03-2025",
+        "basis_urls": []
+      },
+      {
+        "issuer": "Esds Software Solution Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "30-03-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 79,
+    "company": "Priority Jewels Limited",
+    "matches": [
+      {
+        "issuer": "Priority Jewels Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "30-04-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 80,
+    "company": "Lumino Industries Limited",
+    "matches": [
+      {
+        "issuer": "Lumino Industries Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "20-01-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_02092026180309_BOA.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 81,
+    "company": "Annu Projects Limited",
+    "matches": [
+      {
+        "issuer": "Annu Projects Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "27-06-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_01092026201203_BasisofAllotmentadvertisement.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 82,
+    "company": "Sumax Engineering Limited",
+    "matches": [
+      {
+        "issuer": "Sumax Engineering Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "30-03-2026",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 83,
+    "company": "Hy-Tech Engineers Limited",
+    "matches": [
+      {
+        "issuer": "Hy-Tech Engineers Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "04-09-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_31082026185129_BOAAdNewsPaperClipping.zip"
+        ]
+      },
+      {
+        "issuer": "Hytech Engineers Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "04-09-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 84,
+    "company": "Skyways Air Services Limited",
+    "matches": [
+      {
+        "issuer": "Skyways Air Services Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "30-06-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_31082026190138_BOA.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 85,
+    "company": "Symbiotec Pharmalab Limited",
+    "matches": [
+      {
+        "issuer": "Symbiotec Pharmalab Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "19-12-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_31082026195703_BoAAd.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 86,
+    "company": "Madhur Knit Crafts Limited",
+    "matches": [
+      {
+        "issuer": "Madhur Knit Crafts Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "25-10-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 87,
+    "company": "ABH Healthcare Limited",
+    "matches": [
+      {
+        "issuer": "ABH Healthcare Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "27-06-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_31082026191849_ABHapprovedbasisad.pdf"
+        ]
+      },
+      {
+        "issuer": "Abh Healthcare Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "27-06-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 88,
+    "company": "Augmont Enterprises Limited",
+    "matches": [
+      {
+        "issuer": "Augmont Enterprises Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "30-09-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_28082026170925_BOA.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 89,
+    "company": "Tempsens Instruments (India) Limited",
+    "matches": [
+      {
+        "issuer": "Tempsens Instruments (India) Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "29-09-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_27082026161044_BasisofAllotment.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 90,
+    "company": "Gaja Alternative Asset Management Limited",
+    "matches": [
+      {
+        "issuer": "Gaja Alternative Asset Management Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "26-06-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_25082026175924_BasisofAllotment.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 91,
+    "company": "Sunshine Pictures Limited",
+    "matches": [
+      {
+        "issuer": "Sunshine Pictures Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "31-12-2024",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_24082026193527_SUNSHINEBasisofallotment.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 92,
+    "company": "Shankesh Jewellers Limited",
+    "matches": [
+      {
+        "issuer": "Shankesh Jewellers Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "29-09-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 93,
+    "company": "Horizon Industrial Parks Limited",
+    "matches": [
+      {
+        "issuer": "Horizon Industrial Parks Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "29-12-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_21082026173031_BasisofAllotment.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 94,
+    "company": "Lalithaa Jewellery Mart Limited",
+    "matches": [
+      {
+        "issuer": "Lalithaa Jewellery Mart Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "06-06-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_21082026184110_BasisofAllotment.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 95,
+    "company": "Skytech Infinite Platform Limited",
+    "matches": [
+      {
+        "issuer": "Skytech Infinite Platform Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "30-09-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 96,
+    "company": "Credent Connect N Care Limited",
+    "matches": [
+      {
+        "issuer": "Credent Connect N Care Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "31-03-2026",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_19082026183743_BasisofAllotment.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 97,
+    "company": "Shiprocket Limited",
+    "matches": [
+      {
+        "issuer": "Shiprocket Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "19-05-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_18082026195146_BOA.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 98,
+    "company": "Behari Lal Engineering Limited",
+    "matches": [
+      {
+        "issuer": "Behari Lal Engineering Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "26-09-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_18082026191745_BOA.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 99,
+    "company": "Pramodini Medicare Limited",
+    "matches": [
+      {
+        "issuer": "Pramodini Medicare Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "23-04-2026",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_18082026193350_BOA_Artwork.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 100,
+    "company": "Milky Mist Dairy Food Limited",
+    "matches": [
+      {
+        "issuer": "Milky Mist Dairy Food Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "21-07-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_17082026182436_BasisofAllotment.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 101,
+    "company": "Fascinate Textiles Limited",
+    "matches": [
+      {
+        "issuer": "Fascinate Textiles Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "26-09-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_21082026191852_AD.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 102,
+    "company": "Dhoot Transmission Limited",
+    "matches": [
+      {
+        "issuer": "Dhoot Transmission Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "31-01-2026",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_14082026184810_BOA.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 103,
+    "company": "Molbio Diagnostics Limited",
+    "matches": [
+      {
+        "issuer": "Molbio Diagnostics Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "22-08-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_14082026193610_BasisofAllotmentAd.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 104,
+    "company": "Leap India Limited",
+    "matches": [
+      {
+        "issuer": "LEAP India Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "29-08-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_13082026191639_BOA.pdf"
+        ]
+      },
+      {
+        "issuer": "Leap India Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "29-08-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 105,
+    "company": "Technocraft Ventures Limited",
+    "matches": [
+      {
+        "issuer": "Technocraft Ventures Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "08-08-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_13082026195529_Technocraft_Ventures_Limited_Basis_of_Allotment.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 106,
+    "company": "Optimystix Entertainment India Limited",
+    "matches": [
+      {
+        "issuer": "Optimystix Entertainment India Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "29-09-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_13082026173105_3_Basis_of_Allotement.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 107,
+    "company": "Ardee Industries Limited",
+    "matches": [
+      {
+        "issuer": "Ardee Industries Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "28-09-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_11082026190023_BOA.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 108,
+    "company": "Anawil Wire and Engineering Limited",
+    "matches": [
+      {
+        "issuer": "Anawil Wire And Engineering Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "25-06-2026",
+        "basis_urls": []
+      },
+      {
+        "issuer": "Anawil Wire and Engineering Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "25-06-2026",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_07082026175846_BasisofAllotment_AD.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 109,
+    "company": "MV Electrosystems Limited",
+    "matches": [
+      {
+        "issuer": "MV Electrosystems Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "27-11-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_05082026162344_BOA.pdf"
+        ]
+      },
+      {
+        "issuer": "Mv Electrosystems Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "27-11-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 110,
+    "company": "Juniper Green Energy Limited",
+    "matches": [
+      {
+        "issuer": "Juniper Green Energy Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "27-06-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_05082026171827_BOA.PDF"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 111,
+    "company": "Manipal Health Enterprises Limited",
+    "matches": [
+      {
+        "issuer": "Manipal Health Enterprises Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "23-03-2026",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_04082026161643_BasisOfAllotmentManipalHealthIPO.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 112,
+    "company": "Propshop Events and Exhibitions Limited",
+    "matches": [
+      {
+        "issuer": "Propshop Events And Exhibitions Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "26-09-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_31072026164236_BasisADPropshopSMEIPO.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 113,
+    "company": "INDO-MIM Limited",
+    "matches": [
+      {
+        "issuer": "INDO-MIM Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "26-09-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_29072026185812_BOAADINDOMIMIPO.pdf"
+        ]
+      },
+      {
+        "issuer": "Indo Mim Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "26-09-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 114,
+    "company": "Lohia Corp Limited",
+    "matches": [
+      {
+        "issuer": "Lohia Corp Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "12-08-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_29072026185647_BOALOHIACORPIPO.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 115,
+    "company": "Xtranet Technologies Limited",
+    "matches": [
+      {
+        "issuer": "Xtranet Technologies Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "25-09-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 118,
+    "company": "Metalic Technoforge Limited",
+    "matches": [
+      {
+        "issuer": "Metalic Technoforge Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "31-03-2026",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_06082026162721_3BasisAdvertisement_(2).pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 119,
+    "company": "Caliber Mining and Logistics Limited",
+    "matches": [
+      {
+        "issuer": "Caliber Mining And Logistics Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "30-12-2024",
+        "basis_urls": []
+      },
+      {
+        "issuer": "Caliber Mining and Logistics Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "30-12-2024",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_23072026180334_BasisofallotmentAdCaliberIPO.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 120,
+    "company": "SBI Funds Management Limited",
+    "matches": [
+      {
+        "issuer": "SBI Funds Management Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "19-03-2026",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 121,
+    "company": "Alpine Texworld Limited",
+    "matches": [
+      {
+        "issuer": "Alpine Texworld Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "26-09-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_20072026162903_BasisOfAllotmentAlpineIPO.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 122,
+    "company": "Laser Power & Infra Limited",
+    "matches": [
+      {
+        "issuer": "Laser Power & Infra Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "27-09-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_15072026173548_BasisofallotmentLaserPowerIPO.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 123,
+    "company": "Happy Steels Limited",
+    "matches": [
+      {
+        "issuer": "Happy Steels Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "12-02-2026",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_06082026162440_Basis_of_Allotment_Ad.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 124,
+    "company": "Kusumgar Limited",
+    "matches": [
+      {
+        "issuer": "Kusumgar Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "27-09-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_14072026192929_BasisOfAllotmentKusumgarIPO.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 125,
+    "company": "IC Electricals Company Limited",
+    "matches": [
+      {
+        "issuer": "IC Electricals Company Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "30-09-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_09072026192849_Basis_of_Allotment_Adv.pdf"
+        ]
+      },
+      {
+        "issuer": "Ic Electricals Company Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "30-09-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 126,
+    "company": "Knack Packaging Limited",
+    "matches": [
+      {
+        "issuer": "Knack Packaging Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "04-09-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_07072026195121_BasisofAllotment.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 127,
+    "company": "Teja Engineering Industries Limited",
+    "matches": [
+      {
+        "issuer": "Teja Engineering Industries Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "29-09-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 128,
+    "company": "Vinit Mobile Limited",
+    "matches": [
+      {
+        "issuer": "Vinit Mobile Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "26-12-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_06072026184759_BASIS_OF_ALLOTMENT.pdf"
+        ]
+      },
+      {
+        "issuer": "Vinit Mobile Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "25-12-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 129,
+    "company": "Aastha Spintex Limited",
+    "matches": [
+      {
+        "issuer": "Aastha Spintex Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "30-09-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_03072026154136_BasisofAllotment.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 131,
+    "company": "CSM Technologies Limited",
+    "matches": [
+      {
+        "issuer": "CSM Technologies Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "25-09-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_01072026175732_BasisofAllotment.pdf"
+        ]
+      },
+      {
+        "issuer": "Csm Technologies Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "25-09-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 133,
+    "company": "Advit Jewels Limited",
+    "matches": [
+      {
+        "issuer": "Advit Jewels Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "30-09-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_30062026184906_BOA.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 134,
+    "company": "Waterways Leisure Tourism Limited",
+    "matches": [
+      {
+        "issuer": "Waterways Leisure Tourism Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "13-06-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_30062026173715_BasisofAllotment.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 135,
+    "company": "Shreedhar Spinners Limited",
+    "matches": [
+      {
+        "issuer": "Shreedhar Spinners Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "09-01-2026",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_01072026155443_SHREEDHARSPINNERSLIMITEDBASISADArtwork.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 136,
+    "company": "Turtlemint Fintech Solutions Limited",
+    "matches": [
+      {
+        "issuer": "Turtlemint Fintech Solutions Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "04-09-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_25062026170226_BasisofAllotment.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 137,
+    "company": "Avience Biomedicals Limited",
+    "matches": [
+      {
+        "issuer": "Avience Biomedicals Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "24-07-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_24062026191955_BasisOfAllotmentAd_Artwork.pdf"
+        ]
+      },
+      {
+        "issuer": "Avience Biomedicals Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "23-07-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 138,
+    "company": "Clay Craft India Limited",
+    "matches": [
+      {
+        "issuer": "Clay Craft India Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "02-09-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 139,
+    "company": "Utkal Speciality Industries India Limited",
+    "matches": [
+      {
+        "issuer": "Utkal Speciality Industries India Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "25-09-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_17062026171806_UtkalCorrigendum.zip"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 140,
+    "company": "Hexagon Nutrition Limited",
+    "matches": [
+      {
+        "issuer": "Hexagon Nutrition Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "23-09-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 141,
+    "company": "GenXAI Analytics Limited",
+    "matches": [
+      {
+        "issuer": "GenXAI Analytics Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "01-12-2025",
+        "basis_urls": []
+      },
+      {
+        "issuer": "Genxai Analytics Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "01-12-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 142,
+    "company": "CMR Green Technologies Limited",
+    "matches": [
+      {
+        "issuer": "CMR Green Technologies Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "29-08-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_09062026182203_BasisofAlloment.pdf"
+        ]
+      },
+      {
+        "issuer": "Cmr Green Technologies Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "29-08-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 143,
+    "company": "Q-Line Biotech Limited",
+    "matches": [
+      {
+        "issuer": "Q Line Biotech Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "30-09-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 144,
+    "company": "Bio Medica Laboratories Limited",
+    "matches": [
+      {
+        "issuer": "Bio Medica Laboratories Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "08-08-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 145,
+    "company": "Teamtech Formwork Solutions Limited",
+    "matches": [
+      {
+        "issuer": "Teamtech Formwork Solutions Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "26-02-2026",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_25052026175236_Basis.zip"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 146,
+    "company": "NFP Sampoorna Foods Limited",
+    "matches": [
+      {
+        "issuer": "NFP Sampoorna Foods Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "16-02-2026",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 147,
+    "company": "RFBL Flexi Pack Limited",
+    "matches": [
+      {
+        "issuer": "RFBL Flexi Pack Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "13-03-2026",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_22052026113916_BasisforAllotmentAdvertisement.zip"
+        ]
+      },
+      {
+        "issuer": "Rfbl Flexi Pack Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "13-03-2026",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 148,
+    "company": "Simca Advertising Limited",
+    "matches": [
+      {
+        "issuer": "Simca Advertising Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "30-06-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 151,
+    "company": "Value 360 Communications Limited",
+    "matches": [
+      {
+        "issuer": "Value 360 Communications Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "29-07-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 152,
+    "company": "Onemi Technology Solutions Limited",
+    "matches": [
+      {
+        "issuer": "OnEMI Technology Solutions Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "18-08-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_07052026182750_BasisOfAllotment.pdf"
+        ]
+      },
+      {
+        "issuer": "Onemi Technology Solutions Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "18-08-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 153,
+    "company": "Amba Auto Sales and Services Limited",
+    "matches": [
+      {
+        "issuer": "Amba Auto Sales And Services Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "28-09-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 154,
+    "company": "Adisoft Technologies Limited",
+    "matches": [
+      {
+        "issuer": "Adisoft Technologies Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "30-09-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 157,
+    "company": "Om Power Transmission Limited",
+    "matches": [
+      {
+        "issuer": "Om Power Transmission Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "30-09-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_16042026172028_BOA.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 158,
+    "company": "Vivid Electromech Limited",
+    "matches": [
+      {
+        "issuer": "Vivid Electromech Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "26-09-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 159,
+    "company": "Powerica Limited",
+    "matches": [
+      {
+        "issuer": "Powerica Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "08-08-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_01042026171723_BOA.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 160,
+    "company": "Amir Chand Jagdish Kumar (Exports) Limited",
+    "matches": [
+      {
+        "issuer": "Amir Chand Jagdish Kumar (Exports) Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "27-06-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_01042026133941_BasisofAllotment.pdf"
+        ]
+      },
+      {
+        "issuer": "Amir Chand Jagdish Kumar Exports Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "27-06-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 161,
+    "company": "Sai Parenteral's Limited",
+    "matches": [
+      {
+        "issuer": "Sai Parenterals Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "30-09-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_01042026155022_BasisOfAllotment.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 162,
+    "company": "Central Mine Planning & Design Institute Limited",
+    "matches": [
+      {
+        "issuer": "Central Mine Planning & Design Institute Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "27-05-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_27032026163612_BOA.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 163,
+    "company": "GSP Crop Science Limited",
+    "matches": [
+      {
+        "issuer": "GSP Crop Science Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "20-12-2024",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_23032026182455_BasisofAllotment.pdf"
+        ]
+      },
+      {
+        "issuer": "Gsp Crop Science Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "20-12-2024",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 167,
+    "company": "Apsis Aerocom Limited",
+    "matches": [
+      {
+        "issuer": "Apsis Aerocom Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "30-09-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 168,
+    "company": "Innovision Limited",
+    "matches": [
+      {
+        "issuer": "Innovision Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "13-12-2024",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_20032026143344_BasisofAllotment.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 169,
+    "company": "Rajputana Stainless Limited",
+    "matches": [
+      {
+        "issuer": "Rajputana Stainless Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "19-06-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_18032026172050_BOA.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 170,
+    "company": "Srinibas Pradhan Constructions Limited",
+    "matches": [
+      {
+        "issuer": "Srinibas Pradhan Constructions Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "17-09-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_12032026170245_SPCLpostissueadv.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 171,
+    "company": "Sedemac Mechatronics Limited",
+    "matches": [
+      {
+        "issuer": "SEDEMAC Mechatronics Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "10-11-2025",
+        "basis_urls": []
+      },
+      {
+        "issuer": "Sedemac Mechatronics Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "10-11-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 172,
+    "company": "Acetech E-Commerce Limited",
+    "matches": [
+      {
+        "issuer": "Acetech E Commerce Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "18-09-2025",
+        "basis_urls": []
+      },
+      {
+        "issuer": "Acetech E-Commerce Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "18-09-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 173,
+    "company": "Striders Impex Limited",
+    "matches": [
+      {
+        "issuer": "Striders Impex Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "29-09-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 174,
+    "company": "Omnitech Engineering Limited",
+    "matches": [
+      {
+        "issuer": "Omnitech Engineering Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "23-06-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_04032026185657_BasisofAllotment.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 177,
+    "company": "Yaap Digital Limited",
+    "matches": [
+      {
+        "issuer": "Yaap Digital Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "29-08-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_07082026114452_03BOAAd.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 178,
+    "company": "PNGS Reva Diamond Jewellery Limited",
+    "matches": [
+      {
+        "issuer": "Pngs Reva Diamond Jewellery Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "17-06-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 179,
+    "company": "Clean Max Enviro Energy Solutions Limited",
+    "matches": [
+      {
+        "issuer": "Clean Max Enviro Energy Solutions Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "16-08-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_27022026204349_BasisOfAllotment.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 180,
+    "company": "Shree Ram Twistex Limited",
+    "matches": [
+      {
+        "issuer": "Shree Ram Twistex Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "27-06-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 181,
+    "company": "Mobilise App Lab Limited",
+    "matches": [
+      {
+        "issuer": "Mobilise App Lab Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "30-08-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_04032026172213_BasisofallotmentAdvertisement.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 182,
+    "company": "Gaudium IVF and Women Health Limited",
+    "matches": [
+      {
+        "issuer": "Gaudium IVF and Women Health Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "29-09-2025",
+        "basis_urls": []
+      },
+      {
+        "issuer": "Gaudium Ivf And Women Health Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "29-09-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 183,
+    "company": "Manilam Industries India Limited",
+    "matches": [
+      {
+        "issuer": "Manilam Industries India Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "27-09-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_27022026164900_Basis_of_allotment_Manilam.zip"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 186,
+    "company": "Marushika Technology Limited",
+    "matches": [
+      {
+        "issuer": "Marushika Technology Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "06-09-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 187,
+    "company": "Aye Finance Limited",
+    "matches": [
+      {
+        "issuer": "Aye Finance Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "16-12-2024",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_13022026173909_BasisofAllotment.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 188,
+    "company": "Fractal Analytics Limited",
+    "matches": [
+      {
+        "issuer": "Fractal Analytics Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "12-08-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_13022026181322_Basisofallotment.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 189,
+    "company": "Biopol Chemicals Limited",
+    "matches": [
+      {
+        "issuer": "Biopol Chemicals Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "29-09-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_12022026185348_BasisofAllotmentAD.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 190,
+    "company": "Grover Jewells Limited",
+    "matches": [
+      {
+        "issuer": "Grover Jewells Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "26-09-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 192,
+    "company": "Brandman Retail Limited",
+    "matches": [
+      {
+        "issuer": "Brandman Retail Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "06-09-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 193,
+    "company": "C K K Retail Mart Limited",
+    "matches": [
+      {
+        "issuer": "C K K Retail Mart Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "27-09-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_05022026181829_3BASIS.zip"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 194,
+    "company": "KRM Ayurveda Limited",
+    "matches": [
+      {
+        "issuer": "Krm Ayurveda Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "22-09-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 195,
+    "company": "Shadowfax Technologies Limited",
+    "matches": [
+      {
+        "issuer": "Shadowfax Technologies Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "28-06-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_27012026191928_BasisofAllotment.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 200,
+    "company": "Armour Security (India). Ltd",
+    "matches": [
+      {
+        "issuer": "Armour Security (India) Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "12-09-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 201,
+    "company": "Amagi Media Labs Limited",
+    "matches": [
+      {
+        "issuer": "Amagi Media Labs Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "25-07-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_20012026165157_BasisofAllotment.pdf"
+        ]
+      },
+      {
+        "issuer": "Amagi Media Labs Ltd",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "25-07-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 202,
+    "company": "Avana Electrosystems Limited",
+    "matches": [
+      {
+        "issuer": "Avana Electrosystems Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "25-09-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_19012026153247_BasisofAllotmentAds.zip"
+        ]
+      },
+      {
+        "issuer": "Avana Electrosystems Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "24-09-2025",
+        "basis_urls": []
+      }
+    ]
+  },
+  {
+    "register_row": 203,
+    "company": "Bharat Coking Coal Limited",
+    "matches": [
+      {
+        "issuer": "Bharat Coking Coal Limited",
+        "board": "Main Board",
+        "issue_type": "IPO",
+        "draft_date": "30-05-2025",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_16012026172556_BasisOfAllotment.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "register_row": 204,
+    "company": "Victory Electric Vehicles International Limited",
+    "matches": [
+      {
+        "issuer": "Victory Electric Vehicles International Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "29-11-2024",
+        "basis_urls": []
+      },
+      {
+        "issuer": "Victory Electric Vehicles International Limited",
+        "board": "SME Board",
+        "issue_type": "IPO",
+        "draft_date": "23-11-2024",
+        "basis_urls": [
+          "https://nsearchives.nseindia.in/corporate/IPO_14012026151439_Advertisement_Basis_of_Allotment.pdf"
+        ]
+      }
+    ]
+  }
+]

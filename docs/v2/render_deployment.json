@@ -1,0 +1,13 @@
+{
+  "provider": "Render",
+  "service_type": "static_site",
+  "service_id": "srv-dc9e8luq1p3s73daodug",
+  "url": "https://ipo-atlas-harshit.onrender.com",
+  "repository": "Harshit-2118/IPO-Analysis",
+  "branch": "main",
+  "auto_deploy_trigger": "commit",
+  "verified_live_deploy": "dep-dc9e8meq1p3s73daoesg",
+  "verified_live_commit": "d71e71993bf28b118f2eac037d00cbb288abc030",
+  "render_finished_at": "2026-12-04T16:04:26.962981Z",
+  "verification": "Render live status and browser data/nominal-level interaction verified; upcoming PR changes require merge"
+}

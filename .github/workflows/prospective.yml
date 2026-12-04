@@ -1,0 +1,111 @@
+name: Prospective IPO study
+on:
+  schedule:
+    - cron: '17 1,13 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [collect, forecast, monitor]
+        default: collect
+        description: Capture sources, publish a manually reviewed forecast, or resolve outcomes
+      reviewed_snapshot:
+        description: Repository path under data/prospective/reviewed/ (forecast mode only)
+        type: string
+      capture_asset_id:
+        description: Previously published capture ZIP asset ID (forecast mode only)
+        type: string
+permissions:
+  contents: write
+concurrency:
+  group: ipo-prospective-study
+  cancel-in-progress: false
+jobs:
+  study:
+    # Scheduled jobs are activated only on default-branch merge. Never publish from PRs.
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      GH_TOKEN: ${{ github.token }}
+      MODE: ${{ inputs.mode || 'collect' }}
+      REVIEWED_SNAPSHOT: ${{ inputs.reviewed_snapshot }}
+      CAPTURE_ASSET_ID: ${{ inputs.capture_asset_id }}
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: requirements-analysis.txt
+      - run: python -m pip install -r requirements-analysis.txt
+      - name: Prepare study output
+        run: mkdir -p work/prospective
+      - name: Capture observed candidate census and final notices
+        if: env.MODE == 'collect'
+        id: capture
+        run: python -m ipo_platform.prospective collect --output work/prospective/capture
+      - name: Publish only a manually reviewed snapshot
+        if: env.MODE == 'forecast'
+        run: |
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          path=Path(os.environ['REVIEWED_SNAPSHOT']).resolve()
+          root=Path('data/prospective/reviewed').resolve()
+          if not path.is_relative_to(root) or path.suffix!='.json' or not path.is_file():
+              raise SystemExit('Reviewed snapshot must be an existing JSON file under data/prospective/reviewed/')
+          if not os.environ['CAPTURE_ASSET_ID'].isdigit():
+              raise SystemExit('Numeric capture asset ID required')
+          PY
+          python -m ipo_platform.prospective forecast --reviewed "$REVIEWED_SNAPSHOT" --capture-asset "$CAPTURE_ASSET_ID" --output "work/prospective/forecast-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+      - name: Create permanent study archive if absent
+        run: |
+          if ! gh release view ipo-atlas-prospective-v1 --repo "$GITHUB_REPOSITORY" > /dev/null 2>&1; then
+            gh release create ipo-atlas-prospective-v1 --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "IPO Atlas prospective study archive" --notes-file docs/prospective/RELEASE_NOTES.md
+          fi
+      - name: Publish immutable source or forecast asset
+        if: env.MODE != 'monitor'
+        env:
+          CAPTURE_PATH: ${{ steps.capture.outputs.publication_path }}
+          CENSUS_PATH: ${{ steps.capture.outputs.census_path }}
+        run: |
+          if [ "$MODE" = "collect" ]; then
+            gh release upload ipo-atlas-prospective-v1 "$CAPTURE_PATH" "$CENSUS_PATH" --repo "$GITHUB_REPOSITORY"
+          else
+            gh release upload ipo-atlas-prospective-v1 "work/prospective/forecast-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json" --repo "$GITHUB_REPOSITORY"
+          fi
+      - name: Verify the new forecast has a pre-listing server receipt
+        if: env.MODE == 'forecast'
+        run: |
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          import json
+          from ipo_platform.prospective import release_assets,admit,save,ROOT
+          name='forecast-'+os.environ['GITHUB_RUN_ID']+'-'+os.environ['GITHUB_RUN_ATTEMPT']+'.json'
+          asset=next(a for a in release_assets() if a['name']==name)
+          protocol=json.loads((ROOT/'docs/prospective/PROTOCOL.json').read_text())
+          save(Path('work/prospective/admission.json'),admit(asset['id'],protocol))
+          PY
+      - name: Reverify publications, preserve misses and resolve available outcomes
+        run: python -m ipo_platform.prospective monitor --output "work/prospective/monitor-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json"
+      - name: Preserve first observed official outcome archives
+        run: |
+          if compgen -G "work/prospective/outcomes/*.zip" > /dev/null; then
+            gh release upload ipo-atlas-prospective-v1 work/prospective/outcomes/*.zip --repo "$GITHUB_REPOSITORY"
+          fi
+      - name: Preserve monitoring report
+        run: gh release upload ipo-atlas-prospective-v1 "work/prospective/monitor-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.json" --repo "$GITHUB_REPOSITORY"
+      - name: Retain diagnostic evidence even on failure
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: prospective-diagnostics-${{ github.run_id }}-${{ github.run_attempt }}
+          path: work/prospective/
+          retention-days: 90
+          if-no-files-found: warn
+      - name: Report incomplete discovery as a failed run
+        if: env.MODE == 'collect' && steps.capture.outputs.capture_status != 'complete_capture'
+        run: exit 1

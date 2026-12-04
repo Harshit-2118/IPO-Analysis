@@ -1,4 +1,4 @@
-# IPO Atlas v2.1 — evidence and uncertainty release
+# IPO Atlas v2.2 — coverage and prospective-study release
 
 This release turns the existing research into a working, inspectable application. It is not completion of every research objective in the [PRD](PRD.md). The application contains real repository evidence, a saved research model and an operational local ledger. It adds chronologically calibrated research intervals; it does not invent prospective forecasts or certified source histories. [See the full uncertainty design and measured coverage](../uncertainty/README.md).
 
@@ -35,7 +35,7 @@ Open `http://127.0.0.1:8765`. The app can also be served by any static server fr
 
 ## Research boundaries
 
-The 747 legacy records and 88 primary-source-reviewed records remain separate. Four implausible legacy date rows are excluded from modeling. Original export provenance and full legacy subscription semantics remain unresolved. Historical archive Last-Modified metadata is not relabelled as contemporaneous observation.
+The 747 legacy records and 153 primary-source-reviewed records remain separate. Four implausible legacy date rows are excluded from modeling. Original export provenance and full legacy subscription semantics remain unresolved. Historical archive Last-Modified metadata is not relabelled as contemporaneous observation.
 
 The older artifact retains the legacy-trained conservative Huber blend as a **research-only** reference. The default CLI/API and scenario calculator now use a separate verified Ridge artifact with 2025 split calibration; it also remains research-only. It reproduces the 26 recorded estimates. The portable JSON includes preprocessing, missing-value indicators, scaling and coefficients. Python, HTTP and browser inference are checked for agreement. It cannot issue official forecasts. No unsafe executable model pickle is distributed.
 
@@ -84,3 +84,11 @@ Example JSON body: `{"features":{"Issue_Price":100,"Issue_Amount_Cr":500,"QIB_Su
 The build audits original evidence, checks portable-model parity, validates snapshots and writes deterministic exports. CI runs the original pipeline, chronological studies and v2 tests offline. Artifact hashes and training fingerprints remain visible.
 
 Before claiming a complete v2 research platform, expand and certify the eligible universe, reconcile or replace legacy feature definitions, collect a larger consistent cohort across years, calibrate uncertainty on a separate chronological cohort, obtain prospective evidence and record an externally timestamped model approval decision. Broader financial features are optional later work requiring publication-time evidence. The first release has an operational foundation for this work, not proof that these research gaps have disappeared.
+
+## V2.2 evidence and deployment
+
+The coverage expansion adds 65 reviewed 2026 records and a full decision register for 206 official issue-feed rows. Ninety-one of 110 classified, dated mainboard IPO entries are reviewed; all twelve months are represented. Nineteen source/price exclusions and five unresolved equity entries remain explicit. The frozen model and calibration are unchanged; combined retrospective MAE is 15.77 pp, with 86.8% coverage for the 90% nominal interval. [Full coverage report](../coverage/README.md).
+
+A registered prospective study starts 5 December 2026. It captures official sources, requires manual input review, independently verifies pre-listing GitHub publication and retains missing forecasts/outcomes. Its schedule activates on default-branch merge. [Operation guide](../prospective/README.md).
+
+Production hosting uses [Render Static Sites](RENDER.md). The local API remains optional. The original legacy provider and exact first publication remain unverified despite complete repository-file lineage and 62 primary-source comparisons.

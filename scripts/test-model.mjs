@@ -23,3 +23,17 @@ assert.throws(()=>predict(verified,{...calibrated[0].features,Total_Subscription
 assert.throws(()=>predict(verified,calibrated[0].features,0,.95));
 assert.ok(predict(verified,{...calibrated[0].features,Issue_Price:1e8},0).outside_source_range.includes('Issue_Price'));
 console.log(`Passed ${calibrated.length} calibrated point/bound parity cases at both nominal levels`);
+
+const platform=JSON.parse(fs.readFileSync(new URL('../web/data/platform.json',import.meta.url),'utf8'));
+const added=platform.verified_extension.filter(r=>r.partition==='coverage_audit');
+for(const row of added){
+  const result=predict(verified,row.features,0);
+  assert.ok(Math.abs(result.prediction_pp-row.calibrated_prediction.prediction_pp)<1e-8);
+  for(const band of row.calibrated_prediction.intervals){
+    const selected=predict(verified,row.features,0,band.level).interval;
+    assert.ok(Math.abs(selected.lower_pp-band.lower_pp)<1e-8);
+    assert.ok(Math.abs(selected.upper_pp-band.upper_pp)<1e-8);
+  }
+}
+assert.equal(added.length,65);
+console.log(`Passed ${added.length} additional coverage-cohort point/bound parity cases`);

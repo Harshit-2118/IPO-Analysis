@@ -34,7 +34,7 @@ def handler(web, model_path):
             try:
                 model = load_model(model_path)
                 if parsed.path == "/api/health":
-                    return self.reply(200, {"status": "ok", "version": "2.1.0", "model_version": model["version"], "model_status": model["status"]})
+                    return self.reply(200, {"status": "ok", "version": "2.2.0", "model_version": model["version"], "model_status": model["status"]})
                 data = json.loads((web / "data/platform.json").read_text(encoding="utf-8"))
                 if parsed.path == "/api/ipos":
                     query = parse_qs(parsed.query)

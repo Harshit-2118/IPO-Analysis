@@ -29,5 +29,5 @@ jobs:
       - run: python verify_2026_sources.py
       - run: python evaluate_2026.py
       - run: python -m ipo_platform.build
-      - run: python -m unittest test_platform test_uncertainty
+      - run: python -m unittest test_platform test_uncertainty test_prospective test_coverage
       - run: node scripts/test-model.mjs

@@ -1,0 +1,20 @@
+[
+  {
+    "url": "https://www.nseindia.in/api/public-past-issues?from_date=01-01-2026&to_date=04-12-2026",
+    "sha256": "94a9471298fc14105f1b0014be717e0570582fcdfee8eaf0733ace92ac33083a",
+    "observed_at": "2026-12-04T13:32:39.981630+00:00",
+    "scope": "query snapshot; retained response completeness beyond the response is not certified"
+  },
+  {
+    "url": "https://www.nseindia.in/api/public-issue-advertisement?from_date=01-01-2020&to_date=04-12-2026",
+    "sha256": "310ba1c29e190233accb7de4c2337e9108fbf1588d46fcc8f1860c9e1872411c",
+    "observed_at": "2026-12-04T13:38:08.278939+00:00",
+    "scope": "query snapshot; retained response completeness beyond the response is not certified"
+  },
+  {
+    "url": "https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv",
+    "sha256": "3dd29ba7fafb2d83fb4c3d72a99948ee403567a7acff64f232e3ede021e63cc2",
+    "observed_at": "2026-12-04T13:33:22.425759+00:00",
+    "scope": "query snapshot; retained response completeness beyond the response is not certified"
+  }
+]

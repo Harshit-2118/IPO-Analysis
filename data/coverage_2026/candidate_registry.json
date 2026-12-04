@@ -1,0 +1,928 @@
+[
+  {
+    "symbol": "FOODLINK",
+    "company": "Foodlink F&B Holdings (India) Limited",
+    "isin": "INE0PJD01021",
+    "listing_date": "2026-12-03",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0PJD01021_02DEC2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0PJD01021_01DEC2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0PJD01021_30NOV2026.pdf"
+    ]
+  },
+  {
+    "symbol": "CRYSTALCP",
+    "company": "Crystal Crop Protection Limited",
+    "isin": "INE101P01016",
+    "listing_date": "2026-11-26",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE101P01016_25NOV2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE101P01016_24NOV2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE101P01016_23NOV2026.pdf"
+    ]
+  },
+  {
+    "symbol": "BCSSL",
+    "company": "Bombay Coated and Special Steels Limited",
+    "isin": "INE0XFY01011",
+    "listing_date": "2026-11-05",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0XFY01011_04NOV2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0XFY01011_03NOV2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0XFY01011_02NOV2026.pdf"
+    ]
+  },
+  {
+    "symbol": "MKJEWELS",
+    "company": "M. K. Sons Fine Jewels Limited",
+    "isin": "INE2IXO01012",
+    "listing_date": "2026-11-04",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE2IXO01012_03NOV2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE2IXO01012_02NOV2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE2IXO01012_30OCT2026.pdf"
+    ]
+  },
+  {
+    "symbol": "BLSPOLY",
+    "company": "BLS Polymers Limited",
+    "isin": "INE0ZCQ01019",
+    "listing_date": "2026-11-03",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0ZCQ01019_02NOV2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0ZCQ01019_30OCT2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0ZCQ01019_29OCT2026.pdf"
+    ]
+  },
+  {
+    "symbol": "PARASHLTH",
+    "company": "Paras Healthcare Limited",
+    "isin": "INE661T01029",
+    "listing_date": "2026-10-28",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE661T01029_27OCT2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE661T01029_26OCT2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE661T01029_23OCT2026.pdf"
+    ]
+  },
+  {
+    "symbol": "JPL",
+    "company": "Jio Platforms Limited",
+    "isin": "INE0BJO01010",
+    "listing_date": "2026-10-28",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0BJO01010_27OCT2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0BJO01010_26OCT2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0BJO01010_23OCT2026.pdf"
+    ]
+  },
+  {
+    "symbol": "SMT",
+    "company": "Sahajanand Medical Technologies Limited",
+    "isin": "INE356Y01018",
+    "listing_date": "2026-10-23",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE356Y01018_22OCT2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE356Y01018_21OCT2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE356Y01018_20OCT2026.pdf"
+    ]
+  },
+  {
+    "symbol": "NITYAS",
+    "company": "Nityas Gems and Jewellery Limited",
+    "isin": "INE211501023",
+    "listing_date": "2026-10-08",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE211501023_07OCT2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE211501023_06OCT2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE211501023_05OCT2026.pdf"
+    ]
+  },
+  {
+    "symbol": "VNL",
+    "company": "Vishal Nirmiti Limited",
+    "isin": "INE1O5L01025",
+    "listing_date": "2026-10-08",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1O5L01025_07OCT2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1O5L01025_06OCT2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1O5L01025_05OCT2026.pdf"
+    ]
+  },
+  {
+    "symbol": "SHAHINVEST",
+    "company": "Shah Investor's Home Limited",
+    "isin": "INE029N01014",
+    "listing_date": "2026-10-06",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE029N01014_05OCT2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE029N01014_02OCT2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE029N01014_01OCT2026.pdf"
+    ]
+  },
+  {
+    "symbol": "SRIT",
+    "company": "Srit India Limited",
+    "isin": "INE307K01028",
+    "listing_date": "2026-10-06",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE307K01028_05OCT2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE307K01028_02OCT2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE307K01028_01OCT2026.pdf"
+    ]
+  },
+  {
+    "symbol": "ACEVECTOR",
+    "company": "AceVector Limited",
+    "isin": "INE580P01029",
+    "listing_date": "2026-10-05",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE580P01029_02OCT2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE580P01029_01OCT2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE580P01029_30SEP2026.pdf"
+    ]
+  },
+  {
+    "symbol": "GERMAN",
+    "company": "German Green Steel and Power Limited",
+    "isin": "INE0D4501011",
+    "listing_date": "2026-10-05",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0D4501011_02OCT2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0D4501011_01OCT2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0D4501011_30SEP2026.pdf"
+    ]
+  },
+  {
+    "symbol": "ORIENTCABL",
+    "company": "Orient Cables (India) Limited",
+    "isin": "INE0J1N01028",
+    "listing_date": "2026-10-05",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0J1N01028_02OCT2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0J1N01028_01OCT2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0J1N01028_30SEP2026.pdf"
+    ]
+  },
+  {
+    "symbol": "RUNWALENTR",
+    "company": "Runwal Enterprises Limited",
+    "isin": "INE804W01029",
+    "listing_date": "2026-10-05",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE804W01029_02OCT2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE804W01029_01OCT2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE804W01029_30SEP2026.pdf"
+    ]
+  },
+  {
+    "symbol": "AONESTEELS",
+    "company": "A-One Steels India Limited",
+    "isin": "INE0OTC01025",
+    "listing_date": "2026-10-01",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0OTC01025_30SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0OTC01025_29SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0OTC01025_28SEP2026.pdf"
+    ]
+  },
+  {
+    "symbol": "MONEYVIEW",
+    "company": "Moneyview Limited",
+    "isin": "INE0PTN01011",
+    "listing_date": "2026-10-01",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0PTN01011_30SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0PTN01011_29SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0PTN01011_28SEP2026.pdf"
+    ]
+  },
+  {
+    "symbol": "SWASTIKAIN",
+    "company": "Swastika Infra Limited",
+    "isin": "INE1QJA01015",
+    "listing_date": "2026-09-30",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1QJA01015_29SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1QJA01015_28SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1QJA01015_25SEP2026.pdf"
+    ]
+  },
+  {
+    "symbol": "ARMEE",
+    "company": "ArMee Infotech Limited",
+    "isin": "INE0TWE01016",
+    "listing_date": "2026-09-30",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0TWE01016_29SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0TWE01016_28SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0TWE01016_25SEP2026.pdf"
+    ]
+  },
+  {
+    "symbol": "ELEVATE",
+    "company": "Elevate Campuses Limited",
+    "isin": "INE147X01013",
+    "listing_date": "2026-09-30",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE147X01013_29SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE147X01013_28SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE147X01013_25SEP2026.pdf"
+    ]
+  },
+  {
+    "symbol": "ADROITIND",
+    "company": "Adroit Industries (India) Limited",
+    "isin": "INE505M01015",
+    "listing_date": "2026-09-30",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE505M01015_29SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE505M01015_28SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE505M01015_25SEP2026.pdf"
+    ]
+  },
+  {
+    "symbol": "VARMORA",
+    "company": "Varmora Granito Limited",
+    "isin": "INE0M5301040",
+    "listing_date": "2026-09-29",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0M5301040_28SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0M5301040_25SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0M5301040_24SEP2026.pdf"
+    ]
+  },
+  {
+    "symbol": "SONA",
+    "company": "Sonaselection India Limited",
+    "isin": "INE0LLZ01011",
+    "listing_date": "2026-09-24",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0LLZ01011_23SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0LLZ01011_22SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0LLZ01011_21SEP2026.pdf"
+    ]
+  },
+  {
+    "symbol": "HEROMOTORS",
+    "company": "Hero Motors Limited",
+    "isin": "INE012G01022",
+    "listing_date": "2026-09-23",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE012G01022_22SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE012G01022_21SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE012G01022_18SEP2026.pdf"
+    ]
+  },
+  {
+    "symbol": "JSIPL",
+    "company": "Jindal Supreme (India) Limited",
+    "isin": "INE1DLO01028",
+    "listing_date": "2026-09-23",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1DLO01028_22SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1DLO01028_21SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1DLO01028_18SEP2026.pdf"
+    ]
+  },
+  {
+    "symbol": "SSRETAIL",
+    "company": "SS Retail Limited",
+    "isin": "INE1EQW01028",
+    "listing_date": "2026-09-23",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1EQW01028_22SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1EQW01028_21SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1EQW01028_18SEP2026.pdf"
+    ]
+  },
+  {
+    "symbol": "MANIKA",
+    "company": "Manika Plastech Limited",
+    "isin": "INE0KWF01020",
+    "listing_date": "2026-09-21",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0KWF01020_18SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0KWF01020_17SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0KWF01020_16SEP2026.pdf"
+    ]
+  },
+  {
+    "symbol": "VEEGALAND",
+    "company": "Veegaland Developers Limited",
+    "isin": "INE1JTV01015",
+    "listing_date": "2026-09-18",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1JTV01015_17SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1JTV01015_16SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1JTV01015_15SEP2026.pdf"
+    ]
+  },
+  {
+    "symbol": "ARCIL",
+    "company": "Asset Reconstruction Company (India) Limited",
+    "isin": "INE148G01016",
+    "listing_date": "2026-09-17",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE148G01016_16SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE148G01016_15SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE148G01016_14SEP2026.pdf"
+    ]
+  },
+  {
+    "symbol": "STEAMHOUSE",
+    "company": "Steamhouse India Limited",
+    "isin": "INE0FRO01022",
+    "listing_date": "2026-09-17",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0FRO01022_16SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0FRO01022_15SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0FRO01022_14SEP2026.pdf"
+    ]
+  },
+  {
+    "symbol": "RENTOMOJO",
+    "company": "Rentomojo Limited",
+    "isin": "INE08T701025",
+    "listing_date": "2026-09-17",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE08T701025_16SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE08T701025_15SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE08T701025_14SEP2026.pdf"
+    ]
+  },
+  {
+    "symbol": "LCCPROJECT",
+    "company": "LCC Projects Limited",
+    "isin": "INE1FPN01026",
+    "listing_date": "2026-09-17",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1FPN01026_16SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1FPN01026_15SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1FPN01026_14SEP2026.pdf"
+    ]
+  },
+  {
+    "symbol": "MPIMANIPAL",
+    "company": "Manipal Payment and Identity Solutions Limited",
+    "isin": "INE241U01028",
+    "listing_date": "2026-09-17",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE241U01028_16SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE241U01028_15SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE241U01028_14SEP2026.pdf"
+    ]
+  },
+  {
+    "symbol": "KARAMTARA",
+    "company": "Karamtara Engineering Limited",
+    "isin": "INE590T01012",
+    "listing_date": "2026-09-17",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE590T01012_16SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE590T01012_15SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE590T01012_14SEP2026.pdf"
+    ]
+  },
+  {
+    "symbol": "PRASOLCHEM",
+    "company": "Prasol Chemicals Limited",
+    "isin": "INE455U01024",
+    "listing_date": "2026-09-16",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE455U01024_15SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE455U01024_14SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE455U01024_11SEP2026.pdf"
+    ]
+  },
+  {
+    "symbol": "GLASSWALL",
+    "company": "Glass Wall Systems (India) Limited",
+    "isin": "INE644Q01039",
+    "listing_date": "2026-09-16",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE644Q01039_15SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE644Q01039_14SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE644Q01039_11SEP2026.pdf"
+    ]
+  },
+  {
+    "symbol": "KANOHAR",
+    "company": "Kanohar Electricals Limited",
+    "isin": "INE877D01025",
+    "listing_date": "2026-09-16",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE877D01025_15SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE877D01025_14SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE877D01025_11SEP2026.pdf"
+    ]
+  },
+  {
+    "symbol": "PRANAV",
+    "company": "Pranav Constructions Limited",
+    "isin": "INE0H4201019",
+    "listing_date": "2026-09-15",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0H4201019_14SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0H4201019_11SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0H4201019_10SEP2026.pdf"
+    ]
+  },
+  {
+    "symbol": "DEEPA",
+    "company": "Deepa Jewellers Limited",
+    "isin": "INE1M2N01020",
+    "listing_date": "2026-09-08",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1M2N01020_07SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1M2N01020_04SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1M2N01020_03SEP2026.pdf"
+    ]
+  },
+  {
+    "symbol": "PERNIASPOP",
+    "company": "Purple Style Labs Limited",
+    "isin": "INE0I1B01016",
+    "listing_date": "2026-09-07",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0I1B01016_04SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0I1B01016_03SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0I1B01016_02SEP2026.pdf"
+    ]
+  },
+  {
+    "symbol": "ESDS",
+    "company": "ESDS Software Solution Limited",
+    "isin": "INE0DRI01029",
+    "listing_date": "2026-09-04",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0DRI01029_03SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0DRI01029_02SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0DRI01029_01SEP2026.pdf"
+    ]
+  },
+  {
+    "symbol": "PRIORITY",
+    "company": "Priority Jewels Limited",
+    "isin": "INE15EH01014",
+    "listing_date": "2026-09-04",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE15EH01014_03SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE15EH01014_02SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE15EH01014_01SEP2026.pdf"
+    ]
+  },
+  {
+    "symbol": "LUMINO",
+    "company": "Lumino Industries Limited",
+    "isin": "INE185Q01025",
+    "listing_date": "2026-09-03",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE185Q01025_02SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE185Q01025_01SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE185Q01025_31AUG2026.pdf"
+    ]
+  },
+  {
+    "symbol": "ANNU",
+    "company": "Annu Projects Limited",
+    "isin": "INE103001017",
+    "listing_date": "2026-09-02",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE103001017_01SEP2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE103001017_31AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE103001017_28AUG2026.pdf"
+    ]
+  },
+  {
+    "symbol": "HTEL",
+    "company": "Hy-Tech Engineers Limited",
+    "isin": "INE0LEG01024",
+    "listing_date": "2026-09-01",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0LEG01024_31AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0LEG01024_28AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0LEG01024_27AUG2026.pdf"
+    ]
+  },
+  {
+    "symbol": "SKYWAYS",
+    "company": "Skyways Air Services Limited",
+    "isin": "INE0PX301025",
+    "listing_date": "2026-09-01",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0PX301025_31AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0PX301025_28AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0PX301025_27AUG2026.pdf"
+    ]
+  },
+  {
+    "symbol": "SYMBIOTEC",
+    "company": "Symbiotec Pharmalab Limited",
+    "isin": "INE899I01028",
+    "listing_date": "2026-09-01",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE899I01028_31AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE899I01028_28AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE899I01028_27AUG2026.pdf"
+    ]
+  },
+  {
+    "symbol": "AUGMONT",
+    "company": "Augmont Enterprises Limited",
+    "isin": "INE16W401027",
+    "listing_date": "2026-08-31",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE16W401027_28AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE16W401027_27AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE16W401027_26AUG2026.pdf"
+    ]
+  },
+  {
+    "symbol": "TEMPSENS",
+    "company": "Tempsens Instruments (India) Limited",
+    "isin": "INE1KZI01025",
+    "listing_date": "2026-08-28",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1KZI01025_27AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1KZI01025_26AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1KZI01025_25AUG2026.pdf"
+    ]
+  },
+  {
+    "symbol": "GAJA",
+    "company": "Gaja Alternative Asset Management Limited",
+    "isin": "INE18UN01038",
+    "listing_date": "2026-08-26",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE18UN01038_25AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE18UN01038_24AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE18UN01038_21AUG2026.pdf"
+    ]
+  },
+  {
+    "symbol": "SUNSHINE",
+    "company": "Sunshine Pictures Limited",
+    "isin": "INE1B3O01011",
+    "listing_date": "2026-08-25",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1B3O01011_24AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1B3O01011_21AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1B3O01011_20AUG2026.pdf"
+    ]
+  },
+  {
+    "symbol": "SHANKESH",
+    "company": "Shankesh Jewellers Limited",
+    "isin": "INE1WFC01025",
+    "listing_date": "2026-08-25",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1WFC01025_24AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1WFC01025_21AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1WFC01025_20AUG2026.pdf"
+    ]
+  },
+  {
+    "symbol": "HORIZONIND",
+    "company": "Horizon Industrial Parks Limited",
+    "isin": "INE685T01010",
+    "listing_date": "2026-08-24",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE685T01010_21AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE685T01010_20AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE685T01010_19AUG2026.pdf"
+    ]
+  },
+  {
+    "symbol": "LALITHAA",
+    "company": "Lalithaa Jewellery Mart Limited",
+    "isin": "INE0K9O01026",
+    "listing_date": "2026-08-24",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0K9O01026_21AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0K9O01026_20AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0K9O01026_19AUG2026.pdf"
+    ]
+  },
+  {
+    "symbol": "SHIPROCKET",
+    "company": "Shiprocket Limited",
+    "isin": "INE0FOO01011",
+    "listing_date": "2026-08-19",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0FOO01011_18AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0FOO01011_17AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0FOO01011_14AUG2026.pdf"
+    ]
+  },
+  {
+    "symbol": "BLEL",
+    "company": "Behari Lal Engineering Limited",
+    "isin": "INE1EEM01017",
+    "listing_date": "2026-08-19",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1EEM01017_18AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1EEM01017_17AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1EEM01017_14AUG2026.pdf"
+    ]
+  },
+  {
+    "symbol": "MILKYMIST",
+    "company": "Milky Mist Dairy Food Limited",
+    "isin": "INE00IT01020",
+    "listing_date": "2026-08-18",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE00IT01020_17AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE00IT01020_14AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE00IT01020_13AUG2026.pdf"
+    ]
+  },
+  {
+    "symbol": "DHOOTTRANS",
+    "company": "Dhoot Transmission Limited",
+    "isin": "INE01NH01023",
+    "listing_date": "2026-08-17",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE01NH01023_14AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE01NH01023_13AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE01NH01023_12AUG2026.pdf"
+    ]
+  },
+  {
+    "symbol": "MOLBIO",
+    "company": "Molbio Diagnostics Limited",
+    "isin": "INE869T01028",
+    "listing_date": "2026-08-17",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE869T01028_14AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE869T01028_13AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE869T01028_12AUG2026.pdf"
+    ]
+  },
+  {
+    "symbol": "TECHNOCRAF",
+    "company": "Technocraft Ventures Limited",
+    "isin": "INE1D0W01018",
+    "listing_date": "2026-08-14",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1D0W01018_13AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1D0W01018_12AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1D0W01018_11AUG2026.pdf"
+    ]
+  },
+  {
+    "symbol": "ARDEE",
+    "company": "Ardee Industries Limited",
+    "isin": "INE0XNF01022",
+    "listing_date": "2026-08-12",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0XNF01022_11AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0XNF01022_10AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0XNF01022_07AUG2026.pdf"
+    ]
+  },
+  {
+    "symbol": "MVELECTRO",
+    "company": "MV Electrosystems Limited",
+    "isin": "INE0OWZ01020",
+    "listing_date": "2026-08-06",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0OWZ01020_05AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0OWZ01020_04AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0OWZ01020_03AUG2026.pdf"
+    ]
+  },
+  {
+    "symbol": "JNPR",
+    "company": "Juniper Green Energy Limited",
+    "isin": "INE05C901015",
+    "listing_date": "2026-08-06",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE05C901015_05AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE05C901015_04AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE05C901015_03AUG2026.pdf"
+    ]
+  },
+  {
+    "symbol": "MANIPALHOS",
+    "company": "Manipal Health Enterprises Limited",
+    "isin": "INE459N01021",
+    "listing_date": "2026-08-05",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE459N01021_04AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE459N01021_03AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE459N01021_31JUL2026.pdf"
+    ]
+  },
+  {
+    "symbol": "INDOMIM",
+    "company": "INDO-MIM Limited",
+    "isin": "INE084101034",
+    "listing_date": "2026-07-30",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE084101034_29JUL2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE084101034_28JUL2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE084101034_27JUL2026.pdf"
+    ]
+  },
+  {
+    "symbol": "LCL",
+    "company": "Lohia Corp Limited",
+    "isin": "INE0QJW01029",
+    "listing_date": "2026-07-30",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0QJW01029_29JUL2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0QJW01029_28JUL2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0QJW01029_27JUL2026.pdf"
+    ]
+  },
+  {
+    "symbol": "XTRANET",
+    "company": "Xtranet Technologies Limited",
+    "isin": "INE0NG701011",
+    "listing_date": "2026-07-30",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0NG701011_29JUL2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0NG701011_28JUL2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0NG701011_27JUL2026.pdf"
+    ]
+  },
+  {
+    "symbol": "CMLL",
+    "company": "Caliber Mining and Logistics Limited",
+    "isin": "INE11XY01018",
+    "listing_date": "2026-07-24",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE11XY01018_23JUL2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE11XY01018_22JUL2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE11XY01018_21JUL2026.pdf"
+    ]
+  },
+  {
+    "symbol": "SBIFUNDS",
+    "company": "SBI Funds Management Limited",
+    "isin": "INE640G01020",
+    "listing_date": "2026-07-21",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE640G01020_20JUL2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE640G01020_17JUL2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE640G01020_16JUL2026.pdf"
+    ]
+  },
+  {
+    "symbol": "ALPINETEX",
+    "company": "Alpine Texworld Limited",
+    "isin": "INE1JCQ01037",
+    "listing_date": "2026-07-21",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1JCQ01037_20JUL2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1JCQ01037_17JUL2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1JCQ01037_16JUL2026.pdf"
+    ]
+  },
+  {
+    "symbol": "LASERPOWER",
+    "company": "Laser Power & Infra Limited",
+    "isin": "INE17IR01028",
+    "listing_date": "2026-07-16",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE17IR01028_15JUL2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE17IR01028_14JUL2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE17IR01028_13JUL2026.pdf"
+    ]
+  },
+  {
+    "symbol": "KUSUMGAR",
+    "company": "Kusumgar Limited",
+    "isin": "INE0ISX01025",
+    "listing_date": "2026-07-15",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0ISX01025_14JUL2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0ISX01025_13JUL2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0ISX01025_10JUL2026.pdf"
+    ]
+  },
+  {
+    "symbol": "KNACK",
+    "company": "Knack Packaging Limited",
+    "isin": "INE17QZ01016",
+    "listing_date": "2026-07-08",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE17QZ01016_07JUL2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE17QZ01016_06JUL2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE17QZ01016_03JUL2026.pdf"
+    ]
+  },
+  {
+    "symbol": "AASTHA",
+    "company": "Aastha Spintex Limited",
+    "isin": "INE2FMX01012",
+    "listing_date": "2026-07-06",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE2FMX01012_03JUL2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE2FMX01012_02JUL2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE2FMX01012_01JUL2026.pdf"
+    ]
+  },
+  {
+    "symbol": "CSM",
+    "company": "CSM Technologies Limited",
+    "isin": "INE0ZK601013",
+    "listing_date": "2026-07-02",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0ZK601013_01JUL2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0ZK601013_30JUN2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0ZK601013_29JUN2026.pdf"
+    ]
+  },
+  {
+    "symbol": "RAMBHAJO",
+    "company": "Advit Jewels Limited",
+    "isin": "INE1SJO01012",
+    "listing_date": "2026-07-01",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1SJO01012_30JUN2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1SJO01012_29JUN2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1SJO01012_26JUN2026.pdf"
+    ]
+  },
+  {
+    "symbol": "CORDELIA",
+    "company": "Waterways Leisure Tourism Limited",
+    "isin": "INE0LZF01039",
+    "listing_date": "2026-07-01",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0LZF01039_30JUN2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0LZF01039_29JUN2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0LZF01039_26JUN2026.pdf"
+    ]
+  },
+  {
+    "symbol": "TURTLEMINT",
+    "company": "Turtlemint Fintech Solutions Limited",
+    "isin": "INE0OC301013",
+    "listing_date": "2026-06-29",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0OC301013_26JUN2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0OC301013_25JUN2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0OC301013_24JUN2026.pdf"
+    ]
+  },
+  {
+    "symbol": "HEXAGON",
+    "company": "Hexagon Nutrition Limited",
+    "isin": "INE0JUI01012",
+    "listing_date": "2026-06-12",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0JUI01012_11JUN2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0JUI01012_10JUN2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE0JUI01012_09JUN2026.pdf"
+    ]
+  },
+  {
+    "symbol": "CMRGREEN",
+    "company": "CMR Green Technologies Limited",
+    "isin": "INE00WV01027",
+    "listing_date": "2026-06-10",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE00WV01027_09JUN2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE00WV01027_08JUN2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE00WV01027_05JUN2026.pdf"
+    ]
+  },
+  {
+    "symbol": "PNGSREVA",
+    "company": "PNGS Reva Diamond Jewellery Limited",
+    "isin": "INE1RDG01013",
+    "listing_date": "2026-03-04",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1RDG01013_03MAR2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1RDG01013_02MAR2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE1RDG01013_27FEB2026.pdf"
+    ]
+  },
+  {
+    "symbol": "SRTL",
+    "company": "Shree Ram Twistex Limited",
+    "isin": "INE19GK01015",
+    "listing_date": "2026-03-02",
+    "urls": [
+      "https://nsearchives.nseindia.com/corporate/ADV_INE19GK01015_27FEB2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE19GK01015_26FEB2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE19GK01015_25FEB2026.pdf"
+    ]
+  },
+  {
+    "symbol": "LEAPIND",
+    "register_symbol": "LEAP",
+    "company": "LEAP India Limited",
+    "isin": "INE00GO01025",
+    "listing_date": "2026-08-14",
+    "urls": [
+      "https://nsearchives.nseindia.in/corporate/IPO_13082026191639_BOA.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE00GO01025_13AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE00GO01025_12AUG2026.pdf",
+      "https://nsearchives.nseindia.com/corporate/ADV_INE00GO01025_11AUG2026.pdf"
+    ]
+  }
+]
