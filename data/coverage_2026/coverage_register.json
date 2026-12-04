@@ -179,7 +179,7 @@
     "isin": "INE0ZCQ01019",
     "identity_method": "exact symbol/name/date",
     "classification": "NSE Main Board IPO",
-    "status": "excluded_source_or_reconciliation"
+    "status": "reviewed_coverage_extension"
   },
   {
     "register_row": 14,
@@ -218,7 +218,7 @@
     "isin": "INE661T01029",
     "identity_method": "exact symbol/name/date",
     "classification": "NSE Main Board IPO",
-    "status": "excluded_source_or_reconciliation"
+    "status": "reviewed_coverage_extension"
   },
   {
     "register_row": 17,
@@ -738,7 +738,7 @@
     "isin": "INE012G01022",
     "identity_method": "exact symbol/name/date",
     "classification": "NSE Main Board IPO",
-    "status": "excluded_source_or_reconciliation"
+    "status": "reviewed_coverage_extension"
   },
   {
     "register_row": 57,
@@ -1050,7 +1050,7 @@
     "isin": "INE185Q01025",
     "identity_method": "exact symbol/name/date",
     "classification": "NSE Main Board IPO",
-    "status": "excluded_source_or_reconciliation"
+    "status": "reviewed_coverage_extension"
   },
   {
     "register_row": 81,
@@ -1336,7 +1336,7 @@
     "isin": "INE01NH01023",
     "identity_method": "exact symbol/name/date",
     "classification": "NSE Main Board IPO",
-    "status": "excluded_source_or_reconciliation"
+    "status": "reviewed_coverage_extension"
   },
   {
     "register_row": 103,
@@ -1427,7 +1427,7 @@
     "isin": "INE0OWZ01020",
     "identity_method": "exact symbol/name/date",
     "classification": "NSE Main Board IPO",
-    "status": "excluded_source_or_reconciliation"
+    "status": "reviewed_coverage_extension"
   },
   {
     "register_row": 110,
@@ -1557,7 +1557,7 @@
     "isin": "INE11XY01018",
     "identity_method": "exact symbol/name/date",
     "classification": "NSE Main Board IPO",
-    "status": "excluded_source_or_reconciliation"
+    "status": "reviewed_coverage_extension"
   },
   {
     "register_row": 120,

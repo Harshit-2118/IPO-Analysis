@@ -68,7 +68,7 @@ def evaluate_coverage():
     new,manifest,census=load_coverage()
     old=validate_outcomes(pd.read_csv(EVIDENCE/'features.csv'),pd.read_csv(EVIDENCE/'outcomes.csv'),json.loads((EVIDENCE/'price_sources.json').read_text(encoding='utf-8')))
     model=load_model(ROOT/'platform_data/verified_model.json')
-    cohorts=[('new_coverage_65',new),('combined_reviewed_91',pd.concat([old,new],ignore_index=True))]
+    cohorts=[(f'new_coverage_{len(new)}',new),(f'combined_reviewed_{len(old)+len(new)}',pd.concat([old,new],ignore_index=True))]
     results=[];predictions=[]
     for name,frame in cohorts:
         estimates=[predict(model,{key:r[key] for key in FEATURES},0,asof=r['prediction_asof_utc']) for r in frame.to_dict('records')]

@@ -1,0 +1,7 @@
+# Hash-bound canonical evidence and independently downloaded reports retain bytes.
+# Git checkout must not translate these files to CRLF on Windows.
+data/coverage_2026/** -text
+data/evaluation_2026/** -text
+data/verified_extension/** -text
+data/prospective/** -text
+platform_data/verified_model.json -text

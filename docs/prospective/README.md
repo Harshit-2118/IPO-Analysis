@@ -81,3 +81,15 @@ Report MAE, RMSE, direction accuracy, paired MAE improvements against the frozen
 The existing SQLite ledger remains available for local append-only review/forecast operations. This study adds a separately verifiable publication layer; it does not relabel historical reconstructed estimates as prospective forecasts.
 
 Builds retain the exact registered model artifact and its SHA-256 hash. A fresh fit checks reproducibility within an absolute numerical tolerance of 1e-8; it never replaces the artifact. Publication admission allows the same tiny tolerance for recomputed numeric predictions across platforms, while artifact hashes, source bytes, identities and publication deadlines remain exact.
+
+## Operating source access
+
+The startup runs archive incomplete captures when Python urllib requests time out. The collector supports `IPO_SOURCE_TRANSPORT=powershell`, using the standard PowerShell/.NET HTTP client available on hosted runners. The same HTTPS official-host allowlist, response-size limit, JSON/PDF/ZIP checks, hashes and review gates apply. Redirects are rejected by this transport. Both official public website hosts are tried explicitly, with attempts and actual successful URLs retained. No proxy rotation, credentials or model changes are involved. A transport test passing locally does not certify cloud access; consult the latest archived capture status.
+
+Operational requests start source collection only. The study window starts at **05 December 2026 00:00 UTC (05:30 IST)**; captures before then are startup evidence. A forecast still requires final reviewed inputs and a later, valid pre-listing server publication inside the registered window. Current/upcoming feeds can change; prior observations and failed captures stay archived.
+
+## Verified startup
+
+[Study run #3](https://github.com/Harshit-2118/IPO-Analysis/actions/runs/47412727696) completed successfully and published 207 issue observations, including eight corroborated in-scope candidates awaiting final facts or listing dates. It published zero forecasts and resolved zero outcomes. Runs #1 and #2 preserve the preceding network outages; the third monitoring report retains those failures instead of erasing them.
+
+The [permanent release archive](https://github.com/Harshit-2118/IPO-Analysis/releases/tag/ipo-atlas-prospective-v1) holds the raw capture ZIP, census and monitoring report. `data/prospective/publications.json` records GitHub asset IDs, creation timestamps and digests. The downloaded ZIP, its census and all four archived feed hashes were independently verified. The app's latest status is derived from these hash-bound reports, with tests rejecting changed reports or performance claimed without outcomes. A complete capture means all configured requests succeeded, not complete Indian IPO population coverage. This first run is startup evidence before the protocol's UTC forecast-window start, not a prospective accuracy result.

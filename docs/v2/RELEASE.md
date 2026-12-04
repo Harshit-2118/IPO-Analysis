@@ -92,3 +92,8 @@ The coverage expansion adds 65 reviewed 2026 records and a full decision registe
 A registered prospective study starts 5 December 2026. It captures official sources, requires manual input review, independently verifies pre-listing GitHub publication and retains missing forecasts/outcomes. Its schedule activates on default-branch merge. [Operation guide](../prospective/README.md).
 
 Production hosting uses [Render Static Sites](RENDER.md). The local API remains optional. The original legacy provider and exact first publication remain unverified despite complete repository-file lineage and 62 primary-source comparisons.
+
+
+## V2.3 — recovery and prospective operations
+
+Recover seven exclusions through reviewed source parsing fixes, bringing primary-source coverage to 160 records overall and 98/110 scoped 2026 IPOs. Keep the prior exclusion reasons and new source/page/price proof in `docs/coverage/recovery.json`. Update totals and measured interval coverage from generated evidence. Model and calibration remain frozen. Prospective startup creates permanent source/monitor archives, retains outages and uses an explicitly recorded standard HTTP transport; final facts and admitted forecasts are still required before prospective performance exists.

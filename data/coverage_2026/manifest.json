@@ -1,8 +1,8 @@
 {
   "review_status": "reviewed",
-  "new_accepted": 65,
+  "new_accepted": 72,
   "source_candidates": 84,
-  "new_excluded": 19,
+  "new_excluded": 12,
   "scope": "official NSE public-past-issues closing-date query snapshot, reconciled to Main Board IPO advertisements and exact company/listing-date identity; not all Indian IPOs",
   "source_rows": 206,
   "frozen_test_n": 26,
@@ -11,16 +11,16 @@
   "sha256": {
     "candidate_registry.json": "b1a861abd4fd38a3de0654c332b3bce4752c3601dab6f4cd7794ad050a54d194",
     "classification_evidence.json": "7a4e5513246e8417b02814d9c5083f1c9d9c00c4b5d66572b0acea9f722be299",
-    "coverage_register.json": "dd561c1569da8013de6b44d986a66510d60fc153976c7acaa415d39fbc1c2e9d",
-    "exclusions.csv": "941848839b835f3e8fe3644495d4b582e19c2d1dfaf20705cc97082438a59095",
-    "features.csv": "9b669a620ee69a63e5e45d74fc705d908c36a6f7c90460f83bb1dff511ef16de",
+    "coverage_register.json": "f01a531b770731a21ac492346eeeba78fd0a6622892dbe9d3c7aff8f87be8ce1",
+    "exclusions.csv": "83eac6380ca9df71886ee451fe719173a3f98f40ead8c6e5ff91c276eccf4735",
+    "features.csv": "0aa8cd7b80918de14297ddfa0f90bdf3e8e33ac8dc4593006a5060a3ac6a55d9",
     "identity_snapshot.csv": "63c7568fd0e81a7f546967669c81423903791daca7db3b0f0636b843d7274e8f",
-    "outcomes.csv": "1514dfcdabb01dc4a9355c9b34ebbf123b366d44a41f9522d34d3362b7ea4041",
-    "price_sources.json": "77afdfd4e1892090382378ed2d196dc77d0f171c9e7029999b0a023bcd9cdea6",
-    "publication_metadata.json": "c0d8f2049c86ff64b9b6ccaea8b309fd57d480758de7693b5619fc9d0b220252",
+    "outcomes.csv": "2ee962ebb4eaf1dd9d95c78d55f22662c95849616707e51b56f09ac9fd50664c",
+    "price_sources.json": "55e2c214234905191d53e92deae7786d87b715c50e8875a3255523807b62d43c",
+    "publication_metadata.json": "caa62e91852700f2ca33ef7e4143999d0ba743b4fb9f3fa521440c1c7938e027",
     "register.json": "2174508884f41a958217575ae8ed80f4b37563206c234cc0933907bc46beccee",
     "register_sources.json": "61c8090eb4f37423bcb3993b431e613d52cc6171b8440943824558e8e50006af",
-    "subscription_counts.csv": "3ac8e5119ef2028eb1d978a88531df1b1d636abcc66b1c3a41a69bdd090c219e"
+    "subscription_counts.csv": "9ad292737faa0998f5c04e0f2282fdd6fce28ceb76e03469c14eee8844ba0c1a"
   },
   "reviewed_source_hashes": [
     "00509f088779ab84c8b5d563f26dc188845058d310b84b7c32742bf6c33acb84",
@@ -58,6 +58,7 @@
     "5fa6a01bba5ea1083d9bc860a6e68e3c30569c06d6af188e10321076b5a076f2",
     "6669209a58a46ab8fa8fa204ec5c1b537a4700366bac9089ddb64c564ad47e3f",
     "6f6e7fd834582d35c475380c60ebc19e6c081547fe0cb30e20b6b0272c286a7f",
+    "72fb7146ea768e2dd0afbf0cf5f3c9786b17c053ddb4626c34a318e3ce150d1d",
     "73234eb3c7c8112a18cb78e9ff971f9d65896ce2bc99133450957b021bb6bcce",
     "7b9c5588ccca86fafeced4e7f0a4f2dce470536ba5669205162d27b760138897",
     "7c58e7ac21bac10f2b6703858385b345c767fb700c3210f594a9be2b51ef5f99",
@@ -73,6 +74,7 @@
     "a71ee35858d6c6d5b2e6831f925c0ff8bd399aa664b99964ea578214ed867991",
     "ab11b984cedb4e1428b4f70c9b695e5af4c95d757671b8508b3fe2aad0dc7593",
     "ad376ef59255a904036b892e7bc5d349eb7ba76326149ab628e4add987ffbb43",
+    "af8a74d0e97e3c533ec19b52761faa529c1e8412c96d79466b04c59e310a499c",
     "b3a4e282f2d40abca5a2651b28d9192dabd8d3cd6b47da19a2d54f167f79c4d7",
     "b71a5303ffacef90c34458f6f129369dfcb6a5b099fe99c4ad97fd88ce0dff79",
     "b74c54d5650cbf693a4c2c4083ab07e7116526f20b8caafe37b66134fb4f51c2",
@@ -80,14 +82,19 @@
     "b9050801294ad0cb75fd294d34a6968ed6eb4b23895fe393313b2b1d70a8820c",
     "bf19a7bb7b9fd069235919fde6babb4ef96bc77f7228a50a3ed736fc174c13bd",
     "c2c36de45a6759ec8035ba8f881eaf2f0472125b261b8c51d0567b63f451f9af",
+    "c4869c0a6b937eb3313337fa2c5d06aedffc21249bed6eeda034d64da060c706",
+    "c6ccf8b6443a79466a7b3f527371550e5f64a2dfac711b39fda195a8ff84f6df",
     "caa2fdd738e9071a8a04fe9413a6f253936783399ba8ca55be669c7a8fae75d0",
+    "cb1cf2ed7d7e5ec807ac600c86dc428656b7065c6d5e7bef06d5f8aaa35f5091",
     "d37dbefabf9b82ee17e607fb494b564ab3328f82bc0b0a2d9d4610eed002bb50",
     "d7117fd7f38dfdd8e0edfb93f28e0e8f1bd69ab81734edaca574be0cd9283fdd",
     "ea3bb2685c7774d38b7962cb8a8e63b858c01ae6177e2e132b04e7ba29203989",
     "ea9a6bb0ddf3bff978c0456dd8b376a597f50dbbdeca5ffdbd73abe8cca9d173",
+    "ee6b1145dff8c8daae6e79ba55ef1cd294ba0ae0758de8c4ba3b9856d1327ccd",
     "efc67da6da33a860461e247789fc70a80da4127d71678f85a587362b7fac19e6",
     "f33d7636f08eab5563c5f9b23114d1239a3bc731c316aec9dd2c26ccb1bec40a",
-    "f4eeb6468ef7cb0cef56c7b3939eba5bb5a0e79be01dfe928862560a84c822c1"
+    "f4eeb6468ef7cb0cef56c7b3939eba5bb5a0e79be01dfe928862560a84c822c1",
+    "fd203976fc410fa2a3387b02d209119e95ab7f75ab31a9ceb8e5bdb4d60581dd"
   ],
   "review_method": "Rendered subscription tables for all 65 accepted PDFs reviewed in 17 contact sheets; primary count/ratio reconciliation and official prices audited; four QIB-labelled anchor rows corrected against printed labels"
 }

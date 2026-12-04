@@ -226,4 +226,39 @@ class ProspectiveTests(unittest.TestCase):
             self.assertEqual(second['outcome_sources'][0]['archive_asset_id'],2)
 
 
+class StudySnapshotTests(unittest.TestCase):
+    def test_published_startup_snapshot_has_candidates_but_no_invented_results(self):
+        from ipo_platform.study_snapshot import load_study_snapshot
+        status,capture,pub=load_study_snapshot()
+        self.assertEqual(status['current_observed_candidates'],207)
+        self.assertEqual(status['eligible_observed_candidates'],8)
+        self.assertEqual(status['archived_incomplete_capture_count'],2)
+        self.assertEqual(status['forecast_count'],0)
+        self.assertIsNone(status['mae_pp'])
+
+    def test_changed_published_report_is_rejected(self):
+        from ipo_platform.study_snapshot import load_study_snapshot
+        import shutil
+        with tempfile.TemporaryDirectory() as directory:
+            folder=Path(directory)
+            for name in ['publications.json','latest_capture.json','latest_monitor.json']:
+                shutil.copyfile(ROOT/'data/prospective'/name,folder/name)
+            with (folder/'latest_monitor.json').open('a') as stream:stream.write(' ')
+            with self.assertRaisesRegex(ValueError,'snapshot changed'):load_study_snapshot(folder)
+
+    def test_zero_outcome_performance_is_rejected_even_with_a_new_digest(self):
+        from ipo_platform.study_snapshot import load_study_snapshot
+        import shutil
+        with tempfile.TemporaryDirectory() as directory:
+            folder=Path(directory)
+            for name in ['publications.json','latest_capture.json','latest_monitor.json']:
+                shutil.copyfile(ROOT/'data/prospective'/name,folder/name)
+            path=folder/'latest_monitor.json';report=json.loads(path.read_text(encoding='utf-8'));report['mae_pp']=0
+            path.write_text(json.dumps(report),encoding='utf-8')
+            p=folder/'publications.json';publication=json.loads(p.read_text(encoding='utf-8'))
+            publication['files']['latest_monitor.json']['digest']='sha256:'+hashlib.sha256(path.read_bytes()).hexdigest()
+            p.write_text(json.dumps(publication),encoding='utf-8')
+            with self.assertRaisesRegex(ValueError,'without resolved outcomes'):load_study_snapshot(folder)
+
+
 if __name__=='__main__':unittest.main()

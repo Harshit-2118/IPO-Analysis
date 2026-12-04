@@ -1,0 +1,213 @@
+{
+  "status": "retrospective_source_recovery_not_prospective",
+  "model_or_calibration_changed": false,
+  "recovered_n": 7,
+  "records": [
+    {
+      "symbol": "PARASHLTH",
+      "isin": "INE661T01029",
+      "previous_decision": "excluded_source_or_reconciliation",
+      "previous_reason": "Opening date missing or ambiguous across source notices",
+      "new_decision": "reviewed_coverage_extension",
+      "resolution": "Printed day-month-year opening date recognized and cross-checked with official register",
+      "source_url": "https://nsearchives.nseindia.in/corporate/IPO_27102026180507_BOAAd.pdf",
+      "source_sha256": "cb1cf2ed7d7e5ec807ac600c86dc428656b7065c6d5e7bef06d5f8aaa35f5091",
+      "subscription_page": 2,
+      "pricing_page": 1,
+      "amount_page": 1,
+      "source_bytes_unchanged": true,
+      "rendered_table_review": "Codex visual inspection of all category and grand-total rows",
+      "reviewed_at": "2026-12-04T19:40:49.986820+00:00",
+      "official_price_sha256": "4e93e09854c535af09dcf656677f7e960dddbe55c38d379b02c98ff2e88edccf"
+    },
+    {
+      "symbol": "HEROMOTORS",
+      "isin": "INE012G01022",
+      "previous_decision": "excluded_source_or_reconciliation",
+      "previous_reason": "Opening date missing or ambiguous across source notices",
+      "new_decision": "reviewed_coverage_extension",
+      "resolution": "Printed day-month-year opening date recognized and cross-checked with official register",
+      "source_url": "https://nsearchives.nseindia.in/corporate/IPO_22092026190727_BOA.pdf",
+      "source_sha256": "c4869c0a6b937eb3313337fa2c5d06aedffc21249bed6eeda034d64da060c706",
+      "subscription_page": 2,
+      "pricing_page": 1,
+      "amount_page": 1,
+      "source_bytes_unchanged": true,
+      "rendered_table_review": "Codex visual inspection of all category and grand-total rows",
+      "reviewed_at": "2026-12-04T19:40:50.026216+00:00",
+      "official_price_sha256": "364b21265ccf12193f8a304f6f4e68b3cae6e61013fb12a798063229d2753d0a"
+    },
+    {
+      "symbol": "LUMINO",
+      "isin": "INE185Q01025",
+      "previous_decision": "excluded_source_or_reconciliation",
+      "previous_reason": "Opening date missing or ambiguous across source notices",
+      "new_decision": "reviewed_coverage_extension",
+      "resolution": "Printed day-month-year opening date recognized and cross-checked with official register",
+      "source_url": "https://nsearchives.nseindia.in/corporate/IPO_02092026180309_BOA.pdf",
+      "source_sha256": "fd203976fc410fa2a3387b02d209119e95ab7f75ab31a9ceb8e5bdb4d60581dd",
+      "subscription_page": 2,
+      "pricing_page": 1,
+      "amount_page": 1,
+      "source_bytes_unchanged": true,
+      "rendered_table_review": "Codex visual inspection of all category and grand-total rows",
+      "reviewed_at": "2026-12-04T19:40:50.061919+00:00",
+      "official_price_sha256": "813814c6590ca97e34e4bd547e6e544cfa425a991c5f62fb862945f1efb26bd7"
+    },
+    {
+      "symbol": "DHOOTTRANS",
+      "isin": "INE01NH01023",
+      "previous_decision": "excluded_source_or_reconciliation",
+      "previous_reason": "Opening date missing or ambiguous across source notices",
+      "new_decision": "reviewed_coverage_extension",
+      "resolution": "Printed day-month-year opening date recognized and cross-checked with official register",
+      "source_url": "https://nsearchives.nseindia.in/corporate/IPO_14082026184810_BOA.pdf",
+      "source_sha256": "af8a74d0e97e3c533ec19b52761faa529c1e8412c96d79466b04c59e310a499c",
+      "subscription_page": 2,
+      "pricing_page": 1,
+      "amount_page": 1,
+      "source_bytes_unchanged": true,
+      "rendered_table_review": "Codex visual inspection of all category and grand-total rows",
+      "reviewed_at": "2026-12-04T19:40:50.096225+00:00",
+      "official_price_sha256": "17e5c41a74a03f52e25218494330748d5bfc7678078d44d9d9bcf18d8272dd56"
+    },
+    {
+      "symbol": "MVELECTRO",
+      "isin": "INE0OWZ01020",
+      "previous_decision": "excluded_source_or_reconciliation",
+      "previous_reason": "Initial-offer description unavailable",
+      "new_decision": "reviewed_coverage_extension",
+      "resolution": "Initial public ISSUE spelling recognized",
+      "source_url": "https://nsearchives.nseindia.in/corporate/IPO_05082026162344_BOA.pdf",
+      "source_sha256": "c6ccf8b6443a79466a7b3f527371550e5f64a2dfac711b39fda195a8ff84f6df",
+      "subscription_page": 2,
+      "pricing_page": 1,
+      "amount_page": 1,
+      "source_bytes_unchanged": true,
+      "rendered_table_review": "Codex visual inspection of all category and grand-total rows",
+      "reviewed_at": "2026-12-04T19:40:50.129554+00:00",
+      "official_price_sha256": "e023dccea5a78af3e2bdb992534eaae15b9b085812e199145f297673bdac254e"
+    },
+    {
+      "symbol": "BLSPOLY",
+      "isin": "INE0ZCQ01019",
+      "previous_decision": "excluded_source_or_reconciliation",
+      "previous_reason": "Expected one identifiable primary subscription summary; found 3",
+      "new_decision": "reviewed_coverage_extension",
+      "resolution": "One complete reconciling gross-bid table distinguished from enclosing PDF layout tables",
+      "source_url": "https://nsearchives.nseindia.in/corporate/IPO_02112026171955_BasisofAllotmentAd.pdf",
+      "source_sha256": "ee6b1145dff8c8daae6e79ba55ef1cd294ba0ae0758de8c4ba3b9856d1327ccd",
+      "subscription_page": 1,
+      "pricing_page": 1,
+      "amount_page": 1,
+      "source_bytes_unchanged": true,
+      "rendered_table_review": "Codex visual inspection of all category and grand-total rows",
+      "reviewed_at": "2026-12-04T19:40:50.165190+00:00",
+      "official_price_sha256": "ab9edd9caa3f2b51f1e15d783e5a1092eac6029928ee03cbdd17844a25e8141d"
+    },
+    {
+      "symbol": "CMLL",
+      "isin": "INE11XY01018",
+      "previous_decision": "excluded_source_or_reconciliation",
+      "previous_reason": "Expected one identifiable primary subscription summary; found 2",
+      "new_decision": "reviewed_coverage_extension",
+      "resolution": "One complete reconciling gross-bid table distinguished from enclosing PDF layout tables",
+      "source_url": "https://nsearchives.nseindia.in/corporate/IPO_23072026180334_BasisofallotmentAdCaliberIPO.pdf",
+      "source_sha256": "72fb7146ea768e2dd0afbf0cf5f3c9786b17c053ddb4626c34a318e3ce150d1d",
+      "subscription_page": 2,
+      "pricing_page": 1,
+      "amount_page": 1,
+      "source_bytes_unchanged": true,
+      "rendered_table_review": "Codex visual inspection of all category and grand-total rows",
+      "reviewed_at": "2026-12-04T19:40:50.204744+00:00",
+      "official_price_sha256": "885df092735bcffd03abaf20d27ec0823d570dc0cbe53e0853d82e85a9beae64"
+    }
+  ],
+  "remaining_exclusions": [
+    {
+      "symbol": "BCSSL",
+      "company": "Bombay Coated and Special Steels Limited",
+      "isin": "INE0XFY01011",
+      "listing_date": "2026-11-05",
+      "reason": "Official company identity is absent from source document"
+    },
+    {
+      "symbol": "SHAHINVEST",
+      "company": "Shah Investor's Home Limited",
+      "isin": "INE029N01014",
+      "listing_date": "2026-10-06",
+      "reason": "Expected one identifiable primary subscription summary; found 0"
+    },
+    {
+      "symbol": "ACEVECTOR",
+      "company": "AceVector Limited",
+      "isin": "INE580P01029",
+      "listing_date": "2026-10-05",
+      "reason": "Final offer price unavailable"
+    },
+    {
+      "symbol": "GERMAN",
+      "company": "German Green Steel and Power Limited",
+      "isin": "INE0D4501011",
+      "listing_date": "2026-10-05",
+      "reason": "Separate anchor component could not be reconciled"
+    },
+    {
+      "symbol": "SONA",
+      "company": "Sonaselection India Limited",
+      "isin": "INE0LLZ01011",
+      "listing_date": "2026-09-24",
+      "reason": "Printed subscription ratio contradicts primary counts"
+    },
+    {
+      "symbol": "HTEL",
+      "company": "Hy-Tech Engineers Limited",
+      "isin": "INE0LEG01024",
+      "listing_date": "2026-09-01",
+      "reason": "Unexpected EOF"
+    },
+    {
+      "symbol": "BLEL",
+      "company": "Behari Lal Engineering Limited",
+      "isin": "INE1EEM01017",
+      "listing_date": "2026-08-19",
+      "reason": "Official company identity is absent from source document"
+    },
+    {
+      "symbol": "XTRANET",
+      "company": "Xtranet Technologies Limited",
+      "isin": "INE0NG701011",
+      "listing_date": "2026-07-30",
+      "reason": "Separate anchor component could not be reconciled"
+    },
+    {
+      "symbol": "AASTHA",
+      "company": "Aastha Spintex Limited",
+      "isin": "INE2FMX01012",
+      "listing_date": "2026-07-06",
+      "reason": "Initial-offer description unavailable"
+    },
+    {
+      "symbol": "CORDELIA",
+      "company": "Waterways Leisure Tourism Limited",
+      "isin": "INE0LZF01039",
+      "listing_date": "2026-07-01",
+      "reason": "Missing or ambiguous official price: CORDELIA"
+    },
+    {
+      "symbol": "PNGSREVA",
+      "company": "PNGS Reva Diamond Jewellery Limited",
+      "isin": "INE1RDG01013",
+      "listing_date": "2026-03-04",
+      "reason": "Official company identity is absent from source document"
+    },
+    {
+      "symbol": "SRTL",
+      "company": "Shree Ram Twistex Limited",
+      "isin": "INE19GK01015",
+      "listing_date": "2026-03-02",
+      "reason": "Printed subscription ratio contradicts primary counts"
+    }
+  ],
+  "original_provider_status": "still_unverified; no original downloader evidence recovered"
+}

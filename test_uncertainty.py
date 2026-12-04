@@ -125,7 +125,7 @@ class VerifiedModelTests(unittest.TestCase):
             result=json.loads(response.read());self.assertEqual(result['interval']['level'],.8)
             self.assertAlmostEqual(result['prediction_pp'],self.cases[0]['expected'],places=8)
             connection.request('GET','/api/ipos?cohort=verified');response=connection.getresponse()
-            self.assertEqual(json.loads(response.read())['count'],153)
+            self.assertEqual(json.loads(response.read())['count'],160)
             connection.close()
         finally:server.shutdown();server.server_close();thread.join()
 

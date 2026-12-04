@@ -1,0 +1,4529 @@
+{
+  "kind": "source_capture",
+  "observed_at": "2026-12-04T19:52:47.991659+00:00",
+  "repository": "Harshit-2118/IPO-Analysis",
+  "transport": "powershell",
+  "run_id": "47412727696",
+  "commit": "fb0c95bdf2b1721fa20af82cc1edf998696dde67",
+  "sources": [
+    {
+      "name": "current",
+      "url": "https://www.nseindia.in/api/ipo-current-issue",
+      "file": "feeds/current.json",
+      "sha256": "82824cc356b0b67084e17934211a3d2c1060b45f7db49c6b3d3d95b0c78ce1e6",
+      "observed_at": "2026-12-04T19:52:39.945949+00:00",
+      "attempts": [
+        {
+          "url": "https://www.nseindia.com/api/ipo-current-issue",
+          "status": "failed",
+          "error": "PowerShell official fetch failed: \u001b[31;1mInvoke-WebRequest: \u001b[0m/home/runner/work/IPO-Analysis/IPO-Analysis/scripts/fetch-official.ps1:11\u001b[0m\n\u001b[31;1m\u001b[0m\u001b[36;1mLine |\u001b[0m\n\u001b[31;1m\u001b[0m\u001b[36;1m\u001b[36;1m  11 | \u001b[0m $response=\u001b[36;1mInvoke-WebRequest -Uri $uri -OutFile $Output -PassThru -Tim\u001b[0m \u2026\u001b[0m\n\u001b[31;1m\u001b[0m\u001b[36;1m\u001b[36;1m\u001b[0m\u001b[36;1m\u001b[0m\u001b[36;1m     | \u001b[31;1m           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\u001b[0m\n\u001b[31;1m\u001b[0m\u001b[36;1m\u001b[36;1m\u001b[0m\u001b[36;1m\u001b[0m\u001b[36;1m\u001b[31;1m\u001b[31;1m\u001b[36;1m     | \u001b[31;1mResponse status code does not indicate success: 301 (Moved Permanently).\u001b[0m"
+        },
+        {
+          "url": "https://www.nseindia.in/api/ipo-current-issue",
+          "status": "downloaded"
+        }
+      ]
+    },
+    {
+      "name": "upcoming",
+      "url": "https://www.nseindia.in/api/all-upcoming-issues?category=ipo",
+      "file": "feeds/upcoming.json",
+      "sha256": "e5c5ebddd0a9ec9a9bb6517e5b7026d72eaccf9d64ce57d89cb1d7c38f385fec",
+      "observed_at": "2026-12-04T19:52:41.697891+00:00",
+      "attempts": [
+        {
+          "url": "https://www.nseindia.com/api/all-upcoming-issues?category=ipo",
+          "status": "failed",
+          "error": "PowerShell official fetch failed: \u001b[31;1mInvoke-WebRequest: \u001b[0m/home/runner/work/IPO-Analysis/IPO-Analysis/scripts/fetch-official.ps1:11\u001b[0m\n\u001b[31;1m\u001b[0m\u001b[36;1mLine |\u001b[0m\n\u001b[31;1m\u001b[0m\u001b[36;1m\u001b[36;1m  11 | \u001b[0m $response=\u001b[36;1mInvoke-WebRequest -Uri $uri -OutFile $Output -PassThru -Tim\u001b[0m \u2026\u001b[0m\n\u001b[31;1m\u001b[0m\u001b[36;1m\u001b[36;1m\u001b[0m\u001b[36;1m\u001b[0m\u001b[36;1m     | \u001b[31;1m           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\u001b[0m\n\u001b[31;1m\u001b[0m\u001b[36;1m\u001b[36;1m\u001b[0m\u001b[36;1m\u001b[0m\u001b[36;1m\u001b[31;1m\u001b[31;1m\u001b[36;1m     | \u001b[31;1mResponse status code does not indicate success: 301 (Moved Permanently).\u001b[0m"
+        },
+        {
+          "url": "https://www.nseindia.in/api/all-upcoming-issues?category=ipo",
+          "status": "downloaded"
+        }
+      ]
+    },
+    {
+      "name": "past",
+      "url": "https://www.nseindia.in/api/public-past-issues?from_date=01-01-2026&to_date=04-12-2026",
+      "file": "feeds/past.json",
+      "sha256": "522e58f939bc4fcb6362407b46bceae67be78bc1ac61e7909c1c0a2ad53389cb",
+      "observed_at": "2026-12-04T19:52:43.434917+00:00",
+      "attempts": [
+        {
+          "url": "https://www.nseindia.com/api/public-past-issues?from_date=01-01-2026&to_date=04-12-2026",
+          "status": "failed",
+          "error": "PowerShell official fetch failed: \u001b[31;1mInvoke-WebRequest: \u001b[0m/home/runner/work/IPO-Analysis/IPO-Analysis/scripts/fetch-official.ps1:11\u001b[0m\n\u001b[31;1m\u001b[0m\u001b[36;1mLine |\u001b[0m\n\u001b[31;1m\u001b[0m\u001b[36;1m\u001b[36;1m  11 | \u001b[0m $response=\u001b[36;1mInvoke-WebRequest -Uri $uri -OutFile $Output -PassThru -Tim\u001b[0m \u2026\u001b[0m\n\u001b[31;1m\u001b[0m\u001b[36;1m\u001b[36;1m\u001b[0m\u001b[36;1m\u001b[0m\u001b[36;1m     | \u001b[31;1m           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\u001b[0m\n\u001b[31;1m\u001b[0m\u001b[36;1m\u001b[36;1m\u001b[0m\u001b[36;1m\u001b[0m\u001b[36;1m\u001b[31;1m\u001b[31;1m\u001b[36;1m     | \u001b[31;1mResponse status code does not indicate success: 301 (Moved Permanently).\u001b[0m"
+        },
+        {
+          "url": "https://www.nseindia.in/api/public-past-issues?from_date=01-01-2026&to_date=04-12-2026",
+          "status": "downloaded"
+        }
+      ]
+    },
+    {
+      "name": "advertisements",
+      "url": "https://www.nseindia.in/api/public-issue-advertisement?from_date=01-01-2020&to_date=04-12-2026",
+      "file": "feeds/advertisements.json",
+      "sha256": "56ffcb0e68d60aba297f98cfe56cfe6a26af3a357f2f7d1f3d5d376f222441f7",
+      "observed_at": "2026-12-04T19:52:47.492852+00:00",
+      "attempts": [
+        {
+          "url": "https://www.nseindia.com/api/public-issue-advertisement?from_date=01-01-2020&to_date=04-12-2026",
+          "status": "failed",
+          "error": "PowerShell official fetch failed: \u001b[31;1mInvoke-WebRequest: \u001b[0m/home/runner/work/IPO-Analysis/IPO-Analysis/scripts/fetch-official.ps1:11\u001b[0m\n\u001b[31;1m\u001b[0m\u001b[36;1mLine |\u001b[0m\n\u001b[31;1m\u001b[0m\u001b[36;1m\u001b[36;1m  11 | \u001b[0m $response=\u001b[36;1mInvoke-WebRequest -Uri $uri -OutFile $Output -PassThru -Tim\u001b[0m \u2026\u001b[0m\n\u001b[31;1m\u001b[0m\u001b[36;1m\u001b[36;1m\u001b[0m\u001b[36;1m\u001b[0m\u001b[36;1m     | \u001b[31;1m           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\u001b[0m\n\u001b[31;1m\u001b[0m\u001b[36;1m\u001b[36;1m\u001b[0m\u001b[36;1m\u001b[0m\u001b[36;1m\u001b[31;1m\u001b[31;1m\u001b[36;1m     | \u001b[31;1mResponse status code does not indicate success: 301 (Moved Permanently).\u001b[0m"
+        },
+        {
+          "url": "https://www.nseindia.in/api/public-issue-advertisement?from_date=01-01-2020&to_date=04-12-2026",
+          "status": "downloaded"
+        }
+      ]
+    }
+  ],
+  "captures": [],
+  "errors": [],
+  "manual_review_granted": false,
+  "candidates": [
+    {
+      "candidate_key": "AASTHA:2026-06-29",
+      "observations": [
+        {
+          "symbol": "AASTHA",
+          "company": "Aastha Spintex Limited",
+          "opening_date": "2026-06-29",
+          "closing_date": "2026-07-01",
+          "listing_date": "2026-07-06",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "AASTHA",
+      "company": "Aastha Spintex Limited",
+      "opening_date": "2026-06-29",
+      "listing_date": "2026-07-06",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "ABH:2026-08-24",
+      "observations": [
+        {
+          "symbol": "ABH",
+          "company": "ABH Healthcare Limited",
+          "opening_date": "2026-08-24",
+          "closing_date": "2026-08-27",
+          "listing_date": "2026-09-01",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "ABH",
+      "company": "ABH Healthcare Limited",
+      "opening_date": "2026-08-24",
+      "listing_date": "2026-09-01",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "ACETEC:2026-02-27",
+      "observations": [
+        {
+          "symbol": "ACETEC",
+          "company": "Acetech E-Commerce Limited",
+          "opening_date": "2026-02-27",
+          "closing_date": "2026-03-04",
+          "listing_date": "2026-03-09",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "ACETEC",
+      "company": "Acetech E-Commerce Limited",
+      "opening_date": "2026-02-27",
+      "listing_date": "2026-03-09",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "ACEVECTOR:2026-09-25",
+      "observations": [
+        {
+          "symbol": "ACEVECTOR",
+          "company": "AceVector Limited",
+          "opening_date": "2026-09-25",
+          "closing_date": "2026-09-29",
+          "listing_date": "2026-10-05",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "ACEVECTOR",
+      "company": "AceVector Limited",
+      "opening_date": "2026-09-25",
+      "listing_date": "2026-10-05",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "ADANIENPP1:2026-01-06",
+      "observations": [
+        {
+          "symbol": "ADANIENPP1",
+          "company": "Adani Enterprises Limited",
+          "opening_date": "2026-01-06",
+          "closing_date": "2026-01-08",
+          "listing_date": "2026-02-10",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "ADANIENPP1",
+      "company": "Adani Enterprises Limited",
+      "opening_date": "2026-01-06",
+      "listing_date": "2026-02-10",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "ADISOFT:2026-04-23",
+      "observations": [
+        {
+          "symbol": "ADISOFT",
+          "company": "Adisoft Technologies Limited",
+          "opening_date": "2026-04-23",
+          "closing_date": "2026-04-27",
+          "listing_date": "2026-04-30",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "ADISOFT",
+      "company": "Adisoft Technologies Limited",
+      "opening_date": "2026-04-23",
+      "listing_date": "2026-04-30",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "ADROITIND:2026-09-23",
+      "observations": [
+        {
+          "symbol": "ADROITIND",
+          "company": "Adroit Industries (India) Limited",
+          "opening_date": "2026-09-23",
+          "closing_date": "2026-09-25",
+          "listing_date": "2026-09-30",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "ADROITIND",
+      "company": "Adroit Industries (India) Limited",
+      "opening_date": "2026-09-23",
+      "listing_date": "2026-09-30",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "AIRPRO:2026-11-27",
+      "observations": [
+        {
+          "symbol": "AIRPRO",
+          "company": "Airpro Technology India Limited",
+          "opening_date": "2026-11-27",
+          "closing_date": "2026-12-01",
+          "listing_date": "2026-12-04",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "AIRPRO",
+      "company": "Airpro Technology India Limited",
+      "opening_date": "2026-11-27",
+      "listing_date": "2026-12-04",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "AJPACK:2026-12-01",
+      "observations": [
+        {
+          "symbol": "AJPACK",
+          "company": "A J Packaging Limited",
+          "opening_date": "2026-12-01",
+          "closing_date": "2026-12-03",
+          "listing_date": null,
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "AJPACK",
+      "company": "A J Packaging Limited",
+      "opening_date": "2026-12-01",
+      "listing_date": null,
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "ALPINETEX:2026-07-14",
+      "observations": [
+        {
+          "symbol": "ALPINETEX",
+          "company": "Alpine Texworld Limited",
+          "opening_date": "2026-07-14",
+          "closing_date": "2026-07-16",
+          "listing_date": "2026-07-21",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "ALPINETEX",
+      "company": "Alpine Texworld Limited",
+      "opening_date": "2026-07-14",
+      "listing_date": "2026-07-21",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "AMAGI:2026-01-13",
+      "observations": [
+        {
+          "symbol": "AMAGI",
+          "company": "Amagi Media Labs Limited",
+          "opening_date": "2026-01-13",
+          "closing_date": "2026-01-16",
+          "listing_date": "2026-01-21",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "AMAGI",
+      "company": "Amagi Media Labs Limited",
+      "opening_date": "2026-01-13",
+      "listing_date": "2026-01-21",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "AMBAAUTO:2026-04-27",
+      "observations": [
+        {
+          "symbol": "AMBAAUTO",
+          "company": "Amba Auto Sales and Services Limited",
+          "opening_date": "2026-04-27",
+          "closing_date": "2026-04-29",
+          "listing_date": "2026-05-05",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "AMBAAUTO",
+      "company": "Amba Auto Sales and Services Limited",
+      "opening_date": "2026-04-27",
+      "listing_date": "2026-05-05",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "AMIRCHAND:2026-03-24",
+      "observations": [
+        {
+          "symbol": "AMIRCHAND",
+          "company": "Amir Chand Jagdish Kumar (Exports) Limited",
+          "opening_date": "2026-03-24",
+          "closing_date": "2026-03-27",
+          "listing_date": "2026-04-02",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "AMIRCHAND",
+      "company": "Amir Chand Jagdish Kumar (Exports) Limited",
+      "opening_date": "2026-03-24",
+      "listing_date": "2026-04-02",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "ANAWIL:2026-08-03",
+      "observations": [
+        {
+          "symbol": "ANAWIL",
+          "company": "Anawil Wire and Engineering Limited",
+          "opening_date": "2026-08-03",
+          "closing_date": "2026-08-05",
+          "listing_date": "2026-08-10",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "ANAWIL",
+      "company": "Anawil Wire and Engineering Limited",
+      "opening_date": "2026-08-03",
+      "listing_date": "2026-08-10",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "ANNU:2026-08-25",
+      "observations": [
+        {
+          "symbol": "ANNU",
+          "company": "Annu Projects Limited",
+          "opening_date": "2026-08-25",
+          "closing_date": "2026-08-28",
+          "listing_date": "2026-09-02",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "ANNU",
+      "company": "Annu Projects Limited",
+      "opening_date": "2026-08-25",
+      "listing_date": "2026-09-02",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "AONESTEELS:2026-09-24",
+      "observations": [
+        {
+          "symbol": "AONESTEELS",
+          "company": "A-One Steels India Limited",
+          "opening_date": "2026-09-24",
+          "closing_date": "2026-09-28",
+          "listing_date": "2026-10-01",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "AONESTEELS",
+      "company": "A-One Steels India Limited",
+      "opening_date": "2026-09-24",
+      "listing_date": "2026-10-01",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "APSISAERO:2026-03-11",
+      "observations": [
+        {
+          "symbol": "APSISAERO",
+          "company": "Apsis Aerocom Limited",
+          "opening_date": "2026-03-11",
+          "closing_date": "2026-03-13",
+          "listing_date": "2026-03-18",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "APSISAERO",
+      "company": "Apsis Aerocom Limited",
+      "opening_date": "2026-03-11",
+      "listing_date": "2026-03-18",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "ARCIL:2026-09-09",
+      "observations": [
+        {
+          "symbol": "ARCIL",
+          "company": "Asset Reconstruction Company (India) Limited",
+          "opening_date": "2026-09-09",
+          "closing_date": "2026-09-11",
+          "listing_date": "2026-09-17",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "ARCIL",
+      "company": "Asset Reconstruction Company (India) Limited",
+      "opening_date": "2026-09-09",
+      "listing_date": "2026-09-17",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "ARDEE:2026-08-05",
+      "observations": [
+        {
+          "symbol": "ARDEE",
+          "company": "Ardee Industries Limited",
+          "opening_date": "2026-08-05",
+          "closing_date": "2026-08-07",
+          "listing_date": "2026-08-12",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "ARDEE",
+      "company": "Ardee Industries Limited",
+      "opening_date": "2026-08-05",
+      "listing_date": "2026-08-12",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "ARMEE:2026-09-23",
+      "observations": [
+        {
+          "symbol": "ARMEE",
+          "company": "ArMee Infotech Limited",
+          "opening_date": "2026-09-23",
+          "closing_date": "2026-09-25",
+          "listing_date": "2026-09-30",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "ARMEE",
+      "company": "ArMee Infotech Limited",
+      "opening_date": "2026-09-23",
+      "listing_date": "2026-09-30",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "ARMOUR:2026-01-14",
+      "observations": [
+        {
+          "symbol": "ARMOUR",
+          "company": "Armour Security (India). Ltd",
+          "opening_date": "2026-01-14",
+          "closing_date": "2026-01-19",
+          "listing_date": "2026-01-22",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "ARMOUR",
+      "company": "Armour Security (India). Ltd",
+      "opening_date": "2026-01-14",
+      "listing_date": "2026-01-22",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "ASHUTOSH:2026-08-31",
+      "observations": [
+        {
+          "symbol": "ASHUTOSH",
+          "company": "Ashutosh Fibre Limited",
+          "opening_date": "2026-08-31",
+          "closing_date": "2026-09-02",
+          "listing_date": "2026-09-07",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "ASHUTOSH",
+      "company": "Ashutosh Fibre Limited",
+      "opening_date": "2026-08-31",
+      "listing_date": "2026-09-07",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "AUGMONT:2026-08-21",
+      "observations": [
+        {
+          "symbol": "AUGMONT",
+          "company": "Augmont Enterprises Limited",
+          "opening_date": "2026-08-21",
+          "closing_date": "2026-08-25",
+          "listing_date": "2026-08-31",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "AUGMONT",
+      "company": "Augmont Enterprises Limited",
+      "opening_date": "2026-08-21",
+      "listing_date": "2026-08-31",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "AVANA:2026-01-12",
+      "observations": [
+        {
+          "symbol": "AVANA",
+          "company": "Avana Electrosystems Limited",
+          "opening_date": "2026-01-12",
+          "closing_date": "2026-01-14",
+          "listing_date": "2026-01-20",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "AVANA",
+      "company": "Avana Electrosystems Limited",
+      "opening_date": "2026-01-12",
+      "listing_date": "2026-01-20",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "AVIENCE:2026-06-18",
+      "observations": [
+        {
+          "symbol": "AVIENCE",
+          "company": "Avience Biomedicals Limited",
+          "opening_date": "2026-06-18",
+          "closing_date": "2026-06-22",
+          "listing_date": "2026-06-25",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "AVIENCE",
+      "company": "Avience Biomedicals Limited",
+      "opening_date": "2026-06-18",
+      "listing_date": "2026-06-25",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "AXIOMGAS:2026-09-18",
+      "observations": [
+        {
+          "symbol": "AXIOMGAS",
+          "company": "Axiom Gas Engineering Limited",
+          "opening_date": "2026-09-18",
+          "closing_date": "2026-09-22",
+          "listing_date": "2026-09-25",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "AXIOMGAS",
+      "company": "Axiom Gas Engineering Limited",
+      "opening_date": "2026-09-18",
+      "listing_date": "2026-09-25",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "AYE:2026-02-09",
+      "observations": [
+        {
+          "symbol": "AYE",
+          "company": "Aye Finance Limited",
+          "opening_date": "2026-02-09",
+          "closing_date": "2026-02-11",
+          "listing_date": "2026-02-16",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "AYE",
+      "company": "Aye Finance Limited",
+      "opening_date": "2026-02-09",
+      "listing_date": "2026-02-16",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "BAGMANE:2026-05-05",
+      "observations": [
+        {
+          "symbol": "BAGMANE",
+          "company": "Bagmane Prime Office REIT",
+          "opening_date": "2026-05-05",
+          "closing_date": "2026-05-07",
+          "listing_date": "2026-05-14",
+          "security_type": "REIT",
+          "source_feed": "past"
+        },
+        {
+          "symbol": "BAGMANE",
+          "company": "Bagmane Prime Office REIT",
+          "opening_date": "2026-05-05",
+          "closing_date": "2026-05-07",
+          "listing_date": "2026-05-14",
+          "security_type": "REIT",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "BAGMANE",
+      "company": "Bagmane Prime Office REIT",
+      "opening_date": "2026-05-05",
+      "listing_date": "2026-05-14",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "BCSSL:2026-10-29",
+      "observations": [
+        {
+          "symbol": "BCSSL",
+          "company": "Bombay Coated and Special Steels Limited",
+          "opening_date": "2026-10-29",
+          "closing_date": "2026-11-02",
+          "listing_date": "2026-11-05",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "BCSSL",
+      "company": "Bombay Coated and Special Steels Limited",
+      "opening_date": "2026-10-29",
+      "listing_date": "2026-11-05",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "BHARATCOAL:2026-01-09",
+      "observations": [
+        {
+          "symbol": "BHARATCOAL",
+          "company": "Bharat Coking Coal Limited",
+          "opening_date": "2026-01-09",
+          "closing_date": "2026-01-13",
+          "listing_date": "2026-01-19",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "BHARATCOAL",
+      "company": "Bharat Coking Coal Limited",
+      "opening_date": "2026-01-09",
+      "listing_date": "2026-01-19",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "BIOPOL:2026-02-06",
+      "observations": [
+        {
+          "symbol": "BIOPOL",
+          "company": "Biopol Chemicals Limited",
+          "opening_date": "2026-02-06",
+          "closing_date": "2026-02-10",
+          "listing_date": "2026-02-13",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "BIOPOL",
+      "company": "Biopol Chemicals Limited",
+      "opening_date": "2026-02-06",
+      "listing_date": "2026-02-13",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "BLEL:2026-08-12",
+      "observations": [
+        {
+          "symbol": "BLEL",
+          "company": "Behari Lal Engineering Limited",
+          "opening_date": "2026-08-12",
+          "closing_date": "2026-08-14",
+          "listing_date": "2026-08-19",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "BLEL",
+      "company": "Behari Lal Engineering Limited",
+      "opening_date": "2026-08-12",
+      "listing_date": "2026-08-19",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "BLSPOLY:2026-10-27",
+      "observations": [
+        {
+          "symbol": "BLSPOLY",
+          "company": "BLS Polymers Limited",
+          "opening_date": "2026-10-27",
+          "closing_date": "2026-10-29",
+          "listing_date": "2026-11-03",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "BLSPOLY",
+      "company": "BLS Polymers Limited",
+      "opening_date": "2026-10-27",
+      "listing_date": "2026-11-03",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "BMISL:2026-09-25",
+      "observations": [
+        {
+          "symbol": "BMISL",
+          "company": "Bench Mark Infotech Services Limited",
+          "opening_date": "2026-09-25",
+          "closing_date": "2026-09-29",
+          "listing_date": "2026-10-05",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "BMISL",
+      "company": "Bench Mark Infotech Services Limited",
+      "opening_date": "2026-09-25",
+      "listing_date": "2026-10-05",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "BMLL:2026-05-21",
+      "observations": [
+        {
+          "symbol": "BMLL",
+          "company": "Bio Medica Laboratories Limited",
+          "opening_date": "2026-05-21",
+          "closing_date": "2026-05-25",
+          "listing_date": "2026-05-29",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "BMLL",
+      "company": "Bio Medica Laboratories Limited",
+      "opening_date": "2026-05-21",
+      "listing_date": "2026-05-29",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "BONFIG:2026-10-15",
+      "observations": [
+        {
+          "symbol": "BONFIG",
+          "company": "Bonfiglioli Transmissions Limited",
+          "opening_date": "2026-10-15",
+          "closing_date": "2026-10-19",
+          "listing_date": "2026-10-23",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "BONFIG",
+      "company": "Bonfiglioli Transmissions Limited",
+      "opening_date": "2026-10-15",
+      "listing_date": "2026-10-23",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "BRANDMAN:2026-02-04",
+      "observations": [
+        {
+          "symbol": "BRANDMAN",
+          "company": "Brandman Retail Limited",
+          "opening_date": "2026-02-04",
+          "closing_date": "2026-02-06",
+          "listing_date": "2026-02-11",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "BRANDMAN",
+      "company": "Brandman Retail Limited",
+      "opening_date": "2026-02-04",
+      "listing_date": "2026-02-11",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "CITIUSINVT:2026-04-17",
+      "observations": [
+        {
+          "symbol": "CITIUSINVT",
+          "company": "Citius Transnet Investment Trust",
+          "opening_date": "2026-04-17",
+          "closing_date": "2026-04-21",
+          "listing_date": "2026-04-29",
+          "security_type": "InvIT",
+          "source_feed": "past"
+        },
+        {
+          "symbol": "CITIUSINVT",
+          "company": "Citius Transnet Investment Trust",
+          "opening_date": "2026-04-17",
+          "closing_date": "2026-04-21",
+          "listing_date": "2026-04-29",
+          "security_type": "InvIT",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "CITIUSINVT",
+      "company": "Citius Transnet Investment Trust",
+      "opening_date": "2026-04-17",
+      "listing_date": "2026-04-29",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "CKKRETAIL:2026-01-30",
+      "observations": [
+        {
+          "symbol": "CKKRETAIL",
+          "company": "C K K Retail Mart Limited",
+          "opening_date": "2026-01-30",
+          "closing_date": "2026-02-03",
+          "listing_date": "2026-02-06",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "CKKRETAIL",
+      "company": "C K K Retail Mart Limited",
+      "opening_date": "2026-01-30",
+      "listing_date": "2026-02-06",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "CLAYCRAFT:2026-06-17",
+      "observations": [
+        {
+          "symbol": "CLAYCRAFT",
+          "company": "Clay Craft India Limited",
+          "opening_date": "2026-06-17",
+          "closing_date": "2026-06-19",
+          "listing_date": "2026-06-24",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "CLAYCRAFT",
+      "company": "Clay Craft India Limited",
+      "opening_date": "2026-06-17",
+      "listing_date": "2026-06-24",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "CLEANMAX:2026-02-23",
+      "observations": [
+        {
+          "symbol": "CLEANMAX",
+          "company": "Clean Max Enviro Energy Solutions Limited",
+          "opening_date": "2026-02-23",
+          "closing_date": "2026-02-25",
+          "listing_date": "2026-03-02",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "CLEANMAX",
+      "company": "Clean Max Enviro Energy Solutions Limited",
+      "opening_date": "2026-02-23",
+      "listing_date": "2026-03-02",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "CMLL:2026-07-17",
+      "observations": [
+        {
+          "symbol": "CMLL",
+          "company": "Caliber Mining and Logistics Limited",
+          "opening_date": "2026-07-17",
+          "closing_date": "2026-07-21",
+          "listing_date": "2026-07-24",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "CMLL",
+      "company": "Caliber Mining and Logistics Limited",
+      "opening_date": "2026-07-17",
+      "listing_date": "2026-07-24",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "CMPDI:2026-03-20",
+      "observations": [
+        {
+          "symbol": "CMPDI",
+          "company": "Central Mine Planning & Design Institute Limited",
+          "opening_date": "2026-03-20",
+          "closing_date": "2026-03-24",
+          "listing_date": "2026-03-30",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "CMPDI",
+      "company": "Central Mine Planning & Design Institute Limited",
+      "opening_date": "2026-03-20",
+      "listing_date": "2026-03-30",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "CMRGREEN:2026-06-03",
+      "observations": [
+        {
+          "symbol": "CMRGREEN",
+          "company": "CMR Green Technologies Limited",
+          "opening_date": "2026-06-03",
+          "closing_date": "2026-06-05",
+          "listing_date": "2026-06-10",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "CMRGREEN",
+      "company": "CMR Green Technologies Limited",
+      "opening_date": "2026-06-03",
+      "listing_date": "2026-06-10",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "CORDELIA:2026-06-23",
+      "observations": [
+        {
+          "symbol": "CORDELIA",
+          "company": "Waterways Leisure Tourism Limited",
+          "opening_date": "2026-06-23",
+          "closing_date": "2026-06-25",
+          "listing_date": "2026-07-01",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "CORDELIA",
+      "company": "Waterways Leisure Tourism Limited",
+      "opening_date": "2026-06-23",
+      "listing_date": "2026-07-01",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "COREIN:2026-09-23",
+      "observations": [
+        {
+          "symbol": "COREIN",
+          "company": "Coreintegra Consulting Services Limited",
+          "opening_date": "2026-09-23",
+          "closing_date": "2026-09-25",
+          "listing_date": "2026-09-30",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "COREIN",
+      "company": "Coreintegra Consulting Services Limited",
+      "opening_date": "2026-09-23",
+      "listing_date": "2026-09-30",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "CREDENT:2026-08-13",
+      "observations": [
+        {
+          "symbol": "CREDENT",
+          "company": "Credent Connect N Care Limited",
+          "opening_date": "2026-08-13",
+          "closing_date": "2026-08-17",
+          "listing_date": "2026-08-20",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "CREDENT",
+      "company": "Credent Connect N Care Limited",
+      "opening_date": "2026-08-13",
+      "listing_date": "2026-08-20",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "CRYSTALCP:2026-11-18",
+      "observations": [
+        {
+          "symbol": "CRYSTALCP",
+          "company": "Crystal Crop Protection Limited",
+          "opening_date": "2026-11-18",
+          "closing_date": "2026-11-20",
+          "listing_date": "2026-11-26",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "CRYSTALCP",
+      "company": "Crystal Crop Protection Limited",
+      "opening_date": "2026-11-18",
+      "listing_date": "2026-11-26",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "CSM:2026-06-24",
+      "observations": [
+        {
+          "symbol": "CSM",
+          "company": "CSM Technologies Limited",
+          "opening_date": "2026-06-24",
+          "closing_date": "2026-06-29",
+          "listing_date": "2026-07-02",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "CSM",
+      "company": "CSM Technologies Limited",
+      "opening_date": "2026-06-24",
+      "listing_date": "2026-07-02",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "CUBEINVIT:2026-07-22",
+      "observations": [
+        {
+          "symbol": "CUBEINVIT",
+          "company": "Cube Highways Trust",
+          "opening_date": "2026-07-22",
+          "closing_date": "2026-07-24",
+          "listing_date": "2026-07-31",
+          "security_type": "InvIT",
+          "source_feed": "past"
+        },
+        {
+          "symbol": "CUBEINVIT",
+          "company": "Cube Highways Trust",
+          "opening_date": "2026-07-22",
+          "closing_date": "2026-07-24",
+          "listing_date": "2026-07-31",
+          "security_type": "InvIT",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "CUBEINVIT",
+      "company": "Cube Highways Trust",
+      "opening_date": "2026-07-22",
+      "listing_date": "2026-07-31",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "DEEPA:2026-09-01",
+      "observations": [
+        {
+          "symbol": "DEEPA",
+          "company": "Deepa Jewellers Limited",
+          "opening_date": "2026-09-01",
+          "closing_date": "2026-09-03",
+          "listing_date": "2026-09-08",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "DEEPA",
+      "company": "Deepa Jewellers Limited",
+      "opening_date": "2026-09-01",
+      "listing_date": "2026-09-08",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "DHOOTTRANS:2026-08-10",
+      "observations": [
+        {
+          "symbol": "DHOOTTRANS",
+          "company": "Dhoot Transmission Limited",
+          "opening_date": "2026-08-10",
+          "closing_date": "2026-08-12",
+          "listing_date": "2026-08-17",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "DHOOTTRANS",
+      "company": "Dhoot Transmission Limited",
+      "opening_date": "2026-08-10",
+      "listing_date": "2026-08-17",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "EDELALTS:2026-10-26",
+      "observations": [
+        {
+          "symbol": "EDELALTS",
+          "company": "EAAA India Alternatives Limited",
+          "opening_date": "2026-10-26",
+          "closing_date": "2026-10-28",
+          "listing_date": "2026-11-02",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "EDELALTS",
+      "company": "EAAA India Alternatives Limited",
+      "opening_date": "2026-10-26",
+      "listing_date": "2026-11-02",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "ELEVATE:2026-09-23",
+      "observations": [
+        {
+          "symbol": "ELEVATE",
+          "company": "Elevate Campuses Limited",
+          "opening_date": "2026-09-23",
+          "closing_date": "2026-09-25",
+          "listing_date": "2026-09-30",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "ELEVATE",
+      "company": "Elevate Campuses Limited",
+      "opening_date": "2026-09-23",
+      "listing_date": "2026-09-30",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "ENCUBE:2026-12-03",
+      "observations": [
+        {
+          "symbol": "ENCUBE",
+          "company": "Encube Ethicals Limited",
+          "opening_date": "2026-12-03",
+          "closing_date": "2026-12-07",
+          "listing_date": null,
+          "security_type": "Equity",
+          "source_feed": "current"
+        }
+      ],
+      "symbol": "ENCUBE",
+      "company": "Encube Ethicals Limited",
+      "opening_date": "2026-12-03",
+      "listing_date": null,
+      "decision": "pending_review",
+      "forecast_status": "final_basis_notice_unavailable",
+      "classification": "confirmed_NSE_mainboard_IPO",
+      "basis_links": []
+    },
+    {
+      "candidate_key": "ESDS:2026-08-28",
+      "observations": [
+        {
+          "symbol": "ESDS",
+          "company": "ESDS Software Solution Limited",
+          "opening_date": "2026-08-28",
+          "closing_date": "2026-09-01",
+          "listing_date": "2026-09-04",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "ESDS",
+      "company": "ESDS Software Solution Limited",
+      "opening_date": "2026-08-28",
+      "listing_date": "2026-09-04",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "EVENTIONS:2026-09-30",
+      "observations": [
+        {
+          "symbol": "EVENTIONS",
+          "company": "Eventions Limited",
+          "opening_date": "2026-09-30",
+          "closing_date": "2026-10-05",
+          "listing_date": "2026-10-08",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "EVENTIONS",
+      "company": "Eventions Limited",
+      "opening_date": "2026-09-30",
+      "listing_date": "2026-10-08",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "FASCINATE:2026-08-11",
+      "observations": [
+        {
+          "symbol": "FASCINATE",
+          "company": "Fascinate Textiles Limited",
+          "opening_date": "2026-08-11",
+          "closing_date": "2026-08-19",
+          "listing_date": "2026-08-24",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "FASCINATE",
+      "company": "Fascinate Textiles Limited",
+      "opening_date": "2026-08-11",
+      "listing_date": "2026-08-24",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "FOODLINK:2026-11-26",
+      "observations": [
+        {
+          "symbol": "FOODLINK",
+          "company": "Foodlink F&B Holdings (India) Limited",
+          "opening_date": "2026-11-26",
+          "closing_date": "2026-11-30",
+          "listing_date": "2026-12-03",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "FOODLINK",
+      "company": "Foodlink F&B Holdings (India) Limited",
+      "opening_date": "2026-11-26",
+      "listing_date": "2026-12-03",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "FRACTAL:2026-02-09",
+      "observations": [
+        {
+          "symbol": "FRACTAL",
+          "company": "Fractal Analytics Limited",
+          "opening_date": "2026-02-09",
+          "closing_date": "2026-02-11",
+          "listing_date": "2026-02-16",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "FRACTAL",
+      "company": "Fractal Analytics Limited",
+      "opening_date": "2026-02-09",
+      "listing_date": "2026-02-16",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "FUSIONCX:2026-10-14",
+      "observations": [
+        {
+          "symbol": "FUSIONCX",
+          "company": "Fusion CX Limited",
+          "opening_date": "2026-10-14",
+          "closing_date": "2026-10-16",
+          "listing_date": "2026-10-22",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "FUSIONCX",
+      "company": "Fusion CX Limited",
+      "opening_date": "2026-10-14",
+      "listing_date": "2026-10-22",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "GAJA:2026-08-19",
+      "observations": [
+        {
+          "symbol": "GAJA",
+          "company": "Gaja Alternative Asset Management Limited",
+          "opening_date": "2026-08-19",
+          "closing_date": "2026-08-21",
+          "listing_date": "2026-08-26",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "GAJA",
+      "company": "Gaja Alternative Asset Management Limited",
+      "opening_date": "2026-08-19",
+      "listing_date": "2026-08-26",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "GAUDIUMIVF:2026-02-20",
+      "observations": [
+        {
+          "symbol": "GAUDIUMIVF",
+          "company": "Gaudium IVF and Women Health Limited",
+          "opening_date": "2026-02-20",
+          "closing_date": "2026-02-24",
+          "listing_date": "2026-02-27",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "GAUDIUMIVF",
+      "company": "Gaudium IVF and Women Health Limited",
+      "opening_date": "2026-02-20",
+      "listing_date": "2026-02-27",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "GENXAI:2026-06-05",
+      "observations": [
+        {
+          "symbol": "GENXAI",
+          "company": "GenXAI Analytics Limited",
+          "opening_date": "2026-06-05",
+          "closing_date": "2026-06-09",
+          "listing_date": "2026-06-12",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "GENXAI",
+      "company": "GenXAI Analytics Limited",
+      "opening_date": "2026-06-05",
+      "listing_date": "2026-06-12",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "GERMAN:2026-09-25",
+      "observations": [
+        {
+          "symbol": "GERMAN",
+          "company": "German Green Steel and Power Limited",
+          "opening_date": "2026-09-25",
+          "closing_date": "2026-09-29",
+          "listing_date": "2026-10-05",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "GERMAN",
+      "company": "German Green Steel and Power Limited",
+      "opening_date": "2026-09-25",
+      "listing_date": "2026-10-05",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "GJL:2026-02-04",
+      "observations": [
+        {
+          "symbol": "GJL",
+          "company": "Grover Jewells Limited",
+          "opening_date": "2026-02-04",
+          "closing_date": "2026-02-06",
+          "listing_date": "2026-02-11",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "GJL",
+      "company": "Grover Jewells Limited",
+      "opening_date": "2026-02-04",
+      "listing_date": "2026-02-11",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "GLASSWALL:2026-09-08",
+      "observations": [
+        {
+          "symbol": "GLASSWALL",
+          "company": "Glass Wall Systems (India) Limited",
+          "opening_date": "2026-09-08",
+          "closing_date": "2026-09-10",
+          "listing_date": "2026-09-16",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "GLASSWALL",
+      "company": "Glass Wall Systems (India) Limited",
+      "opening_date": "2026-09-08",
+      "listing_date": "2026-09-16",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "GREENASIA:2026-09-24",
+      "observations": [
+        {
+          "symbol": "GREENASIA",
+          "company": "Green Asia Impex Limited",
+          "opening_date": "2026-09-24",
+          "closing_date": "2026-10-01",
+          "listing_date": "2026-10-07",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "GREENASIA",
+      "company": "Green Asia Impex Limited",
+      "opening_date": "2026-09-24",
+      "listing_date": "2026-10-07",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "GSPCROP:2026-03-16",
+      "observations": [
+        {
+          "symbol": "GSPCROP",
+          "company": "GSP Crop Science Limited",
+          "opening_date": "2026-03-16",
+          "closing_date": "2026-03-18",
+          "listing_date": "2026-03-24",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "GSPCROP",
+      "company": "GSP Crop Science Limited",
+      "opening_date": "2026-03-16",
+      "listing_date": "2026-03-24",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "GUJVICTORY:2026-12-07",
+      "observations": [
+        {
+          "symbol": "GUJVICTORY",
+          "company": "Gujarat Victory Forgings Limited",
+          "opening_date": "2026-12-07",
+          "closing_date": "2026-12-09",
+          "listing_date": null,
+          "security_type": "Equity",
+          "source_feed": "upcoming"
+        }
+      ],
+      "symbol": "GUJVICTORY",
+      "company": "Gujarat Victory Forgings Limited",
+      "opening_date": "2026-12-07",
+      "listing_date": null,
+      "decision": "pending_review",
+      "forecast_status": "final_basis_notice_unavailable",
+      "classification": "confirmed_NSE_mainboard_IPO",
+      "basis_links": []
+    },
+    {
+      "candidate_key": "HAPPY:2026-07-09",
+      "observations": [
+        {
+          "symbol": "HAPPY",
+          "company": "Happy Steels Limited",
+          "opening_date": "2026-07-09",
+          "closing_date": "2026-07-13",
+          "listing_date": "2026-07-16",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "HAPPY",
+      "company": "Happy Steels Limited",
+      "opening_date": "2026-07-09",
+      "listing_date": "2026-07-16",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "HDFIRE:2026-10-13",
+      "observations": [
+        {
+          "symbol": "HDFIRE",
+          "company": "HD Fire Protect Limited",
+          "opening_date": "2026-10-13",
+          "closing_date": "2026-10-15",
+          "listing_date": "2026-10-21",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "HDFIRE",
+      "company": "HD Fire Protect Limited",
+      "opening_date": "2026-10-13",
+      "listing_date": "2026-10-21",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "HEROMOTORS:2026-09-16",
+      "observations": [
+        {
+          "symbol": "HEROMOTORS",
+          "company": "Hero Motors Limited",
+          "opening_date": "2026-09-16",
+          "closing_date": "2026-09-18",
+          "listing_date": "2026-09-23",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "HEROMOTORS",
+      "company": "Hero Motors Limited",
+      "opening_date": "2026-09-16",
+      "listing_date": "2026-09-23",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "HEXAGON:2026-06-05",
+      "observations": [
+        {
+          "symbol": "HEXAGON",
+          "company": "Hexagon Nutrition Limited",
+          "opening_date": "2026-06-05",
+          "closing_date": "2026-06-09",
+          "listing_date": "2026-06-12",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "HEXAGON",
+      "company": "Hexagon Nutrition Limited",
+      "opening_date": "2026-06-05",
+      "listing_date": "2026-06-12",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "HGSINDIALT:2026-10-30",
+      "observations": [
+        {
+          "symbol": "HGSINDIALT",
+          "company": "HGS (India) Limited",
+          "opening_date": "2026-10-30",
+          "closing_date": "2026-11-03",
+          "listing_date": "2026-11-06",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "HGSINDIALT",
+      "company": "HGS (India) Limited",
+      "opening_date": "2026-10-30",
+      "listing_date": "2026-11-06",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "HIMALAYAN:2026-09-25",
+      "observations": [
+        {
+          "symbol": "HIMALAYAN",
+          "company": "Himalayan Solar Limited",
+          "opening_date": "2026-09-25",
+          "closing_date": "2026-09-29",
+          "listing_date": "2026-10-05",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "HIMALAYAN",
+      "company": "Himalayan Solar Limited",
+      "opening_date": "2026-09-25",
+      "listing_date": "2026-10-05",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "HORIZONIND:2026-08-17",
+      "observations": [
+        {
+          "symbol": "HORIZONIND",
+          "company": "Horizon Industrial Parks Limited",
+          "opening_date": "2026-08-17",
+          "closing_date": "2026-08-19",
+          "listing_date": "2026-08-24",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "HORIZONIND",
+      "company": "Horizon Industrial Parks Limited",
+      "opening_date": "2026-08-17",
+      "listing_date": "2026-08-24",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "HTEL:2026-08-24",
+      "observations": [
+        {
+          "symbol": "HTEL",
+          "company": "Hy-Tech Engineers Limited",
+          "opening_date": "2026-08-24",
+          "closing_date": "2026-08-27",
+          "listing_date": "2026-09-01",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "HTEL",
+      "company": "Hy-Tech Engineers Limited",
+      "opening_date": "2026-08-24",
+      "listing_date": "2026-09-01",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "ICEL:2026-06-25",
+      "observations": [
+        {
+          "symbol": "ICEL",
+          "company": "IC Electricals Company Limited-Issue postponed",
+          "opening_date": "2026-06-25",
+          "closing_date": "2026-06-30",
+          "listing_date": null,
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "ICEL",
+      "company": "IC Electricals Company Limited-Issue postponed",
+      "opening_date": "2026-06-25",
+      "listing_date": null,
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "ICELCO:2026-07-03",
+      "observations": [
+        {
+          "symbol": "ICELCO",
+          "company": "IC Electricals Company Limited",
+          "opening_date": "2026-07-03",
+          "closing_date": "2026-07-07",
+          "listing_date": "2026-07-10",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "ICELCO",
+      "company": "IC Electricals Company Limited",
+      "opening_date": "2026-07-03",
+      "listing_date": "2026-07-10",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "IIFL30:2026-02-17",
+      "observations": [
+        {
+          "symbol": "IIFL30",
+          "company": "IIFL Finance Limited",
+          "opening_date": "2026-02-17",
+          "closing_date": "2026-03-04",
+          "listing_date": "2026-10-08",
+          "security_type": "DEBT",
+          "source_feed": "past"
+        },
+        {
+          "symbol": "IIFL30",
+          "company": "IIFL Finance Limited",
+          "opening_date": "2026-02-17",
+          "closing_date": "2026-03-04",
+          "listing_date": "2026-10-08",
+          "security_type": "DEBT",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "IIFL30",
+      "company": "IIFL Finance Limited",
+      "opening_date": "2026-02-17",
+      "listing_date": "2026-10-08",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "INDOMIM:2026-07-23",
+      "observations": [
+        {
+          "symbol": "INDOMIM",
+          "company": "INDO-MIM Limited",
+          "opening_date": "2026-07-23",
+          "closing_date": "2026-07-27",
+          "listing_date": "2026-07-30",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "INDOMIM",
+      "company": "INDO-MIM Limited",
+      "opening_date": "2026-07-23",
+      "listing_date": "2026-07-30",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "INNOVISION:2026-03-10",
+      "observations": [
+        {
+          "symbol": "INNOVISION",
+          "company": "Innovision Limited",
+          "opening_date": "2026-03-10",
+          "closing_date": "2026-03-17",
+          "listing_date": "2026-03-23",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "INNOVISION",
+      "company": "Innovision Limited",
+      "opening_date": "2026-03-10",
+      "listing_date": "2026-03-23",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "INTEGRIS:2026-12-04",
+      "observations": [
+        {
+          "symbol": "INTEGRIS",
+          "company": "Integris Medtech Limited",
+          "opening_date": "2026-12-04",
+          "closing_date": "2026-12-08",
+          "listing_date": null,
+          "security_type": "Equity",
+          "source_feed": "current"
+        }
+      ],
+      "symbol": "INTEGRIS",
+      "company": "Integris Medtech Limited",
+      "opening_date": "2026-12-04",
+      "listing_date": null,
+      "decision": "pending_review",
+      "forecast_status": "final_basis_notice_unavailable",
+      "classification": "confirmed_NSE_mainboard_IPO",
+      "basis_links": []
+    },
+    {
+      "candidate_key": "JNPR:2026-07-30",
+      "observations": [
+        {
+          "symbol": "JNPR",
+          "company": "Juniper Green Energy Limited",
+          "opening_date": "2026-07-30",
+          "closing_date": "2026-08-03",
+          "listing_date": "2026-08-06",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "JNPR",
+      "company": "Juniper Green Energy Limited",
+      "opening_date": "2026-07-30",
+      "listing_date": "2026-08-06",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "JPL:2026-10-21",
+      "observations": [
+        {
+          "symbol": "JPL",
+          "company": "Jio Platforms Limited",
+          "opening_date": "2026-10-21",
+          "closing_date": "2026-10-23",
+          "listing_date": "2026-10-28",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "JPL",
+      "company": "Jio Platforms Limited",
+      "opening_date": "2026-10-21",
+      "listing_date": "2026-10-28",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "JSIPL:2026-09-16",
+      "observations": [
+        {
+          "symbol": "JSIPL",
+          "company": "Jindal Supreme (India) Limited",
+          "opening_date": "2026-09-16",
+          "closing_date": "2026-09-18",
+          "listing_date": "2026-09-23",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "JSIPL",
+      "company": "Jindal Supreme (India) Limited",
+      "opening_date": "2026-09-16",
+      "listing_date": "2026-09-23",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "KANOHAR:2026-09-08",
+      "observations": [
+        {
+          "symbol": "KANOHAR",
+          "company": "Kanohar Electricals Limited",
+          "opening_date": "2026-09-08",
+          "closing_date": "2026-09-10",
+          "listing_date": "2026-09-16",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "KANOHAR",
+      "company": "Kanohar Electricals Limited",
+      "opening_date": "2026-09-08",
+      "listing_date": "2026-09-16",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "KARAMTARA:2026-09-09",
+      "observations": [
+        {
+          "symbol": "KARAMTARA",
+          "company": "Karamtara Engineering Limited",
+          "opening_date": "2026-09-09",
+          "closing_date": "2026-09-11",
+          "listing_date": "2026-09-17",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "KARAMTARA",
+      "company": "Karamtara Engineering Limited",
+      "opening_date": "2026-09-09",
+      "listing_date": "2026-09-17",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "KHERIAAUTO:2026-09-17",
+      "observations": [
+        {
+          "symbol": "KHERIAAUTO",
+          "company": "Kheria Autocomp Limited",
+          "opening_date": "2026-09-17",
+          "closing_date": "2026-09-21",
+          "listing_date": "2026-09-24",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "KHERIAAUTO",
+      "company": "Kheria Autocomp Limited",
+      "opening_date": "2026-09-17",
+      "listing_date": "2026-09-24",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "KISSHT:2026-04-30",
+      "observations": [
+        {
+          "symbol": "KISSHT",
+          "company": "Onemi Technology Solutions Limited",
+          "opening_date": "2026-04-30",
+          "closing_date": "2026-05-05",
+          "listing_date": "2026-05-08",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "KISSHT",
+      "company": "Onemi Technology Solutions Limited",
+      "opening_date": "2026-04-30",
+      "listing_date": "2026-05-08",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "KNACK:2026-07-01",
+      "observations": [
+        {
+          "symbol": "KNACK",
+          "company": "Knack Packaging Limited",
+          "opening_date": "2026-07-01",
+          "closing_date": "2026-07-03",
+          "listing_date": "2026-07-08",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "KNACK",
+      "company": "Knack Packaging Limited",
+      "opening_date": "2026-07-01",
+      "listing_date": "2026-07-08",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "KRMAYURVED:2026-01-21",
+      "observations": [
+        {
+          "symbol": "KRMAYURVED",
+          "company": "KRM Ayurveda Limited",
+          "opening_date": "2026-01-21",
+          "closing_date": "2026-01-23",
+          "listing_date": "2026-01-29",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "KRMAYURVED",
+      "company": "KRM Ayurveda Limited",
+      "opening_date": "2026-01-21",
+      "listing_date": "2026-01-29",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "KUSUMGAR:2026-07-08",
+      "observations": [
+        {
+          "symbol": "KUSUMGAR",
+          "company": "Kusumgar Limited",
+          "opening_date": "2026-07-08",
+          "closing_date": "2026-07-10",
+          "listing_date": "2026-07-15",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "KUSUMGAR",
+      "company": "Kusumgar Limited",
+      "opening_date": "2026-07-08",
+      "listing_date": "2026-07-15",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "LALITHAA:2026-08-17",
+      "observations": [
+        {
+          "symbol": "LALITHAA",
+          "company": "Lalithaa Jewellery Mart Limited",
+          "opening_date": "2026-08-17",
+          "closing_date": "2026-08-19",
+          "listing_date": "2026-08-24",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "LALITHAA",
+      "company": "Lalithaa Jewellery Mart Limited",
+      "opening_date": "2026-08-17",
+      "listing_date": "2026-08-24",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "LASERPOWER:2026-07-09",
+      "observations": [
+        {
+          "symbol": "LASERPOWER",
+          "company": "Laser Power & Infra Limited",
+          "opening_date": "2026-07-09",
+          "closing_date": "2026-07-13",
+          "listing_date": "2026-07-16",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "LASERPOWER",
+      "company": "Laser Power & Infra Limited",
+      "opening_date": "2026-07-09",
+      "listing_date": "2026-07-16",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "LCCPROJECT:2026-09-09",
+      "observations": [
+        {
+          "symbol": "LCCPROJECT",
+          "company": "LCC Projects Limited",
+          "opening_date": "2026-09-09",
+          "closing_date": "2026-09-11",
+          "listing_date": "2026-09-17",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "LCCPROJECT",
+      "company": "LCC Projects Limited",
+      "opening_date": "2026-09-09",
+      "listing_date": "2026-09-17",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "LCL:2026-07-23",
+      "observations": [
+        {
+          "symbol": "LCL",
+          "company": "Lohia Corp Limited",
+          "opening_date": "2026-07-23",
+          "closing_date": "2026-07-27",
+          "listing_date": "2026-07-30",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "LCL",
+      "company": "Lohia Corp Limited",
+      "opening_date": "2026-07-23",
+      "listing_date": "2026-07-30",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "LEAP:2026-08-07",
+      "observations": [
+        {
+          "symbol": "LEAP",
+          "company": "Leap India Limited",
+          "opening_date": "2026-08-07",
+          "closing_date": "2026-08-11",
+          "listing_date": "2026-08-14",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "LEAP",
+      "company": "Leap India Limited",
+      "opening_date": "2026-08-07",
+      "listing_date": "2026-08-14",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "LOANFRONT:2026-10-13",
+      "observations": [
+        {
+          "symbol": "LOANFRONT",
+          "company": "Vaibhav Vyapaar Limited",
+          "opening_date": "2026-10-13",
+          "closing_date": "2026-10-15",
+          "listing_date": "2026-10-21",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "LOANFRONT",
+      "company": "Vaibhav Vyapaar Limited",
+      "opening_date": "2026-10-13",
+      "listing_date": "2026-10-21",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "LUMINO:2026-08-27",
+      "observations": [
+        {
+          "symbol": "LUMINO",
+          "company": "Lumino Industries Limited",
+          "opening_date": "2026-08-27",
+          "closing_date": "2026-08-31",
+          "listing_date": "2026-09-03",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "LUMINO",
+      "company": "Lumino Industries Limited",
+      "opening_date": "2026-08-27",
+      "listing_date": "2026-09-03",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "MADHURKNIT:2026-08-24",
+      "observations": [
+        {
+          "symbol": "MADHURKNIT",
+          "company": "Madhur Knit Crafts Limited",
+          "opening_date": "2026-08-24",
+          "closing_date": "2026-08-27",
+          "listing_date": "2026-09-01",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "MADHURKNIT",
+      "company": "Madhur Knit Crafts Limited",
+      "opening_date": "2026-08-24",
+      "listing_date": "2026-09-01",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "MAHACOAL:2026-11-19",
+      "observations": [
+        {
+          "symbol": "MAHACOAL",
+          "company": "Mahanadi Coalfields Limited",
+          "opening_date": "2026-11-19",
+          "closing_date": "2026-11-23",
+          "listing_date": "2026-11-27",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "MAHACOAL",
+      "company": "Mahanadi Coalfields Limited",
+      "opening_date": "2026-11-19",
+      "listing_date": "2026-11-27",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "MANIKA:2026-09-11",
+      "observations": [
+        {
+          "symbol": "MANIKA",
+          "company": "Manika Plastech Limited",
+          "opening_date": "2026-09-11",
+          "closing_date": "2026-09-16",
+          "listing_date": "2026-09-21",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "MANIKA",
+      "company": "Manika Plastech Limited",
+      "opening_date": "2026-09-11",
+      "listing_date": "2026-09-21",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "MANILAM:2026-02-20",
+      "observations": [
+        {
+          "symbol": "MANILAM",
+          "company": "Manilam Industries India Limited",
+          "opening_date": "2026-02-20",
+          "closing_date": "2026-02-24",
+          "listing_date": "2026-02-27",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "MANILAM",
+      "company": "Manilam Industries India Limited",
+      "opening_date": "2026-02-20",
+      "listing_date": "2026-02-27",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "MANIPALHOS:2026-07-29",
+      "observations": [
+        {
+          "symbol": "MANIPALHOS",
+          "company": "Manipal Health Enterprises Limited",
+          "opening_date": "2026-07-29",
+          "closing_date": "2026-07-31",
+          "listing_date": "2026-08-05",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "MANIPALHOS",
+      "company": "Manipal Health Enterprises Limited",
+      "opening_date": "2026-07-29",
+      "listing_date": "2026-08-05",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "MARUSHIKA:2026-02-12",
+      "observations": [
+        {
+          "symbol": "MARUSHIKA",
+          "company": "Marushika Technology Limited",
+          "opening_date": "2026-02-12",
+          "closing_date": "2026-02-16",
+          "listing_date": "2026-02-19",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "MARUSHIKA",
+      "company": "Marushika Technology Limited",
+      "opening_date": "2026-02-12",
+      "listing_date": "2026-02-19",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "MATANGI:2026-12-01",
+      "observations": [
+        {
+          "symbol": "MATANGI",
+          "company": "Matangi Rubber Limited",
+          "opening_date": "2026-12-01",
+          "closing_date": "2026-12-03",
+          "listing_date": null,
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "MATANGI",
+      "company": "Matangi Rubber Limited",
+      "opening_date": "2026-12-01",
+      "listing_date": null,
+      "decision": "pending_review",
+      "forecast_status": "final_basis_notice_unavailable",
+      "classification": "confirmed_NSE_mainboard_IPO",
+      "basis_links": []
+    },
+    {
+      "candidate_key": "MAXENGS:2026-10-30",
+      "observations": [
+        {
+          "symbol": "MAXENGS",
+          "company": "Maxwell Engineering Solutions Limited",
+          "opening_date": "2026-10-30",
+          "closing_date": "2026-11-03",
+          "listing_date": "2026-11-06",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "MAXENGS",
+      "company": "Maxwell Engineering Solutions Limited",
+      "opening_date": "2026-10-30",
+      "listing_date": "2026-11-06",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "MEHTAHITEC:2026-12-08",
+      "observations": [
+        {
+          "symbol": "MEHTAHITEC",
+          "company": "Mehta Hitech Industries Limited",
+          "opening_date": "2026-12-08",
+          "closing_date": "2026-12-10",
+          "listing_date": null,
+          "security_type": "Equity",
+          "source_feed": "upcoming"
+        }
+      ],
+      "symbol": "MEHTAHITEC",
+      "company": "Mehta Hitech Industries Limited",
+      "opening_date": "2026-12-08",
+      "listing_date": null,
+      "decision": "pending_review",
+      "forecast_status": "final_basis_notice_unavailable",
+      "classification": "confirmed_NSE_mainboard_IPO",
+      "basis_links": []
+    },
+    {
+      "candidate_key": "METALIC:2026-07-21",
+      "observations": [
+        {
+          "symbol": "METALIC",
+          "company": "Metalic Technoforge Limited",
+          "opening_date": "2026-07-21",
+          "closing_date": "2026-07-23",
+          "listing_date": "2026-07-28",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "METALIC",
+      "company": "Metalic Technoforge Limited",
+      "opening_date": "2026-07-21",
+      "listing_date": "2026-07-28",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "MILEGEARS:2026-12-08",
+      "observations": [
+        {
+          "symbol": "MILEGEARS",
+          "company": "Milestone Gears Limited",
+          "opening_date": "2026-12-08",
+          "closing_date": "2026-12-10",
+          "listing_date": null,
+          "security_type": "Equity",
+          "source_feed": "upcoming"
+        }
+      ],
+      "symbol": "MILEGEARS",
+      "company": "Milestone Gears Limited",
+      "opening_date": "2026-12-08",
+      "listing_date": null,
+      "decision": "pending_review",
+      "forecast_status": "final_basis_notice_unavailable",
+      "classification": "confirmed_NSE_mainboard_IPO",
+      "basis_links": []
+    },
+    {
+      "candidate_key": "MILKYMIST:2026-08-11",
+      "observations": [
+        {
+          "symbol": "MILKYMIST",
+          "company": "Milky Mist Dairy Food Limited",
+          "opening_date": "2026-08-11",
+          "closing_date": "2026-08-13",
+          "listing_date": "2026-08-18",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "MILKYMIST",
+      "company": "Milky Mist Dairy Food Limited",
+      "opening_date": "2026-08-11",
+      "listing_date": "2026-08-18",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "MKJEWELS:2026-10-28",
+      "observations": [
+        {
+          "symbol": "MKJEWELS",
+          "company": "M. K. Sons Fine Jewels Limited",
+          "opening_date": "2026-10-28",
+          "closing_date": "2026-10-30",
+          "listing_date": "2026-11-04",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "MKJEWELS",
+      "company": "M. K. Sons Fine Jewels Limited",
+      "opening_date": "2026-10-28",
+      "listing_date": "2026-11-04",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "MOBILISE:2026-02-23",
+      "observations": [
+        {
+          "symbol": "MOBILISE",
+          "company": "Mobilise App Lab Limited",
+          "opening_date": "2026-02-23",
+          "closing_date": "2026-02-25",
+          "listing_date": "2026-03-02",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "MOBILISE",
+      "company": "Mobilise App Lab Limited",
+      "opening_date": "2026-02-23",
+      "listing_date": "2026-03-02",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "MOLBIO:2026-08-10",
+      "observations": [
+        {
+          "symbol": "MOLBIO",
+          "company": "Molbio Diagnostics Limited",
+          "opening_date": "2026-08-10",
+          "closing_date": "2026-08-12",
+          "listing_date": "2026-08-17",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "MOLBIO",
+      "company": "Molbio Diagnostics Limited",
+      "opening_date": "2026-08-10",
+      "listing_date": "2026-08-17",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "MOMSBELIEF:2026-09-01",
+      "observations": [
+        {
+          "symbol": "MOMSBELIEF",
+          "company": "Rays of Belief Limited- For Profit Social Enterprise (FPSE)",
+          "opening_date": "2026-09-01",
+          "closing_date": "2026-09-03",
+          "listing_date": null,
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "MOMSBELIEF",
+      "company": "Rays of Belief Limited- For Profit Social Enterprise (FPSE)",
+      "opening_date": "2026-09-01",
+      "listing_date": null,
+      "decision": "pending_review",
+      "forecast_status": "final_basis_notice_unavailable",
+      "classification": "not_confirmed",
+      "basis_links": []
+    },
+    {
+      "candidate_key": "MONEYVIEW:2026-09-24",
+      "observations": [
+        {
+          "symbol": "MONEYVIEW",
+          "company": "Moneyview Limited",
+          "opening_date": "2026-09-24",
+          "closing_date": "2026-09-28",
+          "listing_date": "2026-10-01",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "MONEYVIEW",
+      "company": "Moneyview Limited",
+      "opening_date": "2026-09-24",
+      "listing_date": "2026-10-01",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "MPIMANIPAL:2026-09-09",
+      "observations": [
+        {
+          "symbol": "MPIMANIPAL",
+          "company": "Manipal Payment and Identity Solutions Limited",
+          "opening_date": "2026-09-09",
+          "closing_date": "2026-09-11",
+          "listing_date": "2026-09-17",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "MPIMANIPAL",
+      "company": "Manipal Payment and Identity Solutions Limited",
+      "opening_date": "2026-09-09",
+      "listing_date": "2026-09-17",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "MVELECTRO:2026-07-30",
+      "observations": [
+        {
+          "symbol": "MVELECTRO",
+          "company": "MV Electrosystems Limited",
+          "opening_date": "2026-07-30",
+          "closing_date": "2026-08-03",
+          "listing_date": "2026-08-06",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "MVELECTRO",
+      "company": "MV Electrosystems Limited",
+      "opening_date": "2026-07-30",
+      "listing_date": "2026-08-06",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "NFPSAMPOOR:2026-05-18",
+      "observations": [
+        {
+          "symbol": "NFPSAMPOOR",
+          "company": "NFP Sampoorna Foods Limited",
+          "opening_date": "2026-05-18",
+          "closing_date": "2026-05-20",
+          "listing_date": "2026-05-25",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "NFPSAMPOOR",
+      "company": "NFP Sampoorna Foods Limited",
+      "opening_date": "2026-05-18",
+      "listing_date": "2026-05-25",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "NITYAS:2026-09-30",
+      "observations": [
+        {
+          "symbol": "NITYAS",
+          "company": "Nityas Gems and Jewellery Limited",
+          "opening_date": "2026-09-30",
+          "closing_date": "2026-10-05",
+          "listing_date": "2026-10-08",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "NITYAS",
+      "company": "Nityas Gems and Jewellery Limited",
+      "opening_date": "2026-09-30",
+      "listing_date": "2026-10-08",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "NMC01:2026-02-25",
+      "observations": [
+        {
+          "symbol": "NMC01",
+          "company": "Nashik Municipal Corporation",
+          "opening_date": "2026-02-25",
+          "closing_date": "2026-03-02",
+          "listing_date": "2026-03-06",
+          "security_type": "DEBT",
+          "source_feed": "past"
+        },
+        {
+          "symbol": "NMC01",
+          "company": "Nashik Municipal Corporation",
+          "opening_date": "2026-02-25",
+          "closing_date": "2026-03-02",
+          "listing_date": "2026-03-06",
+          "security_type": "DEBT",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "NMC01",
+      "company": "Nashik Municipal Corporation",
+      "opening_date": "2026-02-25",
+      "listing_date": "2026-03-06",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "NSE:2026-09-17",
+      "observations": [
+        {
+          "symbol": "NSE",
+          "company": "National Stock Exchange of India Limited",
+          "opening_date": "2026-09-17",
+          "closing_date": "2026-09-21",
+          "listing_date": null,
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "NSE",
+      "company": "National Stock Exchange of India Limited",
+      "opening_date": "2026-09-17",
+      "listing_date": null,
+      "decision": "pending_review",
+      "forecast_status": "final_basis_notice_unavailable",
+      "classification": "not_confirmed",
+      "basis_links": []
+    },
+    {
+      "candidate_key": "OMNI:2026-02-25",
+      "observations": [
+        {
+          "symbol": "OMNI",
+          "company": "Omnitech Engineering Limited",
+          "opening_date": "2026-02-25",
+          "closing_date": "2026-02-27",
+          "listing_date": "2026-03-05",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "OMNI",
+      "company": "Omnitech Engineering Limited",
+      "opening_date": "2026-02-25",
+      "listing_date": "2026-03-05",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "OMPOWER:2026-04-09",
+      "observations": [
+        {
+          "symbol": "OMPOWER",
+          "company": "Om Power Transmission Limited",
+          "opening_date": "2026-04-09",
+          "closing_date": "2026-04-13",
+          "listing_date": "2026-04-17",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "OMPOWER",
+      "company": "Om Power Transmission Limited",
+      "opening_date": "2026-04-09",
+      "listing_date": "2026-04-17",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "OPTIMYSTIX:2026-08-07",
+      "observations": [
+        {
+          "symbol": "OPTIMYSTIX",
+          "company": "Optimystix Entertainment India Limited",
+          "opening_date": "2026-08-07",
+          "closing_date": "2026-08-11",
+          "listing_date": "2026-08-14",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "OPTIMYSTIX",
+      "company": "Optimystix Entertainment India Limited",
+      "opening_date": "2026-08-07",
+      "listing_date": "2026-08-14",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "ORIENTCABL:2026-09-25",
+      "observations": [
+        {
+          "symbol": "ORIENTCABL",
+          "company": "Orient Cables (India) Limited",
+          "opening_date": "2026-09-25",
+          "closing_date": "2026-09-29",
+          "listing_date": "2026-10-05",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "ORIENTCABL",
+      "company": "Orient Cables (India) Limited",
+      "opening_date": "2026-09-25",
+      "listing_date": "2026-10-05",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "PAPADMALJI:2026-09-29",
+      "observations": [
+        {
+          "symbol": "PAPADMALJI",
+          "company": "Papadmalji Agro Foods Limited",
+          "opening_date": "2026-09-29",
+          "closing_date": "2026-10-01",
+          "listing_date": "2026-10-07",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "PAPADMALJI",
+      "company": "Papadmalji Agro Foods Limited",
+      "opening_date": "2026-09-29",
+      "listing_date": "2026-10-07",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "PARASHLTH:2026-10-21",
+      "observations": [
+        {
+          "symbol": "PARASHLTH",
+          "company": "Paras Healthcare Limited",
+          "opening_date": "2026-10-21",
+          "closing_date": "2026-10-23",
+          "listing_date": "2026-10-28",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "PARASHLTH",
+      "company": "Paras Healthcare Limited",
+      "opening_date": "2026-10-21",
+      "listing_date": "2026-10-28",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "PERNIASPOP:2026-08-31",
+      "observations": [
+        {
+          "symbol": "PERNIASPOP",
+          "company": "Purple Style Labs Limited",
+          "opening_date": "2026-08-31",
+          "closing_date": "2026-09-02",
+          "listing_date": "2026-09-07",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "PERNIASPOP",
+      "company": "Purple Style Labs Limited",
+      "opening_date": "2026-08-31",
+      "listing_date": "2026-09-07",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "PFC2026:2026-01-16",
+      "observations": [
+        {
+          "symbol": "PFC2026",
+          "company": "Power Finance Corporation Limited",
+          "opening_date": "2026-01-16",
+          "closing_date": "2026-01-30",
+          "listing_date": "2026-12-01",
+          "security_type": "DEBT",
+          "source_feed": "past"
+        },
+        {
+          "symbol": "PFC2026",
+          "company": "Power Finance Corporation Limited",
+          "opening_date": "2026-01-16",
+          "closing_date": "2026-01-30",
+          "listing_date": "2026-12-01",
+          "security_type": "DEBT",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "PFC2026",
+      "company": "Power Finance Corporation Limited",
+      "opening_date": "2026-01-16",
+      "listing_date": "2026-12-01",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "PFCZCB1:2026-01-16",
+      "observations": [
+        {
+          "symbol": "PFCZCB1",
+          "company": "Power Finance Corporation Limited (Zero Coupon NCD)",
+          "opening_date": "2026-01-16",
+          "closing_date": "2026-01-30",
+          "listing_date": null,
+          "security_type": "DEBT",
+          "source_feed": "past"
+        },
+        {
+          "symbol": "PFCZCB1",
+          "company": "Power Finance Corporation Limited (Zero Coupon NCD)",
+          "opening_date": "2026-01-16",
+          "closing_date": "2026-01-30",
+          "listing_date": null,
+          "security_type": "DEBT",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "PFCZCB1",
+      "company": "Power Finance Corporation Limited (Zero Coupon NCD)",
+      "opening_date": "2026-01-16",
+      "listing_date": null,
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "PNGSREVA:2026-02-24",
+      "observations": [
+        {
+          "symbol": "PNGSREVA",
+          "company": "PNGS Reva Diamond Jewellery Limited",
+          "opening_date": "2026-02-24",
+          "closing_date": "2026-02-26",
+          "listing_date": "2026-03-04",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "PNGSREVA",
+      "company": "PNGS Reva Diamond Jewellery Limited",
+      "opening_date": "2026-02-24",
+      "listing_date": "2026-03-04",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "POOJALOGIS:2026-09-23",
+      "observations": [
+        {
+          "symbol": "POOJALOGIS",
+          "company": "Pooja Logistics Limited",
+          "opening_date": "2026-09-23",
+          "closing_date": "2026-09-25",
+          "listing_date": "2026-09-30",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "POOJALOGIS",
+      "company": "Pooja Logistics Limited",
+      "opening_date": "2026-09-23",
+      "listing_date": "2026-09-30",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "POWERICA:2026-03-24",
+      "observations": [
+        {
+          "symbol": "POWERICA",
+          "company": "Powerica Limited",
+          "opening_date": "2026-03-24",
+          "closing_date": "2026-03-27",
+          "listing_date": "2026-04-02",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "POWERICA",
+      "company": "Powerica Limited",
+      "opening_date": "2026-03-24",
+      "listing_date": "2026-04-02",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "PRAMODINI:2026-08-12",
+      "observations": [
+        {
+          "symbol": "PRAMODINI",
+          "company": "Pramodini Medicare Limited",
+          "opening_date": "2026-08-12",
+          "closing_date": "2026-08-14",
+          "listing_date": "2026-08-19",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "PRAMODINI",
+      "company": "Pramodini Medicare Limited",
+      "opening_date": "2026-08-12",
+      "listing_date": "2026-08-19",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "PRANAV:2026-09-07",
+      "observations": [
+        {
+          "symbol": "PRANAV",
+          "company": "Pranav Constructions Limited",
+          "opening_date": "2026-09-07",
+          "closing_date": "2026-09-09",
+          "listing_date": "2026-09-15",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "PRANAV",
+      "company": "Pranav Constructions Limited",
+      "opening_date": "2026-09-07",
+      "listing_date": "2026-09-15",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "PRASOLCHEM:2026-09-08",
+      "observations": [
+        {
+          "symbol": "PRASOLCHEM",
+          "company": "Prasol Chemicals Limited",
+          "opening_date": "2026-09-08",
+          "closing_date": "2026-09-10",
+          "listing_date": "2026-09-16",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "PRASOLCHEM",
+      "company": "Prasol Chemicals Limited",
+      "opening_date": "2026-09-08",
+      "listing_date": "2026-09-16",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "PRIORITY:2026-08-28",
+      "observations": [
+        {
+          "symbol": "PRIORITY",
+          "company": "Priority Jewels Limited",
+          "opening_date": "2026-08-28",
+          "closing_date": "2026-09-01",
+          "listing_date": "2026-09-04",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "PRIORITY",
+      "company": "Priority Jewels Limited",
+      "opening_date": "2026-08-28",
+      "listing_date": "2026-09-04",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "PROPSHOP:2026-07-27",
+      "observations": [
+        {
+          "symbol": "PROPSHOP",
+          "company": "Propshop Events and Exhibitions Limited",
+          "opening_date": "2026-07-27",
+          "closing_date": "2026-07-29",
+          "listing_date": "2026-08-03",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "PROPSHOP",
+      "company": "Propshop Events and Exhibitions Limited",
+      "opening_date": "2026-07-27",
+      "listing_date": "2026-08-03",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "QLINE:2026-05-21",
+      "observations": [
+        {
+          "symbol": "QLINE",
+          "company": "Q-Line Biotech Limited",
+          "opening_date": "2026-05-21",
+          "closing_date": "2026-05-25",
+          "listing_date": "2026-05-29",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "QLINE",
+      "company": "Q-Line Biotech Limited",
+      "opening_date": "2026-05-21",
+      "listing_date": "2026-05-29",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "QUALIANCE:2026-09-04",
+      "observations": [
+        {
+          "symbol": "QUALIANCE",
+          "company": "Qualiance International Limited",
+          "opening_date": "2026-09-04",
+          "closing_date": "2026-09-08",
+          "listing_date": "2026-09-11",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "QUALIANCE",
+      "company": "Qualiance International Limited",
+      "opening_date": "2026-09-04",
+      "listing_date": "2026-09-11",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "RAMBHAJO:2026-06-23",
+      "observations": [
+        {
+          "symbol": "RAMBHAJO",
+          "company": "Advit Jewels Limited",
+          "opening_date": "2026-06-23",
+          "closing_date": "2026-06-25",
+          "listing_date": "2026-07-01",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "RAMBHAJO",
+      "company": "Advit Jewels Limited",
+      "opening_date": "2026-06-23",
+      "listing_date": "2026-07-01",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "RAVITA:2026-10-14",
+      "observations": [
+        {
+          "symbol": "RAVITA",
+          "company": "Ravita Engineering Services Limited",
+          "opening_date": "2026-10-14",
+          "closing_date": "2026-10-16",
+          "listing_date": "2026-10-22",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "RAVITA",
+      "company": "Ravita Engineering Services Limited",
+      "opening_date": "2026-10-14",
+      "listing_date": "2026-10-22",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "RENTOMOJO:2026-09-09",
+      "observations": [
+        {
+          "symbol": "RENTOMOJO",
+          "company": "Rentomojo Limited",
+          "opening_date": "2026-09-09",
+          "closing_date": "2026-09-11",
+          "listing_date": "2026-09-17",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "RENTOMOJO",
+      "company": "Rentomojo Limited",
+      "opening_date": "2026-09-09",
+      "listing_date": "2026-09-17",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "RFBL:2026-05-12",
+      "observations": [
+        {
+          "symbol": "RFBL",
+          "company": "RFBL Flexi Pack Limited",
+          "opening_date": "2026-05-12",
+          "closing_date": "2026-05-14",
+          "listing_date": "2026-05-19",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "RFBL",
+      "company": "RFBL Flexi Pack Limited",
+      "opening_date": "2026-05-12",
+      "listing_date": "2026-05-19",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "RIIT:2026-03-11",
+      "observations": [
+        {
+          "symbol": "RIIT",
+          "company": "Raajmarg Infra Investment Trust",
+          "opening_date": "2026-03-11",
+          "closing_date": "2026-03-13",
+          "listing_date": "2026-03-24",
+          "security_type": "InvIT",
+          "source_feed": "past"
+        },
+        {
+          "symbol": "RIIT",
+          "company": "Raajmarg Infra Investment Trust",
+          "opening_date": "2026-03-11",
+          "closing_date": "2026-03-13",
+          "listing_date": "2026-03-24",
+          "security_type": "InvIT",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "RIIT",
+      "company": "Raajmarg Infra Investment Trust",
+      "opening_date": "2026-03-11",
+      "listing_date": "2026-03-24",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "RKFAL:2026-10-05",
+      "observations": [
+        {
+          "symbol": "RKFAL",
+          "company": "R.K. Fashion Accessories Limited",
+          "opening_date": "2026-10-05",
+          "closing_date": "2026-10-07",
+          "listing_date": "2026-10-12",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "RKFAL",
+      "company": "R.K. Fashion Accessories Limited",
+      "opening_date": "2026-10-05",
+      "listing_date": "2026-10-12",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "RSL:2026-03-09",
+      "observations": [
+        {
+          "symbol": "RSL",
+          "company": "Rajputana Stainless Limited",
+          "opening_date": "2026-03-09",
+          "closing_date": "2026-03-11",
+          "listing_date": "2026-03-19",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "RSL",
+      "company": "Rajputana Stainless Limited",
+      "opening_date": "2026-03-09",
+      "listing_date": "2026-03-19",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "RSL:2026-03-12",
+      "observations": [
+        {
+          "symbol": "RSL",
+          "company": "Rajputana Stainless Limited-Special Withdrawal Option",
+          "opening_date": "2026-03-12",
+          "closing_date": "2026-03-16",
+          "listing_date": null,
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "RSL",
+      "company": "Rajputana Stainless Limited-Special Withdrawal Option",
+      "opening_date": "2026-03-12",
+      "listing_date": null,
+      "decision": "pending_review",
+      "forecast_status": "final_basis_notice_unavailable",
+      "classification": "not_confirmed",
+      "basis_links": []
+    },
+    {
+      "candidate_key": "RUNWALENTR:2026-09-25",
+      "observations": [
+        {
+          "symbol": "RUNWALENTR",
+          "company": "Runwal Enterprises Limited",
+          "opening_date": "2026-09-25",
+          "closing_date": "2026-09-29",
+          "listing_date": "2026-10-05",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "RUNWALENTR",
+      "company": "Runwal Enterprises Limited",
+      "opening_date": "2026-09-25",
+      "listing_date": "2026-10-05",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "SAIPARENT:2026-03-24",
+      "observations": [
+        {
+          "symbol": "SAIPARENT",
+          "company": "Sai Parenteral's Limited",
+          "opening_date": "2026-03-24",
+          "closing_date": "2026-03-27",
+          "listing_date": "2026-04-02",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "SAIPARENT",
+      "company": "Sai Parenteral's Limited",
+      "opening_date": "2026-03-24",
+      "listing_date": "2026-04-02",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "SAMPOORNA:2026-02-04",
+      "observations": [
+        {
+          "symbol": "SAMPOORNA",
+          "company": "NFP Sampoorna Foods Limited-Issue Withdrawn",
+          "opening_date": "2026-02-04",
+          "closing_date": "2026-02-06",
+          "listing_date": null,
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "SAMPOORNA",
+      "company": "NFP Sampoorna Foods Limited-Issue Withdrawn",
+      "opening_date": "2026-02-04",
+      "listing_date": null,
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "SBIFUNDS:2026-07-14",
+      "observations": [
+        {
+          "symbol": "SBIFUNDS",
+          "company": "SBI Funds Management Limited",
+          "opening_date": "2026-07-14",
+          "closing_date": "2026-07-16",
+          "listing_date": "2026-07-21",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "SBIFUNDS",
+      "company": "SBI Funds Management Limited",
+      "opening_date": "2026-07-14",
+      "listing_date": "2026-07-21",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "SBTAPES:2026-12-04",
+      "observations": [
+        {
+          "symbol": "SBTAPES",
+          "company": "Shree Balajee Tapes and Packaging Limited",
+          "opening_date": "2026-12-04",
+          "closing_date": "2026-12-08",
+          "listing_date": null,
+          "security_type": "SME",
+          "source_feed": "current"
+        }
+      ],
+      "symbol": "SBTAPES",
+      "company": "Shree Balajee Tapes and Packaging Limited",
+      "opening_date": "2026-12-04",
+      "listing_date": null,
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "SEDEMAC:2026-03-04",
+      "observations": [
+        {
+          "symbol": "SEDEMAC",
+          "company": "Sedemac Mechatronics Limited",
+          "opening_date": "2026-03-04",
+          "closing_date": "2026-03-06",
+          "listing_date": "2026-03-11",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "SEDEMAC",
+      "company": "Sedemac Mechatronics Limited",
+      "opening_date": "2026-03-04",
+      "listing_date": "2026-03-11",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "SFABTECH:2026-12-07",
+      "observations": [
+        {
+          "symbol": "SFABTECH",
+          "company": "Shreyas Fabtech Limited",
+          "opening_date": "2026-12-07",
+          "closing_date": "2026-12-09",
+          "listing_date": null,
+          "security_type": "SME",
+          "source_feed": "upcoming"
+        }
+      ],
+      "symbol": "SFABTECH",
+      "company": "Shreyas Fabtech Limited",
+      "opening_date": "2026-12-07",
+      "listing_date": null,
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "SFCTECH:2026-10-27",
+      "observations": [
+        {
+          "symbol": "SFCTECH",
+          "company": "SFC Environmental Technologies Limited",
+          "opening_date": "2026-10-27",
+          "closing_date": "2026-10-29",
+          "listing_date": "2026-11-03",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "SFCTECH",
+      "company": "SFC Environmental Technologies Limited",
+      "opening_date": "2026-10-27",
+      "listing_date": "2026-11-03",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "SHADOWFAX:2026-01-20",
+      "observations": [
+        {
+          "symbol": "SHADOWFAX",
+          "company": "Shadowfax Technologies Limited",
+          "opening_date": "2026-01-20",
+          "closing_date": "2026-01-22",
+          "listing_date": "2026-01-28",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "SHADOWFAX",
+      "company": "Shadowfax Technologies Limited",
+      "opening_date": "2026-01-20",
+      "listing_date": "2026-01-28",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "SHAHINVEST:2026-09-28",
+      "observations": [
+        {
+          "symbol": "SHAHINVEST",
+          "company": "Shah Investor's Home Limited",
+          "opening_date": "2026-09-28",
+          "closing_date": "2026-09-30",
+          "listing_date": "2026-10-06",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "SHAHINVEST",
+      "company": "Shah Investor's Home Limited",
+      "opening_date": "2026-09-28",
+      "listing_date": "2026-10-06",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "SHANKESH:2026-08-18",
+      "observations": [
+        {
+          "symbol": "SHANKESH",
+          "company": "Shankesh Jewellers Limited",
+          "opening_date": "2026-08-18",
+          "closing_date": "2026-08-20",
+          "listing_date": "2026-08-25",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "SHANKESH",
+      "company": "Shankesh Jewellers Limited",
+      "opening_date": "2026-08-18",
+      "listing_date": "2026-08-25",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "SHANTIINOR:2026-08-31",
+      "observations": [
+        {
+          "symbol": "SHANTIINOR",
+          "company": "Shanti Inorganics Limited",
+          "opening_date": "2026-08-31",
+          "closing_date": "2026-09-02",
+          "listing_date": "2026-09-07",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "SHANTIINOR",
+      "company": "Shanti Inorganics Limited",
+      "opening_date": "2026-08-31",
+      "listing_date": "2026-09-07",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "SHIPROCKET:2026-08-12",
+      "observations": [
+        {
+          "symbol": "SHIPROCKET",
+          "company": "Shiprocket Limited",
+          "opening_date": "2026-08-12",
+          "closing_date": "2026-08-14",
+          "listing_date": "2026-08-19",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "SHIPROCKET",
+      "company": "Shiprocket Limited",
+      "opening_date": "2026-08-12",
+      "listing_date": "2026-08-19",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "SHREEDHAR:2026-06-23",
+      "observations": [
+        {
+          "symbol": "SHREEDHAR",
+          "company": "Shreedhar Spinners Limited",
+          "opening_date": "2026-06-23",
+          "closing_date": "2026-06-25",
+          "listing_date": "2026-07-01",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "SHREEDHAR",
+      "company": "Shreedhar Spinners Limited",
+      "opening_date": "2026-06-23",
+      "listing_date": "2026-07-01",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "SHREESIDHI:2026-11-25",
+      "observations": [
+        {
+          "symbol": "SHREESIDHI",
+          "company": "Shree Siddhivinayak Greentech Industries Limited",
+          "opening_date": "2026-11-25",
+          "closing_date": "2026-11-27",
+          "listing_date": "2026-12-02",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "SHREESIDHI",
+      "company": "Shree Siddhivinayak Greentech Industries Limited",
+      "opening_date": "2026-11-25",
+      "listing_date": "2026-12-02",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "SIMCA:2026-05-08",
+      "observations": [
+        {
+          "symbol": "SIMCA",
+          "company": "Simca Advertising Limited",
+          "opening_date": "2026-05-08",
+          "closing_date": "2026-05-12",
+          "listing_date": "2026-05-15",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "SIMCA",
+      "company": "Simca Advertising Limited",
+      "opening_date": "2026-05-08",
+      "listing_date": "2026-05-15",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "SKYTECH:2026-08-14",
+      "observations": [
+        {
+          "symbol": "SKYTECH",
+          "company": "Skytech Infinite Platform Limited",
+          "opening_date": "2026-08-14",
+          "closing_date": "2026-08-18",
+          "listing_date": "2026-08-21",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "SKYTECH",
+      "company": "Skytech Infinite Platform Limited",
+      "opening_date": "2026-08-14",
+      "listing_date": "2026-08-21",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "SKYWAYS:2026-08-24",
+      "observations": [
+        {
+          "symbol": "SKYWAYS",
+          "company": "Skyways Air Services Limited",
+          "opening_date": "2026-08-24",
+          "closing_date": "2026-08-27",
+          "listing_date": "2026-09-01",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "SKYWAYS",
+      "company": "Skyways Air Services Limited",
+      "opening_date": "2026-08-24",
+      "listing_date": "2026-09-01",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "SMCG04:2026-10-05",
+      "observations": [
+        {
+          "symbol": "SMCG04",
+          "company": "SMC Global Securities Limited",
+          "opening_date": "2026-10-05",
+          "closing_date": "2026-10-09",
+          "listing_date": null,
+          "security_type": "DEBT",
+          "source_feed": "past"
+        },
+        {
+          "symbol": "SMCG04",
+          "company": "SMC Global Securities Limited",
+          "opening_date": "2026-10-05",
+          "closing_date": "2026-10-09",
+          "listing_date": null,
+          "security_type": "DEBT",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "SMCG04",
+      "company": "SMC Global Securities Limited",
+      "opening_date": "2026-10-05",
+      "listing_date": null,
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "SMT:2026-10-15",
+      "observations": [
+        {
+          "symbol": "SMT",
+          "company": "Sahajanand Medical Technologies Limited",
+          "opening_date": "2026-10-15",
+          "closing_date": "2026-10-19",
+          "listing_date": "2026-10-23",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "SMT",
+      "company": "Sahajanand Medical Technologies Limited",
+      "opening_date": "2026-10-15",
+      "listing_date": "2026-10-23",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "SONA:2026-09-17",
+      "observations": [
+        {
+          "symbol": "SONA",
+          "company": "Sonaselection India Limited",
+          "opening_date": "2026-09-17",
+          "closing_date": "2026-09-21",
+          "listing_date": "2026-09-24",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "SONA",
+      "company": "Sonaselection India Limited",
+      "opening_date": "2026-09-17",
+      "listing_date": "2026-09-24",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "SPCON:2026-03-06",
+      "observations": [
+        {
+          "symbol": "SPCON",
+          "company": "Srinibas Pradhan Constructions Limited",
+          "opening_date": "2026-03-06",
+          "closing_date": "2026-03-10",
+          "listing_date": "2026-03-13",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "SPCON",
+      "company": "Srinibas Pradhan Constructions Limited",
+      "opening_date": "2026-03-06",
+      "listing_date": "2026-03-13",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "SPECTRAA:2026-09-17",
+      "observations": [
+        {
+          "symbol": "SPECTRAA",
+          "company": "SpectraA Technology Solutions Limited",
+          "opening_date": "2026-09-17",
+          "closing_date": "2026-09-21",
+          "listing_date": "2026-09-24",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "SPECTRAA",
+      "company": "SpectraA Technology Solutions Limited",
+      "opening_date": "2026-09-17",
+      "listing_date": "2026-09-24",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "SPGCL:2026-06-24",
+      "observations": [
+        {
+          "symbol": "SPGCL",
+          "company": "Sri Priyanka Geo Commex Limited-Issue Withdrawn",
+          "opening_date": "2026-06-24",
+          "closing_date": "2026-06-29",
+          "listing_date": null,
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "SPGCL",
+      "company": "Sri Priyanka Geo Commex Limited-Issue Withdrawn",
+      "opening_date": "2026-06-24",
+      "listing_date": null,
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "SRIT:2026-09-28",
+      "observations": [
+        {
+          "symbol": "SRIT",
+          "company": "Srit India Limited",
+          "opening_date": "2026-09-28",
+          "closing_date": "2026-09-30",
+          "listing_date": "2026-10-06",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "SRIT",
+      "company": "Srit India Limited",
+      "opening_date": "2026-09-28",
+      "listing_date": "2026-10-06",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "SRTL:2026-02-23",
+      "observations": [
+        {
+          "symbol": "SRTL",
+          "company": "Shree Ram Twistex Limited",
+          "opening_date": "2026-02-23",
+          "closing_date": "2026-02-25",
+          "listing_date": "2026-03-02",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "SRTL",
+      "company": "Shree Ram Twistex Limited",
+      "opening_date": "2026-02-23",
+      "listing_date": "2026-03-02",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "SSRETAIL:2026-09-16",
+      "observations": [
+        {
+          "symbol": "SSRETAIL",
+          "company": "SS Retail Limited",
+          "opening_date": "2026-09-16",
+          "closing_date": "2026-09-18",
+          "listing_date": "2026-09-23",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "SSRETAIL",
+      "company": "SS Retail Limited",
+      "opening_date": "2026-09-16",
+      "listing_date": "2026-09-23",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "STEAMHOUSE:2026-09-09",
+      "observations": [
+        {
+          "symbol": "STEAMHOUSE",
+          "company": "Steamhouse India Limited",
+          "opening_date": "2026-09-09",
+          "closing_date": "2026-09-11",
+          "listing_date": "2026-09-17",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "STEAMHOUSE",
+      "company": "Steamhouse India Limited",
+      "opening_date": "2026-09-09",
+      "listing_date": "2026-09-17",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "STRIDERS:2026-02-26",
+      "observations": [
+        {
+          "symbol": "STRIDERS",
+          "company": "Striders Impex Limited",
+          "opening_date": "2026-02-26",
+          "closing_date": "2026-03-02",
+          "listing_date": "2026-03-06",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "STRIDERS",
+      "company": "Striders Impex Limited",
+      "opening_date": "2026-02-26",
+      "listing_date": "2026-03-06",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "SUMAX:2026-08-25",
+      "observations": [
+        {
+          "symbol": "SUMAX",
+          "company": "Sumax Engineering Limited",
+          "opening_date": "2026-08-25",
+          "closing_date": "2026-08-28",
+          "listing_date": "2026-09-02",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "SUMAX",
+      "company": "Sumax Engineering Limited",
+      "opening_date": "2026-08-25",
+      "listing_date": "2026-09-02",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "SUNSHINE:2026-08-18",
+      "observations": [
+        {
+          "symbol": "SUNSHINE",
+          "company": "Sunshine Pictures Limited",
+          "opening_date": "2026-08-18",
+          "closing_date": "2026-08-20",
+          "listing_date": "2026-08-25",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "SUNSHINE",
+      "company": "Sunshine Pictures Limited",
+      "opening_date": "2026-08-18",
+      "listing_date": "2026-08-25",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "SWASTIKAIN:2026-09-23",
+      "observations": [
+        {
+          "symbol": "SWASTIKAIN",
+          "company": "Swastika Infra Limited",
+          "opening_date": "2026-09-23",
+          "closing_date": "2026-09-25",
+          "listing_date": "2026-09-30",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "SWASTIKAIN",
+      "company": "Swastika Infra Limited",
+      "opening_date": "2026-09-23",
+      "listing_date": "2026-09-30",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "SYMBIOTEC:2026-08-24",
+      "observations": [
+        {
+          "symbol": "SYMBIOTEC",
+          "company": "Symbiotec Pharmalab Limited",
+          "opening_date": "2026-08-24",
+          "closing_date": "2026-08-27",
+          "listing_date": "2026-09-01",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "SYMBIOTEC",
+      "company": "Symbiotec Pharmalab Limited",
+      "opening_date": "2026-08-24",
+      "listing_date": "2026-09-01",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "TEAMTECH:2026-05-19",
+      "observations": [
+        {
+          "symbol": "TEAMTECH",
+          "company": "Teamtech Formwork Solutions Limited",
+          "opening_date": "2026-05-19",
+          "closing_date": "2026-05-21",
+          "listing_date": "2026-05-26",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "TEAMTECH",
+      "company": "Teamtech Formwork Solutions Limited",
+      "opening_date": "2026-05-19",
+      "listing_date": "2026-05-26",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "TECHNOCRAF:2026-08-07",
+      "observations": [
+        {
+          "symbol": "TECHNOCRAF",
+          "company": "Technocraft Ventures Limited",
+          "opening_date": "2026-08-07",
+          "closing_date": "2026-08-11",
+          "listing_date": "2026-08-14",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "TECHNOCRAF",
+      "company": "Technocraft Ventures Limited",
+      "opening_date": "2026-08-07",
+      "listing_date": "2026-08-14",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "TEJA:2026-06-30",
+      "observations": [
+        {
+          "symbol": "TEJA",
+          "company": "Teja Engineering Industries Limited",
+          "opening_date": "2026-06-30",
+          "closing_date": "2026-07-02",
+          "listing_date": "2026-07-07",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "TEJA",
+      "company": "Teja Engineering Industries Limited",
+      "opening_date": "2026-06-30",
+      "listing_date": "2026-07-07",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "TEMPSENS:2026-08-20",
+      "observations": [
+        {
+          "symbol": "TEMPSENS",
+          "company": "Tempsens Instruments (India) Limited",
+          "opening_date": "2026-08-20",
+          "closing_date": "2026-08-24",
+          "listing_date": "2026-08-28",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "TEMPSENS",
+      "company": "Tempsens Instruments (India) Limited",
+      "opening_date": "2026-08-20",
+      "listing_date": "2026-08-28",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "TMCINDIA:2026-12-04",
+      "observations": [
+        {
+          "symbol": "TMCINDIA",
+          "company": "TMC Transformers (India) Limited",
+          "opening_date": "2026-12-04",
+          "closing_date": "2026-12-08",
+          "listing_date": null,
+          "security_type": "Equity",
+          "source_feed": "current"
+        }
+      ],
+      "symbol": "TMCINDIA",
+      "company": "TMC Transformers (India) Limited",
+      "opening_date": "2026-12-04",
+      "listing_date": null,
+      "decision": "pending_review",
+      "forecast_status": "final_basis_notice_unavailable",
+      "classification": "confirmed_NSE_mainboard_IPO",
+      "basis_links": []
+    },
+    {
+      "candidate_key": "TONBO:2026-10-15",
+      "observations": [
+        {
+          "symbol": "TONBO",
+          "company": "Tonbo Imaging India Limited",
+          "opening_date": "2026-10-15",
+          "closing_date": "2026-10-19",
+          "listing_date": "2026-10-23",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "TONBO",
+      "company": "Tonbo Imaging India Limited",
+      "opening_date": "2026-10-15",
+      "listing_date": "2026-10-23",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "TRAVELPLUS:2026-12-04",
+      "observations": [
+        {
+          "symbol": "TRAVELPLUS",
+          "company": "Travelstack Tech Limited",
+          "opening_date": "2026-12-04",
+          "closing_date": "2026-12-08",
+          "listing_date": null,
+          "security_type": "Equity",
+          "source_feed": "current"
+        }
+      ],
+      "symbol": "TRAVELPLUS",
+      "company": "Travelstack Tech Limited",
+      "opening_date": "2026-12-04",
+      "listing_date": null,
+      "decision": "pending_review",
+      "forecast_status": "final_basis_notice_unavailable",
+      "classification": "confirmed_NSE_mainboard_IPO",
+      "basis_links": []
+    },
+    {
+      "candidate_key": "TURTLEMINT:2026-06-19",
+      "observations": [
+        {
+          "symbol": "TURTLEMINT",
+          "company": "Turtlemint Fintech Solutions Limited",
+          "opening_date": "2026-06-19",
+          "closing_date": "2026-06-23",
+          "listing_date": "2026-06-29",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "TURTLEMINT",
+      "company": "Turtlemint Fintech Solutions Limited",
+      "opening_date": "2026-06-19",
+      "listing_date": "2026-06-29",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "UTKAL:2026-06-10",
+      "observations": [
+        {
+          "symbol": "UTKAL",
+          "company": "Utkal Speciality Industries India Limited",
+          "opening_date": "2026-06-10",
+          "closing_date": "2026-06-12",
+          "listing_date": "2026-06-17",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "UTKAL",
+      "company": "Utkal Speciality Industries India Limited",
+      "opening_date": "2026-06-10",
+      "listing_date": "2026-06-17",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "VALUE360:2026-05-04",
+      "observations": [
+        {
+          "symbol": "VALUE360",
+          "company": "Value 360 Communications Limited",
+          "opening_date": "2026-05-04",
+          "closing_date": "2026-05-06",
+          "listing_date": "2026-05-11",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "VALUE360",
+      "company": "Value 360 Communications Limited",
+      "opening_date": "2026-05-04",
+      "listing_date": "2026-05-11",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "VARMORA:2026-09-22",
+      "observations": [
+        {
+          "symbol": "VARMORA",
+          "company": "Varmora Granito Limited",
+          "opening_date": "2026-09-22",
+          "closing_date": "2026-09-24",
+          "listing_date": "2026-09-29",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "VARMORA",
+      "company": "Varmora Granito Limited",
+      "opening_date": "2026-09-22",
+      "listing_date": "2026-09-29",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "VEEGALAND:2026-09-10",
+      "observations": [
+        {
+          "symbol": "VEEGALAND",
+          "company": "Veegaland Developers Limited",
+          "opening_date": "2026-09-10",
+          "closing_date": "2026-09-15",
+          "listing_date": "2026-09-18",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "VEEGALAND",
+      "company": "Veegaland Developers Limited",
+      "opening_date": "2026-09-10",
+      "listing_date": "2026-09-18",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "VICTORYEV:2026-01-07",
+      "observations": [
+        {
+          "symbol": "VICTORYEV",
+          "company": "Victory Electric Vehicles International Limited",
+          "opening_date": "2026-01-07",
+          "closing_date": "2026-01-09",
+          "listing_date": "2026-01-14",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "VICTORYEV",
+      "company": "Victory Electric Vehicles International Limited",
+      "opening_date": "2026-01-07",
+      "listing_date": "2026-01-14",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "VINOD:2026-09-09",
+      "observations": [
+        {
+          "symbol": "VINOD",
+          "company": "Vinod Texworld Limited",
+          "opening_date": "2026-09-09",
+          "closing_date": "2026-09-11",
+          "listing_date": "2026-09-17",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "VINOD",
+      "company": "Vinod Texworld Limited",
+      "opening_date": "2026-09-09",
+      "listing_date": "2026-09-17",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "VIVIDEL:2026-03-25",
+      "observations": [
+        {
+          "symbol": "VIVIDEL",
+          "company": "Vivid Electromech Limited",
+          "opening_date": "2026-03-25",
+          "closing_date": "2026-03-30",
+          "listing_date": "2026-04-07",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "VIVIDEL",
+      "company": "Vivid Electromech Limited",
+      "opening_date": "2026-03-25",
+      "listing_date": "2026-04-07",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "VMOBILE:2026-06-30",
+      "observations": [
+        {
+          "symbol": "VMOBILE",
+          "company": "Vinit Mobile Limited",
+          "opening_date": "2026-06-30",
+          "closing_date": "2026-07-02",
+          "listing_date": "2026-07-07",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "VMOBILE",
+      "company": "Vinit Mobile Limited",
+      "opening_date": "2026-06-30",
+      "listing_date": "2026-07-07",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "VNL:2026-09-30",
+      "observations": [
+        {
+          "symbol": "VNL",
+          "company": "Vishal Nirmiti Limited",
+          "opening_date": "2026-09-30",
+          "closing_date": "2026-10-05",
+          "listing_date": "2026-10-08",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "VNL",
+      "company": "Vishal Nirmiti Limited",
+      "opening_date": "2026-09-30",
+      "listing_date": "2026-10-08",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "VPFL:2026-11-02",
+      "observations": [
+        {
+          "symbol": "VPFL",
+          "company": "Vedant Poly Fabs Limited",
+          "opening_date": "2026-11-02",
+          "closing_date": "2026-11-04",
+          "listing_date": "2026-11-09",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "VPFL",
+      "company": "Vedant Poly Fabs Limited",
+      "opening_date": "2026-11-02",
+      "listing_date": "2026-11-09",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "WATRANA:2026-11-19",
+      "observations": [
+        {
+          "symbol": "WATRANA",
+          "company": "Watrana Rentals Limited",
+          "opening_date": "2026-11-19",
+          "closing_date": "2026-11-23",
+          "listing_date": "2026-11-27",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "WATRANA",
+      "company": "Watrana Rentals Limited",
+      "opening_date": "2026-11-19",
+      "listing_date": "2026-11-27",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "XTRANET:2026-07-23",
+      "observations": [
+        {
+          "symbol": "XTRANET",
+          "company": "Xtranet Technologies Limited",
+          "opening_date": "2026-07-23",
+          "closing_date": "2026-07-27",
+          "listing_date": "2026-07-30",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "XTRANET",
+      "company": "Xtranet Technologies Limited",
+      "opening_date": "2026-07-23",
+      "listing_date": "2026-07-30",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    },
+    {
+      "candidate_key": "YAAP:2026-02-25",
+      "observations": [
+        {
+          "symbol": "YAAP",
+          "company": "Yaap Digital Limited",
+          "opening_date": "2026-02-25",
+          "closing_date": "2026-02-27",
+          "listing_date": "2026-03-05",
+          "security_type": "SME",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "YAAP",
+      "company": "Yaap Digital Limited",
+      "opening_date": "2026-02-25",
+      "listing_date": "2026-03-05",
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "YOGIRAJ:2026-12-07",
+      "observations": [
+        {
+          "symbol": "YOGIRAJ",
+          "company": "Yogiraj Powertech Limited",
+          "opening_date": "2026-12-07",
+          "closing_date": "2026-12-09",
+          "listing_date": null,
+          "security_type": "SME",
+          "source_feed": "upcoming"
+        }
+      ],
+      "symbol": "YOGIRAJ",
+      "company": "Yogiraj Powertech Limited",
+      "opening_date": "2026-12-07",
+      "listing_date": null,
+      "decision": "out_of_scope",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "not_confirmed"
+    },
+    {
+      "candidate_key": "ZETWERK:2026-10-15",
+      "observations": [
+        {
+          "symbol": "ZETWERK",
+          "company": "Zetwerk Manufacturing Businesses Limited",
+          "opening_date": "2026-10-15",
+          "closing_date": "2026-10-19",
+          "listing_date": "2026-10-23",
+          "security_type": "Equity",
+          "source_feed": "past"
+        }
+      ],
+      "symbol": "ZETWERK",
+      "company": "Zetwerk Manufacturing Businesses Limited",
+      "opening_date": "2026-10-15",
+      "listing_date": "2026-10-23",
+      "decision": "pending_review",
+      "forecast_status": "no_forecast_recorded",
+      "classification": "confirmed_NSE_mainboard_IPO"
+    }
+  ],
+  "status": "complete_capture",
+  "universe_complete": false,
+  "manifest_hash": "f5b15a1d554879458b7af3003c1be3722262567d11210107a4836e43f39a07df"
+}

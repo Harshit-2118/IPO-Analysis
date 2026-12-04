@@ -46,3 +46,5 @@ A separate [reviewed extension](docs/uncertainty/README.md) adds 62 IPOs (23 in 
 ## V2.2 coverage census
 
 The platform adds 65 reviewed 2026 IPOs, covering all twelve months and bringing the 2026 reviewed set to 91 of 110 classified dated mainboard register entries. Every official issue-feed row has a decision. All 747 legacy rows now trace to a raw repository file and LF-normalized SHA-256; 62 have primary-source comparisons. Original provider attribution remains unverified. See [coverage and provenance](docs/coverage/README.md) and the [registered prospective protocol](docs/prospective/README.md).
+
+The 5 December 2026 recovery adds seven previously excluded records after date/layout extraction fixes and source review: 72 coverage-extension records, 98/110 scoped 2026 IPOs, and 160 reviewed records overall. Twelve exclusions and original-provider uncertainty remain explicit. See `docs/coverage/recovery.json` for prior decisions, source/page hashes and review evidence.

@@ -1,6 +1,6 @@
 {
   "study_id": "ipo-atlas-prospective-v1",
-  "asof": "2026-12-04T13:55:07.607588+00:00",
+  "asof": "2026-12-04T19:52:50.121113+00:00",
   "universe_complete": false,
   "forecast_count": 0,
   "resolved_count": 0,
@@ -35,7 +35,7 @@
       "interval_score_pp": null
     }
   ],
-  "eligible_observed_candidates": 10,
+  "eligible_observed_candidates": 8,
   "missing_forecasts": [
     {
       "candidate_key": "ENCUBE:2026-12-03",
@@ -62,14 +62,6 @@
       "status": "awaiting_final_facts_review_or_listing_date"
     },
     {
-      "candidate_key": "MONOMARK:2026-12-02",
-      "status": "awaiting_final_facts_review_or_listing_date"
-    },
-    {
-      "candidate_key": "SWARA:2026-12-02",
-      "status": "awaiting_final_facts_review_or_listing_date"
-    },
-    {
       "candidate_key": "TMCINDIA:2026-12-04",
       "status": "awaiting_final_facts_review_or_listing_date"
     },
@@ -80,11 +72,57 @@
   ],
   "duplicate_publications_ignored": [],
   "promotion_status": "insufficient_evidence",
-  "status": "registered_pending_default_branch_workflow_activation",
-  "protocol_commit": "68560330db13dce70aac86a1d475521a4de43e48",
-  "scheduler": "17 1,13 * * * (UTC; default branch after merge)",
-  "initial_capture_status": "complete_capture",
-  "current_observed_candidates": 209,
-  "discovery_errors": [],
-  "protocol_initial_commit": "4cb8363a7dcf4d32bc14b0586c06691b31479226"
+  "failures": [
+    {
+      "capture_asset": 833656991,
+      "feed": "current",
+      "error": "The read operation timed out"
+    },
+    {
+      "capture_asset": 833656991,
+      "feed": "upcoming",
+      "error": "The read operation timed out"
+    },
+    {
+      "capture_asset": 833656991,
+      "feed": "past",
+      "error": "The read operation timed out"
+    },
+    {
+      "capture_asset": 833656991,
+      "feed": "advertisements",
+      "error": "The read operation timed out"
+    },
+    {
+      "capture_asset": 833693532,
+      "feed": "current",
+      "error": "Both official feed hosts failed: [{\"url\": \"https://www.nseindia.com/api/ipo-current-issue\", \"status\": \"failed\", \"error\": \"The read operation timed out\"}, {\"url\": \"https://www.nseindia.in/api/ipo-current-issue\", \"status\": \"failed\", \"error\": \"The read operation timed out\"}]"
+    },
+    {
+      "capture_asset": 833693532,
+      "feed": "upcoming",
+      "error": "Both official feed hosts failed: [{\"url\": \"https://www.nseindia.com/api/all-upcoming-issues?category=ipo\", \"status\": \"failed\", \"error\": \"The read operation timed out\"}, {\"url\": \"https://www.nseindia.in/api/all-upcoming-issues?category=ipo\", \"status\": \"failed\", \"error\": \"The read operation timed out\"}]"
+    },
+    {
+      "capture_asset": 833693532,
+      "feed": "past",
+      "error": "Both official feed hosts failed: [{\"url\": \"https://www.nseindia.com/api/public-past-issues?from_date=01-01-2026&to_date=04-12-2026\", \"status\": \"failed\", \"error\": \"The read operation timed out\"}, {\"url\": \"https://www.nseindia.in/api/public-past-issues?from_date=01-01-2026&to_date=04-12-2026\", \"status\": \"failed\", \"error\": \"The read operation timed out\"}]"
+    },
+    {
+      "capture_asset": 833693532,
+      "feed": "advertisements",
+      "error": "Both official feed hosts failed: [{\"url\": \"https://www.nseindia.com/api/public-issue-advertisement?from_date=01-01-2020&to_date=04-12-2026\", \"status\": \"failed\", \"error\": \"The read operation timed out\"}, {\"url\": \"https://www.nseindia.in/api/public-issue-advertisement?from_date=01-01-2020&to_date=04-12-2026\", \"status\": \"failed\", \"error\": \"The read operation timed out\"}]"
+    }
+  ],
+  "outcome_sources": [],
+  "forecasts": [],
+  "candidate_count": 207,
+  "status": "source_collection_active_waiting_for_final_inputs",
+  "current_capture_status": "complete_capture",
+  "current_observed_candidates": 207,
+  "archived_incomplete_capture_count": 2,
+  "scheduler": "17 1,13 * * * (UTC; default branch active)",
+  "publication_verified_at": "2026-12-04T19:56:07.924452+00:00",
+  "latest_run_url": "https://github.com/Harshit-2118/IPO-Analysis/actions/runs/47412727696",
+  "release_url": "https://github.com/Harshit-2118/IPO-Analysis/releases/tag/ipo-atlas-prospective-v1"
 }

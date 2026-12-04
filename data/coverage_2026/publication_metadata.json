@@ -993,5 +993,215 @@
     "last_modified": "Thu, 13 Aug 2026 13:46:53 GMT",
     "status": "downloaded",
     "content_length": "512569"
+  },
+  {
+    "last_modified": "Tue, 27 Oct 2026 12:35:41 GMT",
+    "content_length": "673193",
+    "etag": "W/\"673193-1793104541363\"",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.in/corporate/IPO_27102026180507_BOAAd.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "checked_utc": "2026-12-04T13:50:58.2819867Z",
+    "url": "https://nsearchives.nseindia.in/corporate/IPO_27102026180507_BOAAd.pdf",
+    "symbol": "PARASHLTH",
+    "status": "downloaded",
+    "previous_attempts": {
+      "symbol": "PARASHLTH",
+      "url": "https://nsearchives.nseindia.com/corporate/ADV_INE661T01029_27OCT2026.pdf",
+      "etag": "W/\"673193-1793106905424\"",
+      "attempts": [
+        {
+          "status": "downloaded",
+          "url": "https://nsearchives.nseindia.com/corporate/ADV_INE661T01029_27OCT2026.pdf"
+        }
+      ],
+      "status": "downloaded",
+      "last_modified": "Tue, 27 Oct 2026 13:15:05 GMT",
+      "content_length": "673193",
+      "checked_utc": "2026-12-04T13:36:10.2623505Z"
+    }
+  },
+  {
+    "last_modified": "Tue, 22 Sep 2026 13:38:17 GMT",
+    "content_length": "1474800",
+    "etag": "W/\"1474800-1790084297117\"",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.in/corporate/IPO_22092026190727_BOA.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "checked_utc": "2026-12-04T13:51:18.2483068Z",
+    "url": "https://nsearchives.nseindia.in/corporate/IPO_22092026190727_BOA.pdf",
+    "symbol": "HEROMOTORS",
+    "status": "downloaded",
+    "previous_attempts": {
+      "symbol": "HEROMOTORS",
+      "url": "https://nsearchives.nseindia.com/corporate/ADV_INE012G01022_22SEP2026.pdf",
+      "etag": "W/\"1474800-1790087435201\"",
+      "attempts": [
+        {
+          "status": "downloaded",
+          "url": "https://nsearchives.nseindia.com/corporate/ADV_INE012G01022_22SEP2026.pdf"
+        }
+      ],
+      "status": "downloaded",
+      "last_modified": "Tue, 22 Sep 2026 14:30:35 GMT",
+      "content_length": "1474800",
+      "checked_utc": "2026-12-04T13:38:41.3658716Z"
+    }
+  },
+  {
+    "last_modified": "Wed, 02 Sep 2026 12:33:17 GMT",
+    "content_length": "1500391",
+    "etag": "W/\"1500391-1788352397349\"",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.in/corporate/IPO_02092026180309_BOA.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "checked_utc": "2026-12-04T13:50:51.8271340Z",
+    "url": "https://nsearchives.nseindia.in/corporate/IPO_02092026180309_BOA.pdf",
+    "symbol": "LUMINO",
+    "status": "downloaded",
+    "previous_attempts": {
+      "symbol": "LUMINO",
+      "url": "https://nsearchives.nseindia.com/corporate/ADV_INE185Q01025_02SEP2026.pdf",
+      "etag": "W/\"1500391-1788354034594\"",
+      "attempts": [
+        {
+          "status": "downloaded",
+          "url": "https://nsearchives.nseindia.com/corporate/ADV_INE185Q01025_02SEP2026.pdf"
+        }
+      ],
+      "status": "downloaded",
+      "last_modified": "Wed, 02 Sep 2026 13:00:34 GMT",
+      "content_length": "1500391",
+      "checked_utc": "2026-12-04T13:39:55.0418163Z"
+    }
+  },
+  {
+    "last_modified": "Fri, 14 Aug 2026 13:24:18 GMT",
+    "content_length": "834628",
+    "etag": "W/\"834628-1786713858979\"",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.in/corporate/IPO_14082026184810_BOA.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "checked_utc": "2026-12-04T13:51:04.6578301Z",
+    "url": "https://nsearchives.nseindia.in/corporate/IPO_14082026184810_BOA.pdf",
+    "symbol": "DHOOTTRANS",
+    "status": "downloaded",
+    "previous_attempts": {
+      "symbol": "DHOOTTRANS",
+      "url": "https://nsearchives.nseindia.com/corporate/ADV_INE01NH01023_14AUG2026.pdf",
+      "etag": "W/\"834628-1786717806967\"",
+      "attempts": [
+        {
+          "status": "downloaded",
+          "url": "https://nsearchives.nseindia.com/corporate/ADV_INE01NH01023_14AUG2026.pdf"
+        }
+      ],
+      "status": "downloaded",
+      "last_modified": "Fri, 14 Aug 2026 14:30:06 GMT",
+      "content_length": "834628",
+      "checked_utc": "2026-12-04T13:40:12.1307249Z"
+    }
+  },
+  {
+    "last_modified": "Wed, 05 Aug 2026 10:53:52 GMT",
+    "content_length": "572351",
+    "etag": "W/\"572351-1785927232688\"",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.in/corporate/IPO_05082026162344_BOA.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "checked_utc": "2026-12-04T13:51:06.7623965Z",
+    "url": "https://nsearchives.nseindia.in/corporate/IPO_05082026162344_BOA.pdf",
+    "symbol": "MVELECTRO",
+    "status": "downloaded",
+    "previous_attempts": {
+      "symbol": "MVELECTRO",
+      "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0OWZ01020_05AUG2026.pdf",
+      "etag": "W/\"572351-1785935106378\"",
+      "attempts": [
+        {
+          "status": "downloaded",
+          "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0OWZ01020_05AUG2026.pdf"
+        }
+      ],
+      "status": "downloaded",
+      "last_modified": "Wed, 05 Aug 2026 13:05:06 GMT",
+      "content_length": "572351",
+      "checked_utc": "2026-12-04T13:40:31.0463220Z"
+    }
+  },
+  {
+    "last_modified": "Mon, 02 Nov 2026 11:50:03 GMT",
+    "content_length": "1730777",
+    "etag": "W/\"1730777-1793620203721\"",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.in/corporate/IPO_02112026171955_BasisofAllotmentAd.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "checked_utc": "2026-12-04T13:50:53.9831393Z",
+    "url": "https://nsearchives.nseindia.in/corporate/IPO_02112026171955_BasisofAllotmentAd.pdf",
+    "symbol": "BLSPOLY",
+    "status": "downloaded",
+    "previous_attempts": {
+      "symbol": "BLSPOLY",
+      "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0ZCQ01019_02NOV2026.pdf",
+      "etag": "W/\"1730777-1793623510182\"",
+      "attempts": [
+        {
+          "status": "downloaded",
+          "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0ZCQ01019_02NOV2026.pdf"
+        }
+      ],
+      "status": "downloaded",
+      "last_modified": "Mon, 02 Nov 2026 12:45:10 GMT",
+      "content_length": "1730777",
+      "checked_utc": "2026-12-04T13:36:47.2919522Z"
+    }
+  },
+  {
+    "last_modified": "Thu, 23 Jul 2026 12:33:40 GMT",
+    "content_length": "521232",
+    "etag": "W/\"521232-1784810020160\"",
+    "attempts": [
+      {
+        "url": "https://nsearchives.nseindia.in/corporate/IPO_23072026180334_BasisofallotmentAdCaliberIPO.pdf",
+        "status": "downloaded"
+      }
+    ],
+    "checked_utc": "2026-12-04T13:51:07.8460875Z",
+    "url": "https://nsearchives.nseindia.in/corporate/IPO_23072026180334_BasisofallotmentAdCaliberIPO.pdf",
+    "symbol": "CMLL",
+    "status": "downloaded",
+    "previous_attempts": {
+      "symbol": "CMLL",
+      "url": "https://nsearchives.nseindia.com/corporate/ADV_INE11XY01018_23JUL2026.pdf",
+      "etag": "W/\"521232-1784811305174\"",
+      "attempts": [
+        {
+          "status": "downloaded",
+          "url": "https://nsearchives.nseindia.com/corporate/ADV_INE11XY01018_23JUL2026.pdf"
+        }
+      ],
+      "status": "downloaded",
+      "last_modified": "Thu, 23 Jul 2026 12:55:05 GMT",
+      "content_length": "521232",
+      "checked_utc": "2026-12-04T13:40:40.3118109Z"
+    }
   }
 ]

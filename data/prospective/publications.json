@@ -1,0 +1,53 @@
+{
+  "repository": "Harshit-2118/IPO-Analysis",
+  "release_tag": "ipo-atlas-prospective-v1",
+  "release_url": "https://github.com/Harshit-2118/IPO-Analysis/releases/tag/ipo-atlas-prospective-v1",
+  "verified_at": "2026-12-04T19:56:07.924452+00:00",
+  "latest_successful_run": 47412727696,
+  "latest_run_url": "https://github.com/Harshit-2118/IPO-Analysis/actions/runs/47412727696",
+  "source_archive": {
+    "id": 833712171,
+    "name": "capture-47412727696-f5b15a1d55487945.zip",
+    "digest": "sha256:cffcac32bf52b19480d347a300676f07c1301c7fe83bd7bbad2424c5eb3ea8d1",
+    "created_at": "2026-12-04T19:52:49Z",
+    "browser_download_url": "https://github.com/Harshit-2118/IPO-Analysis/releases/download/ipo-atlas-prospective-v1/capture-47412727696-f5b15a1d55487945.zip",
+    "size": 87428
+  },
+  "files": {
+    "latest_capture.json": {
+      "id": 833712173,
+      "name": "census-47412727696-f5b15a1d55487945.json",
+      "digest": "sha256:56a2461c6e6370ea509123c2f88a613661156877143ab414f4037dc1129bbd6e",
+      "created_at": "2026-12-04T19:52:49Z",
+      "browser_download_url": "https://github.com/Harshit-2118/IPO-Analysis/releases/download/ipo-atlas-prospective-v1/census-47412727696-f5b15a1d55487945.json",
+      "size": 146416
+    },
+    "latest_monitor.json": {
+      "id": 833712316,
+      "name": "monitor-47412727696-1.json",
+      "digest": "sha256:a843cbed3d948b55ec901322152f87e6f58ee66aa706f365bc488732044f38fe",
+      "created_at": "2026-12-04T19:52:52Z",
+      "browser_download_url": "https://github.com/Harshit-2118/IPO-Analysis/releases/download/ipo-atlas-prospective-v1/monitor-47412727696-1.json",
+      "size": 4259
+    }
+  },
+  "prior_incomplete_census_assets": [
+    {
+      "id": 833656991,
+      "name": "census-47409402719-0113c377251d9235.json",
+      "digest": "sha256:9cbb9f50130047c80090ca8e3c651529c0b7d610854c4e136c14f8dfc7a96428",
+      "created_at": "2026-12-04T19:36:09Z",
+      "browser_download_url": "https://github.com/Harshit-2118/IPO-Analysis/releases/download/ipo-atlas-prospective-v1/census-47409402719-0113c377251d9235.json",
+      "size": 811
+    },
+    {
+      "id": 833693532,
+      "name": "census-47410862577-ffb15aed70b16f63.json",
+      "digest": "sha256:0a71326fc2cdb8ea53651096fcf203c72bc8f3dcc6c5d28ebb5fa4a8ba379e61",
+      "created_at": "2026-12-04T19:46:58Z",
+      "browser_download_url": "https://github.com/Harshit-2118/IPO-Analysis/releases/download/ipo-atlas-prospective-v1/census-47410862577-ffb15aed70b16f63.json",
+      "size": 2093
+    }
+  ],
+  "verification": "Downloaded SHA-256 matches GitHub asset digests; ZIP capture manifest and all four raw feed hashes match the published census"
+}
