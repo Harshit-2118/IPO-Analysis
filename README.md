@@ -1,4 +1,25 @@
-# Indian IPOs: subscription demand and listing-day gains
+# IPO Atlas — Indian IPO Research & Forecasting
+
+**Explore IPO outcomes, inspect model estimates and trace the source evidence behind each input.**
+
+[Open the interactive app](https://ipo-atlas-harshit-v2.christuniver-9180.chatgpt.site) · [V2 release and reproduction](docs/v2/RELEASE.md) · [Architecture](docs/v2/ARCHITECTURE.md) · [Product requirements](docs/v2/PRD.md)
+
+The v2 research app includes a searchable explorer, source and timing drill-downs, separate chronological model comparisons, a saved-model scenario calculator and a prospective ledger. It keeps the 747 legacy records and 26 primary-source-reviewed records in distinct evidence tracks. Historical estimates are not relabelled as prospective forecasts.
+
+The saved model remains research-only. Original legacy provenance, full feature equivalence, population completeness and calibrated per-IPO uncertainty remain unresolved. No prospective forecasts have been published. [Read the implemented scope and remaining research gates](docs/v2/RELEASE.md).
+
+```bash
+python -m pip install -r requirements-analysis.txt
+python ipo_analysis_pipeline.py
+python -m ipo_platform.build
+python -m unittest discover
+node scripts/test-model.mjs
+python -m ipo_platform.cli serve
+```
+
+Open `http://127.0.0.1:8765`. The hosted app is a read-only static research snapshot; the optional local API and ledger CLI run in Python.
+
+## Historical research foundation
 
 **Can subscription demand help explain and predict listing-day gains?** This project explores Indian IPO records from raw annual files through cleaning, descriptive statistics, visualizations and correlation analysis.
 
@@ -30,7 +51,7 @@ The fixed ten-model benchmark was also rerun after correcting late-December sele
 
 ## Independent 2026 source evaluation
 
-A frozen-model evaluation on **26 IPOs** from January?November 2026 uses official NSE allotment notices and listing-day archives. The conservative blend achieves **13.01 pp MAE**, compared with **16.81** for the historical median and **11.01** for the booster. The cohort contains 21 listing-date clusters and has substantial coverage gaps. No 2026 labels enter model fitting or tuning.
+A frozen-model evaluation on **26 IPOs** from January–November 2026 uses official NSE allotment notices and listing-day archives. The conservative blend achieves **13.01 pp MAE**, compared with **16.81** for the historical median and **11.01** for the booster. The cohort contains 21 listing-date clusters and has substantial coverage gaps. No 2026 labels enter model fitting or tuning.
 
 Every accepted record passes identity, share-count, price-reference and pre-listing archive-metadata checks. Legacy subscription definitions remain partly unresolved, and observed archive modification dates cannot certify exact first publication. [Read the source evidence, coverage, sensitivity results and reproduction steps](EVALUATION_2026.md).
 

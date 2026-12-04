@@ -1,0 +1,71 @@
+{
+  "version": "legacy-centered-huber-research-v1",
+  "status": "research_only",
+  "features": [
+    "Issue_Price",
+    "Issue_Amount_Cr",
+    "QIB_Subscription",
+    "NII_Subscription",
+    "RII_Subscription",
+    "Total_Subscription"
+  ],
+  "contract": "legacy-semantics-unverified",
+  "evaluation_contract": "nse-gross-pre-rejection-anchor-inclusive-v1",
+  "trained_until": "2025-12-15T23:59:59+05:30",
+  "training_n": 743,
+  "training_fingerprint": "b24424f61a713199e00a340a693ed696a5b6199f03c37b8185187cecd804498b",
+  "historical_median": 8.81,
+  "imputation_medians": [
+    245.0,
+    523.07,
+    8.67,
+    14.165,
+    4.99,
+    9.735
+  ],
+  "missing_indicators": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "means": [
+    5.445991139657229,
+    6.178612148026289,
+    2.411460509851248,
+    2.7878535667116555,
+    1.966165342985055,
+    2.502200611249711,
+    0.033584520188637994,
+    0.025188390141478494,
+    0.037316133542931104,
+    0.025188390141478494
+  ],
+  "scales": [
+    1.048690922383365,
+    1.4531799358989597,
+    1.3531719316413677,
+    1.8418894710255944,
+    1.1948656302384735,
+    1.357157704092659,
+    0.1488324409626878,
+    0.12971047225066454,
+    0.1564387385914602,
+    0.12971047225066454
+  ],
+  "coefficients": [
+    -1.2985291247255595,
+    -0.15820938652817876,
+    -6.22170953375428,
+    -5.638232067028035,
+    -3.7630425705376678,
+    30.741553427520937,
+    0.8322182854636245,
+    -1.0599980207319453,
+    1.162325182701115,
+    -1.0599980207318813
+  ],
+  "intercept": 4.814852454165475,
+  "warning": "Legacy training definitions remain unresolved. Scenario estimates are experimental; no calibrated interval is available.",
+  "artifact_hash": "9bfa231fe44f8bb0649e76cc7fbf627d212bd76bc12534887cbffc3e850ee611"
+}

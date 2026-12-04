@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "id": "nse-gross-pre-rejection-anchor-inclusive-v1",
+  "prediction_point": "After required final issue and subscription publication; before listing trading",
+  "feature_definitions": {
+    "QIB_Subscription": "gross applied QIB plus anchor shares / original QIB plus anchor reserved shares",
+    "NII_Subscription": "sum gross NII applied shares / sum original NII reserved shares",
+    "RII_Subscription": "gross retail applied shares / original retail reserved shares",
+    "Total_Subscription": "gross applied shares across included categories / original reserved shares across those categories"
+  },
+  "legacy_policy": "Separate research track; never silently combine gross and accepted bids",
+  "timing_policy": "Retrospective archive metadata is not contemporaneous capture"
+}

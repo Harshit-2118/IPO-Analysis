@@ -1,0 +1,242 @@
+{
+  "status": "exploratory_development_only",
+  "contract": "gross-pre-rejection-anchor-inclusive",
+  "min_training": 10,
+  "eligible_records": 26,
+  "evaluated_records": 14,
+  "selection": "No model promoted; 2026 was already inspected before this experiment",
+  "configuration": "Ridge alpha=10, log1p features, training-only standardization; recent median window=10",
+  "interval_status": "No independently held calibration cohort; no prediction interval claimed",
+  "scores": [
+    {
+      "model": "historical_median",
+      "n": 14,
+      "mae_pp": 14.047201102058256,
+      "rmse_pp": 21.539697085318956,
+      "r2": -0.2678068325035001,
+      "direction_accuracy": 0.42857142857142855
+    },
+    {
+      "model": "recent_median",
+      "n": 14,
+      "mae_pp": 14.31159819345787,
+      "rmse_pp": 20.84412872710205,
+      "r2": -0.1872478673729967,
+      "direction_accuracy": 0.5714285714285714
+    },
+    {
+      "model": "verified_ridge",
+      "n": 14,
+      "mae_pp": 13.292064446239108,
+      "rmse_pp": 15.58688338899824,
+      "r2": 0.33611557872540354,
+      "direction_accuracy": 0.7142857142857143
+    }
+  ],
+  "predictions": [
+    {
+      "symbol": "CMPDI",
+      "Opening Date": "2026-03-20",
+      "Listing Date": "2026-03-30",
+      "actual_gain_pp": -10.43023255813953,
+      "historical_median": -4.70203908895045,
+      "recent_median": -4.70203908895045,
+      "verified_ridge": -6.78927582243261,
+      "training_n": 10,
+      "last_training_listing": "2026-03-19"
+    },
+    {
+      "symbol": "AEROPLANE",
+      "Opening Date": "2026-03-24",
+      "Listing Date": "2026-04-02",
+      "actual_gain_pp": -15.094339622641506,
+      "historical_median": -5.872222222222224,
+      "recent_median": -6.612340619307833,
+      "verified_ridge": -4.208745638927787,
+      "training_n": 11,
+      "last_training_listing": "2026-03-23"
+    },
+    {
+      "symbol": "POWERICA",
+      "Opening Date": "2026-03-24",
+      "Listing Date": "2026-04-02",
+      "actual_gain_pp": -1.2658227848101222,
+      "historical_median": -5.872222222222224,
+      "recent_median": -6.612340619307833,
+      "verified_ridge": -10.801714620885623,
+      "training_n": 11,
+      "last_training_listing": "2026-03-23"
+    },
+    {
+      "symbol": "SAIPARENT",
+      "Opening Date": "2026-03-24",
+      "Listing Date": "2026-04-02",
+      "actual_gain_pp": 3.4948979591836737,
+      "historical_median": -5.872222222222224,
+      "recent_median": -6.612340619307833,
+      "verified_ridge": -13.611409490006217,
+      "training_n": 11,
+      "last_training_listing": "2026-03-23"
+    },
+    {
+      "symbol": "OMPOWER",
+      "Opening Date": "2026-04-09",
+      "Listing Date": "2026-04-17",
+      "actual_gain_pp": 10.502857142857147,
+      "historical_median": -4.70203908895045,
+      "recent_median": -8.53746298837293,
+      "verified_ridge": -1.624000316815116,
+      "training_n": 16,
+      "last_training_listing": "2026-04-02"
+    },
+    {
+      "symbol": "KISSHT",
+      "Opening Date": "2026-04-30",
+      "Listing Date": "2026-05-08",
+      "actual_gain_pp": 22.00584795321636,
+      "historical_median": -3.5318559556786755,
+      "recent_median": -4.309140900601783,
+      "verified_ridge": 9.727567263609764,
+      "training_n": 17,
+      "last_training_listing": "2026-04-17"
+    },
+    {
+      "symbol": "HDFIRE",
+      "Opening Date": "2026-10-13",
+      "Listing Date": "2026-10-21",
+      "actual_gain_pp": 13.191881918819192,
+      "historical_median": -2.398839370244399,
+      "recent_median": 1.1145375871867758,
+      "verified_ridge": 37.7967146092743,
+      "training_n": 18,
+      "last_training_listing": "2026-05-08"
+    },
+    {
+      "symbol": "FUSIONCX",
+      "Opening Date": "2026-10-14",
+      "Listing Date": "2026-10-22",
+      "actual_gain_pp": 0.22491349480968648,
+      "historical_median": -2.398839370244399,
+      "recent_median": 1.1145375871867758,
+      "verified_ridge": 2.0695437676538355,
+      "training_n": 18,
+      "last_training_listing": "2026-05-08"
+    },
+    {
+      "symbol": "BONFIG",
+      "Opening Date": "2026-10-15",
+      "Listing Date": "2026-10-23",
+      "actual_gain_pp": -1.9624573378839605,
+      "historical_median": -2.398839370244399,
+      "recent_median": 1.1145375871867758,
+      "verified_ridge": 21.684273431225325,
+      "training_n": 18,
+      "last_training_listing": "2026-05-08"
+    },
+    {
+      "symbol": "TONBO",
+      "Opening Date": "2026-10-15",
+      "Listing Date": "2026-10-23",
+      "actual_gain_pp": 61.97142857142857,
+      "historical_median": -2.398839370244399,
+      "recent_median": 1.1145375871867758,
+      "verified_ridge": 34.46490815840484,
+      "training_n": 18,
+      "last_training_listing": "2026-05-08"
+    },
+    {
+      "symbol": "ZETWERK",
+      "Opening Date": "2026-10-15",
+      "Listing Date": "2026-10-23",
+      "actual_gain_pp": -8.443708609271528,
+      "historical_median": -2.398839370244399,
+      "recent_median": 1.1145375871867758,
+      "verified_ridge": -0.4272194163967189,
+      "training_n": 18,
+      "last_training_listing": "2026-05-08"
+    },
+    {
+      "symbol": "EDELALTS",
+      "Opening Date": "2026-10-26",
+      "Listing Date": "2026-11-02",
+      "actual_gain_pp": 3.7717717717717703,
+      "historical_median": -1.2658227848101222,
+      "recent_median": 1.85990572699668,
+      "verified_ridge": -5.045893252137795,
+      "training_n": 23,
+      "last_training_listing": "2026-10-23"
+    },
+    {
+      "symbol": "SFCTECH",
+      "Opening Date": "2026-10-27",
+      "Listing Date": "2026-11-03",
+      "actual_gain_pp": 29.121212121212125,
+      "historical_median": -1.2658227848101222,
+      "recent_median": 1.85990572699668,
+      "verified_ridge": 6.554354552005574,
+      "training_n": 23,
+      "last_training_listing": "2026-10-23"
+    },
+    {
+      "symbol": "MAHACOAL",
+      "Opening Date": "2026-11-19",
+      "Listing Date": "2026-11-27",
+      "actual_gain_pp": -2.573529411764708,
+      "historical_median": -0.06976744186046879,
+      "recent_median": 7.137314457314458,
+      "verified_ridge": -6.084817573724124,
+      "training_n": 25,
+      "last_training_listing": "2026-11-03"
+    }
+  ],
+  "skipped": [
+    {
+      "symbol": "BHARATCOAL",
+      "reason": "Fewer than ten available same-contract training outcomes"
+    },
+    {
+      "symbol": "AMAGI",
+      "reason": "Fewer than ten available same-contract training outcomes"
+    },
+    {
+      "symbol": "SHADOWFAX",
+      "reason": "Fewer than ten available same-contract training outcomes"
+    },
+    {
+      "symbol": "AYE",
+      "reason": "Fewer than ten available same-contract training outcomes"
+    },
+    {
+      "symbol": "FRACTAL",
+      "reason": "Fewer than ten available same-contract training outcomes"
+    },
+    {
+      "symbol": "GAUDIUMIVF",
+      "reason": "Fewer than ten available same-contract training outcomes"
+    },
+    {
+      "symbol": "CLEANMAX",
+      "reason": "Fewer than ten available same-contract training outcomes"
+    },
+    {
+      "symbol": "OMNI",
+      "reason": "Fewer than ten available same-contract training outcomes"
+    },
+    {
+      "symbol": "SEDEMAC",
+      "reason": "Fewer than ten available same-contract training outcomes"
+    },
+    {
+      "symbol": "RSL",
+      "reason": "Fewer than ten available same-contract training outcomes"
+    },
+    {
+      "symbol": "INNOVISION",
+      "reason": "Fewer than ten available same-contract training outcomes"
+    },
+    {
+      "symbol": "GSPCROP",
+      "reason": "Fewer than ten available same-contract training outcomes"
+    }
+  ]
+}
