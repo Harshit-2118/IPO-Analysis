@@ -572,7 +572,7 @@
       "listing_date": "2026-02-16",
       "prediction_asof": "2026-02-13T18:29:59+00:00",
       "actual_pp": -0.06976744186046879,
-      "prediction_pp": -5.259021707985909,
+      "prediction_pp": -5.259021707985916,
       "baseline_pp": 22.96577946768059,
       "intervals": [
         {
@@ -582,7 +582,7 @@
           "radius_pp": 30.592671118404166,
           "status": "calibrated",
           "lower_pp": -35.85169282639008,
-          "upper_pp": 25.333649410418257
+          "upper_pp": 25.33364941041825
         },
         {
           "level": 0.9,
@@ -590,8 +590,8 @@
           "rank": 36,
           "radius_pp": 32.28689789801256,
           "status": "calibrated",
-          "lower_pp": -37.54591960599847,
-          "upper_pp": 27.027876190026653
+          "lower_pp": -37.54591960599848,
+          "upper_pp": 27.027876190026646
         }
       ],
       "outside_source_range": [
@@ -635,7 +635,7 @@
       "listing_date": "2026-02-27",
       "prediction_asof": "2026-02-26T18:29:59+00:00",
       "actual_pp": 1.5949367088607724,
-      "prediction_pp": 4.8264550387048395,
+      "prediction_pp": 4.826455038704843,
       "baseline_pp": 22.96577946768059,
       "intervals": [
         {
@@ -644,7 +644,7 @@
           "rank": 32,
           "radius_pp": 30.592671118404166,
           "status": "calibrated",
-          "lower_pp": -25.766216079699326,
+          "lower_pp": -25.766216079699323,
           "upper_pp": 35.419126157109005
         },
         {
@@ -653,7 +653,7 @@
           "rank": 36,
           "radius_pp": 32.28689789801256,
           "status": "calibrated",
-          "lower_pp": -27.460442859307722,
+          "lower_pp": -27.46044285930772,
           "upper_pp": 37.113352936717405
         }
       ],
@@ -665,7 +665,7 @@
       "listing_date": "2026-03-02",
       "prediction_asof": "2026-02-27T18:29:59+00:00",
       "actual_pp": -17.616334283000946,
-      "prediction_pp": -0.8323725328875469,
+      "prediction_pp": -0.8323725328875433,
       "baseline_pp": 22.96577946768059,
       "intervals": [
         {
@@ -674,8 +674,8 @@
           "rank": 32,
           "radius_pp": 30.592671118404166,
           "status": "calibrated",
-          "lower_pp": -31.425043651291713,
-          "upper_pp": 29.76029858551662
+          "lower_pp": -31.42504365129171,
+          "upper_pp": 29.760298585516622
         },
         {
           "level": 0.9,
@@ -683,8 +683,8 @@
           "rank": 36,
           "radius_pp": 32.28689789801256,
           "status": "calibrated",
-          "lower_pp": -33.11927043090011,
-          "upper_pp": 31.454525365125015
+          "lower_pp": -33.1192704309001,
+          "upper_pp": 31.45452536512502
         }
       ],
       "outside_source_range": [
@@ -728,7 +728,7 @@
       "listing_date": "2026-03-11",
       "prediction_asof": "2026-03-10T18:29:59+00:00",
       "actual_pp": 7.3298816568047265,
-      "prediction_pp": 4.575048500656813,
+      "prediction_pp": 4.575048500656809,
       "baseline_pp": 22.96577946768059,
       "intervals": [
         {
@@ -737,7 +737,7 @@
           "rank": 32,
           "radius_pp": 30.592671118404166,
           "status": "calibrated",
-          "lower_pp": -26.017622617747353,
+          "lower_pp": -26.017622617747357,
           "upper_pp": 35.167719619060975
         },
         {
@@ -746,7 +746,7 @@
           "rank": 36,
           "radius_pp": 32.28689789801256,
           "status": "calibrated",
-          "lower_pp": -27.71184939735575,
+          "lower_pp": -27.711849397355753,
           "upper_pp": 36.861946398669375
         }
       ],
@@ -758,7 +758,7 @@
       "listing_date": "2026-03-19",
       "prediction_asof": "2026-03-18T18:29:59+00:00",
       "actual_pp": -7.352459016393443,
-      "prediction_pp": -4.705381432176779,
+      "prediction_pp": -4.705381432176772,
       "baseline_pp": 22.96577946768059,
       "intervals": [
         {
@@ -767,8 +767,8 @@
           "rank": 32,
           "radius_pp": 30.592671118404166,
           "status": "calibrated",
-          "lower_pp": -35.29805255058095,
-          "upper_pp": 25.887289686227387
+          "lower_pp": -35.298052550580934,
+          "upper_pp": 25.887289686227394
         },
         {
           "level": 0.9,
@@ -776,8 +776,8 @@
           "rank": 36,
           "radius_pp": 32.28689789801256,
           "status": "calibrated",
-          "lower_pp": -36.99227933018934,
-          "upper_pp": 27.581516465835783
+          "lower_pp": -36.992279330189334,
+          "upper_pp": 27.58151646583579
         }
       ],
       "outside_source_range": [
@@ -820,7 +820,7 @@
       "listing_date": "2026-03-24",
       "prediction_asof": "2026-03-23T18:29:59+00:00",
       "actual_pp": 11.328125,
-      "prediction_pp": -2.982509524057491,
+      "prediction_pp": -2.982509524057484,
       "baseline_pp": 22.96577946768059,
       "intervals": [
         {
@@ -829,8 +829,8 @@
           "rank": 32,
           "radius_pp": 30.592671118404166,
           "status": "calibrated",
-          "lower_pp": -33.57518064246166,
-          "upper_pp": 27.610161594346675
+          "lower_pp": -33.575180642461646,
+          "upper_pp": 27.610161594346682
         },
         {
           "level": 0.9,
@@ -838,8 +838,8 @@
           "rank": 36,
           "radius_pp": 32.28689789801256,
           "status": "calibrated",
-          "lower_pp": -35.26940742207005,
-          "upper_pp": 29.30438837395507
+          "lower_pp": -35.269407422070046,
+          "upper_pp": 29.304388373955078
         }
       ],
       "outside_source_range": []
@@ -850,7 +850,7 @@
       "listing_date": "2026-03-30",
       "prediction_asof": "2026-03-27T18:29:59+00:00",
       "actual_pp": -10.43023255813953,
-      "prediction_pp": -3.274023391359691,
+      "prediction_pp": -3.274023391359684,
       "baseline_pp": 22.96577946768059,
       "intervals": [
         {
@@ -859,8 +859,8 @@
           "rank": 32,
           "radius_pp": 30.592671118404166,
           "status": "calibrated",
-          "lower_pp": -33.86669450976386,
-          "upper_pp": 27.318647727044475
+          "lower_pp": -33.866694509763846,
+          "upper_pp": 27.318647727044482
         },
         {
           "level": 0.9,
@@ -868,8 +868,8 @@
           "rank": 36,
           "radius_pp": 32.28689789801256,
           "status": "calibrated",
-          "lower_pp": -35.56092128937225,
-          "upper_pp": 29.01287450665287
+          "lower_pp": -35.560921289372246,
+          "upper_pp": 29.012874506652878
         }
       ],
       "outside_source_range": [
@@ -1004,7 +1004,7 @@
       "listing_date": "2026-05-08",
       "prediction_asof": "2026-05-07T18:29:59+00:00",
       "actual_pp": 22.00584795321636,
-      "prediction_pp": 15.15725664770483,
+      "prediction_pp": 15.157256647704829,
       "baseline_pp": 22.96577946768059,
       "intervals": [
         {
@@ -1013,7 +1013,7 @@
           "rank": 32,
           "radius_pp": 30.592671118404166,
           "status": "calibrated",
-          "lower_pp": -15.435414470699335,
+          "lower_pp": -15.435414470699337,
           "upper_pp": 45.749927766108996
         },
         {
@@ -1022,8 +1022,8 @@
           "rank": 36,
           "radius_pp": 32.28689789801256,
           "status": "calibrated",
-          "lower_pp": -17.12964125030773,
-          "upper_pp": 47.444154545717396
+          "lower_pp": -17.129641250307735,
+          "upper_pp": 47.44415454571739
         }
       ],
       "outside_source_range": []
@@ -1034,7 +1034,7 @@
       "listing_date": "2026-10-22",
       "prediction_asof": "2026-10-21T18:29:59+00:00",
       "actual_pp": 0.22491349480968648,
-      "prediction_pp": 7.922322920257258,
+      "prediction_pp": 7.922322920257255,
       "baseline_pp": 22.96577946768059,
       "intervals": [
         {
@@ -1043,8 +1043,8 @@
           "rank": 32,
           "radius_pp": 30.592671118404166,
           "status": "calibrated",
-          "lower_pp": -22.670348198146907,
-          "upper_pp": 38.51499403866143
+          "lower_pp": -22.67034819814691,
+          "upper_pp": 38.51499403866142
         },
         {
           "level": 0.9,
@@ -1052,8 +1052,8 @@
           "rank": 36,
           "radius_pp": 32.28689789801256,
           "status": "calibrated",
-          "lower_pp": -24.364574977755304,
-          "upper_pp": 40.20922081826982
+          "lower_pp": -24.364574977755307,
+          "upper_pp": 40.20922081826981
         }
       ],
       "outside_source_range": []
@@ -1156,7 +1156,7 @@
       "listing_date": "2026-10-23",
       "prediction_asof": "2026-10-22T18:29:59+00:00",
       "actual_pp": -8.443708609271528,
-      "prediction_pp": 1.9143431326305844,
+      "prediction_pp": 1.9143431326305809,
       "baseline_pp": 22.96577946768059,
       "intervals": [
         {
@@ -1165,7 +1165,7 @@
           "rank": 32,
           "radius_pp": 30.592671118404166,
           "status": "calibrated",
-          "lower_pp": -28.67832798577358,
+          "lower_pp": -28.678327985773585,
           "upper_pp": 32.50701425103475
         },
         {
@@ -1174,7 +1174,7 @@
           "rank": 36,
           "radius_pp": 32.28689789801256,
           "status": "calibrated",
-          "lower_pp": -30.372554765381977,
+          "lower_pp": -30.37255476538198,
           "upper_pp": 34.201241030643146
         }
       ],

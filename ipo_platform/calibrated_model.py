@@ -1,5 +1,6 @@
 """Fit on verified 2024 facts, calibrate on 2025, evaluate unchanged 2026 facts."""
 import json
+from copy import deepcopy
 from pathlib import Path
 import numpy as np
 import pandas as pd
@@ -17,7 +18,7 @@ from .uncertainty import calibration_scores, conformal_radius, intervals, interv
 ROOT=Path(__file__).resolve().parents[1]
 
 
-def run():
+def run(*,frozen=None):
     extension,manifest=load_extension()
     design=json.loads((ROOT/'docs/uncertainty/DESIGN.json').read_text(encoding='utf-8'))
     train=extension.loc[extension['Listing Date'].dt.year.eq(2024)].copy()
@@ -48,7 +49,17 @@ def run():
            'warning':'Chronological split calibration; future nominal coverage is not guaranteed under market shift. Retrospective research only.'}
     model_fit_hash=fingerprint(model)
     calibration_rows=[]
-    cal_predicted=estimator.predict(calibration[FEATURES])
+    if frozen is not None:
+        from .inference import predict
+        if fingerprint({k:v for k,v in frozen.items() if k!='artifact_hash'})!=frozen['artifact_hash']:
+            raise ValueError('Frozen artifact integrity failure')
+        for key in ['version','model_type','contract','training_n','training_fingerprint','calibration_fingerprint','trained_until','calibrated_until']:
+            if frozen[key]!=model[key]:raise ValueError('Frozen model evidence/configuration changed: '+key)
+        for key in ['means','scales','coefficients','intercept','imputation_medians']:
+            if not np.allclose(frozen[key],model[key],rtol=0,atol=1e-8):raise ValueError('Fresh fit differs from registered weights: '+key)
+        cal_predicted=np.array([predict(frozen,{k:r[k] for k in FEATURES},0)['prediction_pp'] for r in calibration.to_dict('records')])
+    else:
+        cal_predicted=estimator.predict(calibration[FEATURES])
     for row,point in zip(calibration.to_dict('records'),cal_predicted):
         calibration_rows.append({'id':row['ISIN'],'symbol':row['symbol'],'prediction_pp':float(point),'actual_pp':float(row[TARGET]),
                                  'label_available_at':row['label_available_at'].isoformat()})
@@ -58,7 +69,15 @@ def run():
     model['calibration']={'method':'chronological_split_conformal_absolute_residual','model_fit_hash':model_fit_hash,
                           'cutoff':cutoff,'n':len(scores),'levels':levels,'assumption':'Exchangeability is not established across IPO years'}
     model['artifact_hash']=fingerprint(model)
-    test_predicted=estimator.predict(test[FEATURES])
+    if frozen is not None:
+        if len(levels)!=len(frozen['calibration']['levels']):raise ValueError('Frozen calibration levels changed')
+        for reproduced,registered in zip(levels,frozen['calibration']['levels']):
+            if any(reproduced[k]!=registered[k] for k in ['level','n','rank','status']) or not np.isclose(reproduced['radius_pp'],registered['radius_pp'],rtol=0,atol=1e-8):
+                raise ValueError('Frozen calibration no longer reproduces')
+        model=deepcopy(frozen);levels=model['calibration']['levels']
+        test_predicted=np.array([predict(model,{k:r[k] for k in FEATURES},0)['prediction_pp'] for r in test.to_dict('records')])
+    else:
+        test_predicted=estimator.predict(test[FEATURES])
     baseline=model['historical_median']
     baseline_scores=calibration_scores([{**r,'prediction_pp':baseline} for r in calibration_rows],cutoff,set(train.ISIN))
     baseline_levels=[conformal_radius(baseline_scores,level) for level in design['levels']]
@@ -95,8 +114,9 @@ def run():
 
 
 if __name__=='__main__':
-    model,report,rows=run()
-    for name,value in [('platform_data/verified_model.json',model),('docs/uncertainty/report.json',report),('docs/uncertainty/calibration_scores.json',rows)]:
+    from .inference import load_model
+    model,report,rows=run(frozen=load_model(ROOT/'platform_data/verified_model.json'))
+    for name,value in [('docs/uncertainty/report.json',report),('docs/uncertainty/calibration_scores.json',rows)]:
         path=ROOT/name;path.parent.mkdir(parents=True,exist_ok=True)
         path.write_text(json.dumps(value,indent=2,allow_nan=False)+'\n',encoding='utf-8',newline='\n')
     print(json.dumps({'fit_n':report['fit_n'],'calibration_n':report['calibration_n'],'test_n':report['test_n'],

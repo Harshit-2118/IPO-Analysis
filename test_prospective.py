@@ -12,7 +12,7 @@ import zipfile
 from ipo_platform.contracts import CONTRACT, FEATURES, fingerprint, validate_snapshot
 from ipo_platform.inference import load_model
 from ipo_platform.prospective import (ROOT,REPOSITORY,RELEASE,discover,collect,prepare_forecast,
-    verify_forecast_publication,published_asset,summarize,monitor)
+    verify_forecast_publication,published_asset,summarize,monitor,same_computation)
 
 
 def fixture():
@@ -41,6 +41,12 @@ def fixture():
 
 
 class ProspectiveTests(unittest.TestCase):
+    def test_publication_reproduction_only_tolerates_numeric_roundoff(self):
+        expected={'score':1.0,'hash':'exact','count':1}
+        self.assertTrue(same_computation(expected,{**expected,'score':1.0+1e-10}))
+        for change in [{'score':1.01},{'score':float('nan')},{'score':True},{'hash':'changed'},{'count':True}]:
+            self.assertFalse(same_computation(expected,{**expected,**change}))
+
     def test_manual_review_produces_frozen_hypothetical_bundle_only(self):
         reviewed,model,protocol,content,receipt,now=fixture()
         bundle=prepare_forecast(reviewed,model,protocol,content,receipt,now=now)

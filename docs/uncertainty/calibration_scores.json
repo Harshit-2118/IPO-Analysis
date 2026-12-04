@@ -44,14 +44,14 @@
   {
     "id": "INE093A01041",
     "symbol": "HEXT",
-    "prediction_pp": 5.832959861573066,
+    "prediction_pp": 5.83295986157307,
     "actual_pp": 7.704802259886989,
     "label_available_at": "2025-02-19T18:29:59+00:00"
   },
   {
     "id": "INE0SII01026",
     "symbol": "QPOWER",
-    "prediction_pp": -1.1252412874538749,
+    "prediction_pp": -1.1252412874538678,
     "actual_pp": -8.729411764705885,
     "label_available_at": "2025-02-24T18:29:59+00:00"
   },
@@ -86,7 +86,7 @@
   {
     "id": "INE0H9P01028",
     "symbol": "ARIS",
-    "prediction_pp": 3.257611100377826,
+    "prediction_pp": 3.2576111003778223,
     "actual_pp": -21.450450450450454,
     "label_available_at": "2025-06-25T18:29:59+00:00"
   },
@@ -100,7 +100,7 @@
   {
     "id": "INE756I01012",
     "symbol": "HDBFS",
-    "prediction_pp": 26.852055632318887,
+    "prediction_pp": 26.852055632318883,
     "actual_pp": 13.641891891891888,
     "label_available_at": "2025-07-02T18:29:59+00:00"
   },
@@ -128,14 +128,14 @@
   {
     "id": "INE0CZ201020",
     "symbol": "ANTHEM",
-    "prediction_pp": 42.43038705418042,
+    "prediction_pp": 42.430387054180414,
     "actual_pp": 28.131578947368418,
     "label_available_at": "2025-07-21T18:29:59+00:00"
   },
   {
     "id": "INE18JU01028",
     "symbol": "EBGNG",
-    "prediction_pp": 53.610149103895694,
+    "prediction_pp": 53.61014910389569,
     "actual_pp": 40.670886075949355,
     "label_available_at": "2025-07-30T18:29:59+00:00"
   },
@@ -191,7 +191,7 @@
   {
     "id": "INE0GV601021",
     "symbol": "ALLTIME",
-    "prediction_pp": 13.343598922511472,
+    "prediction_pp": 13.343598922511468,
     "actual_pp": 3.018181818181831,
     "label_available_at": "2025-08-14T18:29:59+00:00"
   },
@@ -240,7 +240,7 @@
   {
     "id": "INE0VOV01021",
     "symbol": "DEVX",
-    "prediction_pp": 34.67133023358114,
+    "prediction_pp": 34.67133023358113,
     "actual_pp": 5.000000000000004,
     "label_available_at": "2025-09-17T18:29:59+00:00"
   },

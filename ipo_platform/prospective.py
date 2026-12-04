@@ -197,6 +197,15 @@ def published_asset(asset_id, *, api=github_json, download=None, assets=None):
                     'url':asset['browser_download_url'],'release_tag':RELEASE,'repository':REPOSITORY}
 
 
+def same_computation(expected,actual):
+    """Permit only insignificant floating-point roundoff, never artifact hash changes."""
+    if isinstance(expected,float):
+        return not isinstance(actual,bool) and isinstance(actual,(int,float)) and math.isfinite(actual) and math.isclose(expected,actual,rel_tol=0,abs_tol=1e-8)
+    if isinstance(expected,dict):return isinstance(actual,dict) and expected.keys()==actual.keys() and all(same_computation(v,actual[k]) for k,v in expected.items())
+    if isinstance(expected,list):return isinstance(actual,list) and len(expected)==len(actual) and all(same_computation(a,b) for a,b in zip(expected,actual))
+    return type(expected)==type(actual) and expected==actual
+
+
 def admit(asset_id,protocol,*,assets=None,publications=None):
     cache={} if publications is None else publications
     def read(asset):
@@ -207,7 +216,7 @@ def admit(asset_id,protocol,*,assets=None,publications=None):
     if source_receipt!=bundle['source_receipt']:raise ValueError('Source receipt changed')
     reconstructed=prepare_forecast({'snapshot':bundle['snapshot'],'manual_review':bundle['manual_review']},
         load_model(ROOT/'platform_data/verified_model.json'),protocol,capture,source_receipt,now=instant(bundle['recorded_at']))
-    if reconstructed['prediction']!=bundle['prediction'] or reconstructed['baselines']!=bundle['baselines']:raise ValueError('Published prediction does not match frozen inference')
+    if not same_computation(reconstructed['prediction'],bundle['prediction']) or not same_computation(reconstructed['baselines'],bundle['baselines']):raise ValueError('Published prediction does not match frozen inference')
     return verify_forecast_publication(bundle,receipt,protocol)
 
 

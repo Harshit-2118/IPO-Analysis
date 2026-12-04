@@ -12,7 +12,7 @@ from predictive_analysis import load_data, FEATURES, TARGET, models
 from stability_analysis import add_market_context
 from verify_2026_sources import audit
 from .contracts import CONTRACT, fingerprint, validate_snapshot
-from .inference import predict
+from .inference import predict,load_model
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -106,7 +106,11 @@ def build(output, ledger_path=None):
     write(ROOT / "docs/v2/verified_benchmark.json", verified_benchmark)
     from .calibrated_model import run as calibrated_run
     from .verified_data import load_extension, FOLDER
-    calibrated_model,uncertainty,calibration_rows=calibrated_run()
+    calibrated_model=load_model(ROOT/'platform_data/verified_model.json')
+    protocol=json.loads((ROOT/'docs/prospective/PROTOCOL.json').read_text(encoding='utf-8'))
+    if calibrated_model['artifact_hash']!=protocol['frozen_model_hash']:
+        raise ValueError('Build artifact differs from the registered study model')
+    calibrated_model,uncertainty,calibration_rows=calibrated_run(frozen=calibrated_model)
     extension,extension_manifest=load_extension()
     extension_counts=pd.read_csv(FOLDER/'subscription_counts.csv')
     from .coverage import load_coverage,evaluate_coverage,legacy_provenance,FOLDER as COVERAGE_FOLDER
@@ -154,7 +158,7 @@ def build(output, ledger_path=None):
             raise ValueError('Portable calibrated model prediction mismatch')
         calibrated_parity.append({'features':row['features'],'context':0,'expected':output_point['prediction_pp'],
                                   'intervals':output_point['intervals']})
-    write(ROOT/'platform_data/verified_model.json',calibrated_model)
+    # The registered artifact is immutable; fresh fitting only checks numerical agreement.
     write(ROOT/'platform_data/verified_parity_cases.json',calibrated_parity)
     write(ROOT/'docs/uncertainty/report.json',uncertainty)
     write(ROOT/'docs/uncertainty/calibration_scores.json',calibration_rows)
