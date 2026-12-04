@@ -22,6 +22,17 @@ def number(value):
     return float(text)
 
 
+def opening_date(text):
+    """Accept both printed English date orders; reject conflicting actual dates."""
+    values = re.findall(r"BID\s*/\s*(?:OFFER|ISSUE)\s*OPEN(?:ED|S)?\s*ON\s*:?\s*(?:[A-Z]+DAY\s*,?\s*)?([A-Z]+\s+\d{1,2},?\s+20\d{2}|\d{1,2}\s+[A-Z]+,?\s+20\d{2})", text, re.I)
+    dates=set()
+    for value in values:
+        clean=re.sub(r"[,\s]+", " ", value).strip()
+        dates.add(datetime.strptime(clean, "%d %B %Y" if clean[0].isdigit() else "%B %d %Y").date())
+    if len(dates)!=1:raise ValueError("Opening date missing or ambiguous across source notices")
+    return dates.pop()
+
+
 def category_counts(rows, page, symbol):
     header = [normalized(cell) for cell in rows[0]]
     category = next(i for i, value in enumerate(header) if "categor" in value)
@@ -59,6 +70,21 @@ def category_counts(rows, page, symbol):
     return parsed, parts, totals[0]
 
 
+def subscription_summary(matches, symbol):
+    """Ignore enclosing layout tables only when one complete summary reconciles."""
+    valid=[];errors=[]
+    for page,bbox,rows in matches:
+        try:
+            parsed=category_counts(rows,page,symbol)
+            roles={r['role'] for r in parsed[1]}
+            if not {'qib','nii','retail'}<=roles:raise ValueError('Incomplete subscription categories')
+            valid.append((page,bbox,rows,parsed))
+        except (ValueError,StopIteration,IndexError) as error:errors.append(str(error) or type(error).__name__)
+    if len(valid)!=1:
+        raise ValueError(f"Expected one reconciled primary subscription summary; found {len(valid)}; rejected: {errors}")
+    return valid[0]
+
+
 def extract_notice(path, item, metadata, render_dir=None):
     import pdfplumber
     from pypdf import PdfReader
@@ -82,13 +108,11 @@ def extract_notice(path, item, metadata, render_dir=None):
                 header = normalized(" ".join(str(cell or "") for row in rows[:3] for cell in row))
                 if ("reserved" in header or "availableforallocation" in header) and "subscrib" in header and "categor" in header:
                     matches.append((page_number, table.bbox, rows))
-        if len(matches) != 1:
-            raise ValueError(f"Expected one identifiable primary subscription summary; found {len(matches)}")
-        page_number, bbox, rows = matches[0]
+        page_number, bbox, rows, summary = subscription_summary(matches,symbol)
         if render_dir:
             document.pages[page_number-1].crop(bbox).to_image(resolution=150).save(render_dir / f"{symbol}_table.png")
-    parsed, parts, total = category_counts(rows, page_number, symbol)
-    initial = re.search(r"INITIAL\s*PUBLIC\s*OFFER", text, re.I)
+    parsed, parts, total = summary
+    initial = re.search(r"INITIAL\s*PUBLIC\s*(?:OFFER|ISSUE)", text, re.I)
     if initial is None:
         raise ValueError("Initial-offer description unavailable")
     description = text[initial.start():]
@@ -126,10 +150,7 @@ def extract_notice(path, item, metadata, render_dir=None):
         parts.append(anchor);parsed.extend([anchor,total])
     if price <= 0 or abs(amount_cr/(total["reserved_shares"]*price/1e7)-1) > .02:
         raise ValueError("Published issue amount fails gross-share reconciliation")
-    openings = re.findall(r"BID\s*/\s*(?:OFFER|ISSUE)\s*OPEN(?:ED|S)?\s*ON\s*:?\s*(?:[A-Z]+DAY\s*,?\s*)?([A-Z]+\s+\d{1,2},?\s+20\d{2})",text,re.I)
-    if len(set(openings)) != 1:
-        raise ValueError("Opening date missing or ambiguous across source notices")
-    opening = datetime.strptime(re.sub(r"[,\s]+", " ", openings[0]).strip(), "%B %d %Y").date()
+    opening = opening_date(text)
     listing = datetime.fromisoformat(item["listing_date"]).date()
     zone = ZoneInfo("Asia/Kolkata")
     modified = parsedate_to_datetime(metadata["last_modified"]).astimezone(timezone.utc)

@@ -172,7 +172,10 @@ def build(output, ledger_path=None):
             events = ledger.export()
         finally:
             ledger.close()
-    payload = {"schema_version": 1, "version": "2.2.0", "evidence_date": "2026-12-04", "contract": contract,
+    from .study_snapshot import load_study_snapshot
+    study_status,study_capture,study_publication=load_study_snapshot()
+    write(ROOT/"data/prospective/status.json",study_status)
+    payload = {"schema_version": 1, "version": "2.3.0", "evidence_date": "2026-12-05", "contract": contract,
                "legacy": legacy_records, "verified": verified, "exclusions": exclusions, "model": model,
                "benchmarks": benchmarks, "ledger": events,"verified_extension":extension_rows,
                "calibrated_model":calibrated_model,"uncertainty":uncertainty,"extension_audit":extension_manifest,
@@ -180,7 +183,7 @@ def build(output, ledger_path=None):
                "coverage_exclusions":records(pd.read_csv(COVERAGE_FOLDER/'exclusions.csv')),
                "coverage_manifest":coverage_manifest,"legacy_provenance":provenance_rows,
                "study_protocol":json.loads((ROOT/'docs/prospective/PROTOCOL.json').read_text(encoding='utf-8')),
-               "study_status":json.loads((ROOT/'data/prospective/status.json').read_text(encoding='utf-8')),
+               "study_status":study_status,"study_latest_capture":study_capture,"study_publication":study_publication,
                "study_initial_capture":json.loads((ROOT/'data/prospective/initial_capture.json').read_text(encoding='utf-8')),
                "prospective_status": "Recorded prospective events" if any(e["kind"] == "forecast" for e in events) else "No prospective forecasts published",
                "coverage": {"registered": 28, "accepted": 26, "excluded": 2, "complete_universe": False,

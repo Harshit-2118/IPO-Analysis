@@ -1,0 +1,120 @@
+{
+  "study_id": "ipo-atlas-prospective-v1",
+  "asof": "2026-12-04T19:52:50.121113+00:00",
+  "universe_complete": false,
+  "forecast_count": 0,
+  "resolved_count": 0,
+  "unresolved_count": 0,
+  "mae_pp": null,
+  "rmse_pp": null,
+  "direction_accuracy": null,
+  "baseline_mae_pp": {
+    "frozen_2024_training_median": null,
+    "zero_listing_gain": null
+  },
+  "paired_mae_improvement_pp": {
+    "frozen_2024_training_median": null,
+    "zero_listing_gain": null
+  },
+  "strata": [],
+  "intervals": [
+    {
+      "level": 0.8,
+      "n": 0,
+      "covered": 0,
+      "coverage": null,
+      "mean_width_pp": null,
+      "interval_score_pp": null
+    },
+    {
+      "level": 0.9,
+      "n": 0,
+      "covered": 0,
+      "coverage": null,
+      "mean_width_pp": null,
+      "interval_score_pp": null
+    }
+  ],
+  "eligible_observed_candidates": 8,
+  "missing_forecasts": [
+    {
+      "candidate_key": "ENCUBE:2026-12-03",
+      "status": "awaiting_final_facts_review_or_listing_date"
+    },
+    {
+      "candidate_key": "GUJVICTORY:2026-12-07",
+      "status": "awaiting_final_facts_review_or_listing_date"
+    },
+    {
+      "candidate_key": "INTEGRIS:2026-12-04",
+      "status": "awaiting_final_facts_review_or_listing_date"
+    },
+    {
+      "candidate_key": "MATANGI:2026-12-01",
+      "status": "awaiting_final_facts_review_or_listing_date"
+    },
+    {
+      "candidate_key": "MEHTAHITEC:2026-12-08",
+      "status": "awaiting_final_facts_review_or_listing_date"
+    },
+    {
+      "candidate_key": "MILEGEARS:2026-12-08",
+      "status": "awaiting_final_facts_review_or_listing_date"
+    },
+    {
+      "candidate_key": "TMCINDIA:2026-12-04",
+      "status": "awaiting_final_facts_review_or_listing_date"
+    },
+    {
+      "candidate_key": "TRAVELPLUS:2026-12-04",
+      "status": "awaiting_final_facts_review_or_listing_date"
+    }
+  ],
+  "duplicate_publications_ignored": [],
+  "promotion_status": "insufficient_evidence",
+  "failures": [
+    {
+      "capture_asset": 833656991,
+      "feed": "current",
+      "error": "The read operation timed out"
+    },
+    {
+      "capture_asset": 833656991,
+      "feed": "upcoming",
+      "error": "The read operation timed out"
+    },
+    {
+      "capture_asset": 833656991,
+      "feed": "past",
+      "error": "The read operation timed out"
+    },
+    {
+      "capture_asset": 833656991,
+      "feed": "advertisements",
+      "error": "The read operation timed out"
+    },
+    {
+      "capture_asset": 833693532,
+      "feed": "current",
+      "error": "Both official feed hosts failed: [{\"url\": \"https://www.nseindia.com/api/ipo-current-issue\", \"status\": \"failed\", \"error\": \"The read operation timed out\"}, {\"url\": \"https://www.nseindia.in/api/ipo-current-issue\", \"status\": \"failed\", \"error\": \"The read operation timed out\"}]"
+    },
+    {
+      "capture_asset": 833693532,
+      "feed": "upcoming",
+      "error": "Both official feed hosts failed: [{\"url\": \"https://www.nseindia.com/api/all-upcoming-issues?category=ipo\", \"status\": \"failed\", \"error\": \"The read operation timed out\"}, {\"url\": \"https://www.nseindia.in/api/all-upcoming-issues?category=ipo\", \"status\": \"failed\", \"error\": \"The read operation timed out\"}]"
+    },
+    {
+      "capture_asset": 833693532,
+      "feed": "past",
+      "error": "Both official feed hosts failed: [{\"url\": \"https://www.nseindia.com/api/public-past-issues?from_date=01-01-2026&to_date=04-12-2026\", \"status\": \"failed\", \"error\": \"The read operation timed out\"}, {\"url\": \"https://www.nseindia.in/api/public-past-issues?from_date=01-01-2026&to_date=04-12-2026\", \"status\": \"failed\", \"error\": \"The read operation timed out\"}]"
+    },
+    {
+      "capture_asset": 833693532,
+      "feed": "advertisements",
+      "error": "Both official feed hosts failed: [{\"url\": \"https://www.nseindia.com/api/public-issue-advertisement?from_date=01-01-2020&to_date=04-12-2026\", \"status\": \"failed\", \"error\": \"The read operation timed out\"}, {\"url\": \"https://www.nseindia.in/api/public-issue-advertisement?from_date=01-01-2020&to_date=04-12-2026\", \"status\": \"failed\", \"error\": \"The read operation timed out\"}]"
+    }
+  ],
+  "outcome_sources": [],
+  "forecasts": [],
+  "candidate_count": 207
+}
