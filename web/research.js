@@ -1,4 +1,4 @@
-import {appendExperiment} from './verified-experiment.js';
+import {appendExperiment} from './verified-experiment.js?v=2.4.0';
 import {header,kpi,button,bars,names,num,esc,date,download,labels} from './ui.js';
 import {stabilityChart,scatter} from './charts.js';
 let cohort='verified_2026';
