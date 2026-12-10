@@ -1,0 +1,53 @@
+{
+  "created_at": "2026-12-10T10:45:19.716109+00:00",
+  "status": "retrospective_challenger_design_before_source_expansion",
+  "scope": "Explicitly classified NSE Main Board IPOs currently present in official securities master, listed 2023-2025; existing reviewed identities excluded from new downloads; survivors/source-availability bias retained",
+  "source_selection": "All 2023-2024 current master identities not already reviewed, excluding explicit SME/FPO classifications; 2025 classified Main Board IPOs not already reviewed. Classification requires official advertisement designation or an explicit mainboard IPO designation in the original basis notice; unmatched/ambiguous cases remain excluded. No selection on listing gains.",
+  "fitting_years": [
+    2023,
+    2024
+  ],
+  "model_selection": "Quarterly expanding-origin validation during 2024; train labels available before each validation cutoff; at least 30 training and 5 validation records per scored fold; require at least 3 scored quarters for data-supported selection",
+  "candidates": {
+    "training_median": {},
+    "ridge_1": {
+      "log1p": true,
+      "training_only_standardization": true,
+      "alpha": 1
+    },
+    "ridge_10": {
+      "log1p": true,
+      "training_only_standardization": true,
+      "alpha": 10
+    },
+    "ridge_100": {
+      "log1p": true,
+      "training_only_standardization": true,
+      "alpha": 100
+    },
+    "huber": {
+      "log1p": true,
+      "training_only_standardization": true,
+      "epsilon": 1.35,
+      "alpha": 1,
+      "max_iter": 2000
+    },
+    "shallow_booster": {
+      "loss": "absolute_error",
+      "max_iter": 100,
+      "max_leaf_nodes": 7,
+      "min_samples_leaf": 15,
+      "l2_regularization": 10,
+      "learning_rate": 0.05,
+      "random_state": 42
+    }
+  },
+  "selection_rule": "Lowest equally weighted quarterly MAE divided by fold training-median MAE; numerical ties within 1% prefer simpler median then Ridge (larger alpha first), Huber then booster; report every candidate and fold",
+  "calibration_years": [
+    2025
+  ],
+  "calibration": "Chronological split conformal absolute residuals; 80% and 90%; no recalibration from 2026 outcomes",
+  "evaluation": "Every admissible reviewed 2026 record including recovered exclusions, explicitly retrospective; 2026 outcomes cannot select the model or its hyperparameters",
+  "registered_prospective_model": "Unchanged exact frozen artifact and protocol; this challenger is research-only and will not rewrite or replace study forecasts",
+  "promotion": "No claim of prospective superiority; if selection folds insufficient, report that limitation and keep fixed Ridge alpha=10 as predeclared fallback"
+}
