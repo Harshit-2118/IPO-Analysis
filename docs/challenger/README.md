@@ -13,7 +13,7 @@ The v2.4 revision contains **258 reviewed IPOs** across 2023–2026. It adds 91 
 | Calibration | 2025 | 65 | 33 eligible original + 32 additional; absolute residual split conformal |
 | Retrospective evaluation | 2026 | 95 | 22 eligible original + 73 eligible coverage records |
 
-Q3 has only three validation records and is skipped under the fixed minimum-five rule. Training requires at least thirty outcomes available strictly before each quarter's cutoff. Historical outcome availability uses the conservative end-of-listing-day convention. Features use pre-listing archive dates; these are reconstructed availability bounds, not first-release certificates.
+Q3 has only four validation records and is skipped under the fixed minimum-five rule. Training requires at least thirty outcomes available strictly before each quarter's cutoff. Historical outcome availability uses the conservative end-of-listing-day convention. Features use pre-listing archive dates; these are reconstructed availability bounds, not first-release certificates.
 
 The six fixed candidates are training median, log1p/scaled Ridge with alpha 1, 10 or 100, log1p/scaled Huber, and a shallow absolute-error histogram booster. Scaling is trained inside each fold. Selection minimizes equal-quarter MAE relative to the fold's training-median MAE, with a predeclared simplicity preference within 1%. At least three eligible folds are required; otherwise fixed Ridge alpha 10 is the fallback. Calibration and 2026 labels cannot affect this selection. All candidate/fold results are retained in [report.json](report.json).
 

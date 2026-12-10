@@ -14,7 +14,7 @@ The saved model remains research-only. Original legacy provenance, full feature 
 
 **Prospective collection has started.** [The successful startup run](https://github.com/Harshit-2118/IPO-Analysis/actions/runs/47412727696) archived 207 observed issue records and eight in-scope candidates awaiting final evidence. That startup snapshot contained zero forecasts/outcomes; consult the study archive for later captures. Captures and monitoring reports are retained in the [permanent study archive](https://github.com/Harshit-2118/IPO-Analysis/releases/tag/ipo-atlas-prospective-v1); the active twice-daily schedule preserves outages and missing cases.
 
-The [prospective protocol](docs/prospective/README.md) is registered before its 5 December 2026 start. The workflow captures sources, requires manual review, verifies independently timestamped forecast publication and scores official outcomes. Scheduled execution activates after merge to `main`; no prospective performance has been claimed. The production demo runs on Render from merged `main`; this release becomes live after merge and a successful build.
+The [prospective protocol](docs/prospective/README.md) is registered before its 5 December 2026 start. The workflow captures sources, requires manual review, verifies independently timestamped forecast publication and scores official outcomes. Scheduled collection is defined on `main`; no prospective performance is claimed here. The production demo runs on Render from merged `main`; this release becomes live after merge and a successful build.
 
 ```bash
 python -m pip install -r requirements-analysis.txt
