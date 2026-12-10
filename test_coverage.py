@@ -13,10 +13,10 @@ from ipo_platform.extract_notice import category_counts,opening_date,subscriptio
 class CoverageTests(unittest.TestCase):
     def test_every_official_register_row_has_a_decision(self):
         data,manifest,census=load_coverage()
-        self.assertEqual(len(census),206);self.assertEqual(len(data),72)
-        self.assertEqual(sum(r['status'].startswith('reviewed_') for r in census),98)
+        self.assertEqual(len(census),206);self.assertEqual(len(data),79)
+        self.assertEqual(sum(r['status'].startswith('reviewed_') for r in census),105)
         self.assertEqual(sum(r['classification']=='NSE Main Board IPO' and bool(r['listing_date']) for r in census),110)
-        self.assertEqual(sum(r['status']=='excluded_source_or_reconciliation' for r in census),12)
+        self.assertEqual(sum(r['status']=='excluded_source_or_reconciliation' for r in census),5)
         self.assertFalse(manifest['universe_complete'])
 
     def test_symbol_alias_resolves_by_identity_without_duplicate_ipo(self):
@@ -34,8 +34,27 @@ class CoverageTests(unittest.TestCase):
         self.assertEqual(report['coverage_months'],12)
         self.assertTrue(all(m['reviewed_n']>0 for m in report['monthly']))
         self.assertEqual(before,hashlib.sha256(path.read_bytes()).hexdigest())
-        self.assertEqual(report['metrics'][1]['intervals'][1]['n'],98)
-        self.assertEqual(report['metrics'][1]['intervals'][1]['covered'],86)
+        self.assertEqual(report['metrics'][1]['intervals'][1]['n'],105)
+        self.assertEqual(report['metrics'][1]['intervals'][1]['covered'],93)
+
+    def test_recovered_scans_and_historical_isin_are_explicit(self):
+        data,_,census=load_coverage()
+        row=data.loc[data.symbol.eq('CORDELIA')].iloc[0]
+        self.assertEqual(row.ISIN,'INE0LZF01013')
+        mapping=next(r for r in census if r.get('canonical_symbol')=='CORDELIA')
+        self.assertEqual(mapping['current_isin'],'INE0LZF01039')
+        reviews=json.loads((FOLDER/'source_reviews.json').read_text(encoding='utf-8'))
+        htel=next(r for r in reviews['accepted'] if r['symbol']=='HTEL')
+        self.assertTrue(htel['source_member'].endswith('.pdf'))
+        self.assertEqual(len(htel['source_member_sha256']),64)
+        self.assertEqual(len(reviews['unresolved']),5)
+
+    def test_original_coverage_rows_remain_byte_for_byte_intact(self):
+        for name,lines,expected in [('features.csv',73,'0aa8cd7b80918de14297ddfa0f90bdf3e8e33ac8dc4593006a5060a3ac6a55d9'),
+                                    ('outcomes.csv',73,'2ee962ebb4eaf1dd9d95c78d55f22662c95849616707e51b56f09ac9fd50664c'),
+                                    ('subscription_counts.csv',461,'9ad292737faa0998f5c04e0f2282fdd6fce28ceb76e03469c14eee8844ba0c1a')]:
+            original=b''.join((FOLDER/name).read_bytes().splitlines(keepends=True)[:lines])
+            self.assertEqual(hashlib.sha256(original).hexdigest(),expected)
 
     def test_changed_evidence_fails_before_analysis(self):
         with tempfile.TemporaryDirectory() as folder:

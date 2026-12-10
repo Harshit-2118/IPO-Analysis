@@ -3,5 +3,7 @@
 data/coverage_2026/** -text
 data/evaluation_2026/** -text
 data/verified_extension/** -text
+data/verified_training/** -text
+data/definition_review/** -text
 data/prospective/** -text
 platform_data/verified_model.json -text

@@ -849,13 +849,14 @@
   {
     "symbol": "CORDELIA",
     "company": "Waterways Leisure Tourism Limited",
-    "isin": "INE0LZF01039",
+    "isin": "INE0LZF01013",
     "listing_date": "2026-07-01",
     "urls": [
       "https://nsearchives.nseindia.com/corporate/ADV_INE0LZF01039_30JUN2026.pdf",
       "https://nsearchives.nseindia.com/corporate/ADV_INE0LZF01039_29JUN2026.pdf",
       "https://nsearchives.nseindia.com/corporate/ADV_INE0LZF01039_26JUN2026.pdf"
-    ]
+    ],
+    "current_isin": "INE0LZF01039"
   },
   {
     "symbol": "TURTLEMINT",

@@ -1,0 +1,63 @@
+{
+  "status": "research_only_not_registered_for_prospective_forecasts",
+  "selected_model": "huber",
+  "training_n": 81,
+  "calibration_n": 65,
+  "training_fingerprint": "709a89842f95d196563ce2346831e8eac502205f132e2c0959e8ffe8bc0073bc",
+  "calibration_fingerprint": "0183044cbc9f8257269f0a6430954de8cbc664e7671778ec440a58ed5e575515",
+  "trained_until": "2024-12-31T18:29:59+00:00",
+  "calibrated_until": "2025-12-30T18:29:59+00:00",
+  "historical_median": 16.92307692307693,
+  "calibration": [
+    {
+      "level": 0.8,
+      "n": 65,
+      "rank": 53,
+      "radius_pp": 22.911765916909673,
+      "status": "calibrated"
+    },
+    {
+      "level": 0.9,
+      "n": 65,
+      "rank": 60,
+      "radius_pp": 28.023797052023202,
+      "status": "calibrated"
+    }
+  ],
+  "features": [
+    "Issue_Price",
+    "Issue_Amount_Cr",
+    "QIB_Subscription",
+    "NII_Subscription",
+    "RII_Subscription",
+    "Total_Subscription"
+  ],
+  "reproduction": "python -m ipo_platform.challenger; rebuilds estimator from hash-audited source facts and fixed design",
+  "log1p": true,
+  "mean": [
+    5.754413231920425,
+    6.8654839689022555,
+    2.883614796566194,
+    3.0703107091034134,
+    2.358810224317585,
+    2.8521741912273852
+  ],
+  "scale": [
+    0.8095907008624904,
+    1.0215997793494371,
+    1.2354982485505106,
+    1.5822176703010353,
+    1.2873785649551948,
+    1.2393959731729407
+  ],
+  "coefficients": [
+    0.2389262847660339,
+    6.7239784687638195,
+    6.680236381869083,
+    -0.6101244402500221,
+    8.688493025376196,
+    5.643039691362462
+  ],
+  "intercept": 21.438576918240127,
+  "artifact_hash": "3abe69c6e6335f653b1b2f0c0892a7ba6f21028dfbe013f3f9059ac7903d2e6d"
+}

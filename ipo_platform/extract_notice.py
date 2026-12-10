@@ -85,7 +85,23 @@ def subscription_summary(matches, symbol):
     return valid[0]
 
 
-def extract_notice(path, item, metadata, render_dir=None):
+def validate_gross_definition(text):
+    if not re.search(r"(?:before(?: technical)?|prior to)\s*rejections",text,re.I):
+        raise ValueError('Gross pre-rejection subscription definition not established')
+    if re.search(r'(?:before|prior to)\s*(?:technical\s*)?rejections\s*considering\s*only\s*valid\s*bids',text,re.I):
+        raise ValueError('Gross subscription definition is ambiguous: considering only valid bids')
+
+
+def initial_offer(text, classified_initial_offer=False):
+    match=re.search(r"INITIAL\s*PUBLIC\s*(?:OFFER|ISSUE)",text,re.I)
+    if match is None and classified_initial_offer:
+        match=re.search(r"PUBLIC\s*OFFERING\s*OF\s*(?:UP\s*TO\s*)?[\d,]+\s*EQUITY\s*SHARES",text,re.I)
+    if match is None:
+        raise ValueError('Initial-offer description unavailable')
+    return match
+
+
+def extract_notice(path, item, metadata, render_dir=None, *, classified_initial_offer=False):
     import pdfplumber
     from pypdf import PdfReader
     symbol = item["symbol"]
@@ -98,8 +114,7 @@ def extract_notice(path, item, metadata, render_dir=None):
     company = re.sub(r"(?:limited|ltd)$", "", normalized(item["company"]))
     if company not in normalized(text):
         raise ValueError("Official company identity is absent from source document")
-    if not re.search(r"(?:before(?: technical)?|prior to)\s*rejections", text, re.I):
-        raise ValueError("Gross pre-rejection subscription definition not established")
+    validate_gross_definition(text)
     matches = []
     with pdfplumber.open(path) as document:
         for page_number, page in enumerate(document.pages, 1):
@@ -112,9 +127,7 @@ def extract_notice(path, item, metadata, render_dir=None):
         if render_dir:
             document.pages[page_number-1].crop(bbox).to_image(resolution=150).save(render_dir / f"{symbol}_table.png")
     parsed, parts, total = summary
-    initial = re.search(r"INITIAL\s*PUBLIC\s*(?:OFFER|ISSUE)", text, re.I)
-    if initial is None:
-        raise ValueError("Initial-offer description unavailable")
+    initial=initial_offer(text,classified_initial_offer)
     description = text[initial.start():]
     price_match = re.search(r"FOR\s*CASH\s*AT\s*A(?:N)?\s*(?:OFFER\s*)?PRICE\s*OF\s*[^\d]{0,10}([\d,]+(?:\.\d+)?)", description, re.I)
     if price_match is None:
@@ -143,6 +156,8 @@ def extract_notice(path, item, metadata, render_dir=None):
         anchor = {"symbol": symbol, "role": "anchor", "applied_shares": int(number(applied.group(1))),
                   "reserved_shares": int(number(allocated.group(1))), "reported_times": None,
                   "source_page": page_number, "origin": "separate anchor paragraph"}
+        if anchor['applied_shares']<anchor['reserved_shares']:
+            raise ValueError('Recorded anchor demand is below allocated shares; primary correction required')
         total["role"] = "reported_net_total"
         total = {"symbol": symbol, "role": "total", "applied_shares": total["applied_shares"]+anchor["applied_shares"],
                  "reserved_shares": total["reserved_shares"]+anchor["reserved_shares"], "reported_times": None,

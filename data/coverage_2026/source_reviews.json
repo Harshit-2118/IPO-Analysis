@@ -1,0 +1,569 @@
+{
+  "review_date": "2026-12-10",
+  "accepted": [
+    {
+      "symbol": "BCSSL",
+      "source_sha256": "829653967e1e2a6d43c89f71a0ed8dc7be842b09b8614b4b7193756ea0d49dbe",
+      "review_date": "2026-12-10",
+      "method": "manual transcription from rendered scanned official basis notice",
+      "subscription_page": 2,
+      "pricing_page": 1,
+      "amount_page": 1,
+      "opening_page": 2,
+      "manual_features": {
+        "symbol": "BCSSL",
+        "Company": "Bombay Coated and Special Steels Limited",
+        "ISIN": "INE0XFY01011",
+        "Opening Date": "2026-10-29",
+        "Listing Date": "2026-11-05",
+        "Issue_Price": 82,
+        "Issue_Amount_Cr": 183.057,
+        "QIB_Subscription": 15.924751345181804,
+        "QIB_Ex_Anchor_Sensitivity": 36.962161084529505,
+        "NII_Subscription": 167.33632262622967,
+        "RII_Subscription": 35.597540238988145,
+        "Total_Subscription": 45.5219631501712,
+        "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0XFY01011_04NOV2026.pdf",
+        "source_sha256": "829653967e1e2a6d43c89f71a0ed8dc7be842b09b8614b4b7193756ea0d49dbe",
+        "source_last_modified_utc": "2026-11-04T14:35:06+00:00",
+        "prediction_asof_utc": "2026-11-04T18:29:59+00:00",
+        "observed_at": "2026-12-04T13:36:26.9383896Z",
+        "source_page": 2,
+        "pricing_source_page": 1,
+        "amount_source_page": 1,
+        "definition": "gross pre-rejection bids; QIB includes anchor; total includes reservations"
+      },
+      "manual_counts": [
+        {
+          "symbol": "BCSSL",
+          "role": "retail",
+          "applied_shares": 278139316,
+          "reserved_shares": 7813442,
+          "reported_times": 35.6,
+          "source_page": 2,
+          "origin": "reviewed scan transcription"
+        },
+        {
+          "symbol": "BCSSL",
+          "role": "nii",
+          "applied_shares": 127655892,
+          "reserved_shares": 1116206,
+          "reported_times": 114.37,
+          "source_page": 2,
+          "origin": "reviewed scan transcription"
+        },
+        {
+          "symbol": "BCSSL",
+          "role": "nii",
+          "applied_shares": 432689530,
+          "reserved_shares": 2232412,
+          "reported_times": 193.82,
+          "source_page": 2,
+          "origin": "reviewed scan transcription"
+        },
+        {
+          "symbol": "BCSSL",
+          "role": "qib",
+          "applied_shares": 168716002,
+          "reserved_shares": 4564560,
+          "reported_times": 36.96,
+          "source_page": 2,
+          "origin": "reviewed scan transcription"
+        },
+        {
+          "symbol": "BCSSL",
+          "role": "anchor",
+          "applied_shares": 9037028,
+          "reserved_shares": 6597500,
+          "reported_times": 1.37,
+          "source_page": 2,
+          "origin": "reviewed scan transcription"
+        },
+        {
+          "symbol": "BCSSL",
+          "role": "total",
+          "applied_shares": 1016237768,
+          "reserved_shares": 22324120,
+          "reported_times": 45.52,
+          "source_page": 2,
+          "origin": "reviewed scan transcription"
+        }
+      ]
+    },
+    {
+      "symbol": "BLEL",
+      "source_sha256": "596ed13fd0e25fb4fbff5570cc2ae243512e1ea41e6f78729cb1b2a83e7bd65a",
+      "review_date": "2026-12-10",
+      "method": "manual transcription from rendered scanned official basis notice",
+      "subscription_page": 2,
+      "pricing_page": 1,
+      "amount_page": 1,
+      "opening_page": 2,
+      "manual_features": {
+        "symbol": "BLEL",
+        "Company": "Behari Lal Engineering Limited",
+        "ISIN": "INE1EEM01017",
+        "Opening Date": "2026-08-12",
+        "Listing Date": "2026-08-19",
+        "Issue_Price": 285,
+        "Issue_Amount_Cr": 301.62,
+        "QIB_Subscription": 64.27558282236414,
+        "QIB_Ex_Anchor_Sensitivity": 158.58350058016697,
+        "NII_Subscription": 169.36548000156222,
+        "RII_Subscription": 55.08621837496011,
+        "Total_Subscription": 76.82279221381746,
+        "source_url": "https://nsearchives.nseindia.in/corporate/IPO_18082026191745_BOA.pdf",
+        "source_sha256": "596ed13fd0e25fb4fbff5570cc2ae243512e1ea41e6f78729cb1b2a83e7bd65a",
+        "source_last_modified_utc": "2026-08-18T13:47:54+00:00",
+        "prediction_asof_utc": "2026-08-18T18:29:59+00:00",
+        "observed_at": "2026-12-04T13:52:30.9945574Z",
+        "source_page": 2,
+        "pricing_source_page": 1,
+        "amount_source_page": 1,
+        "definition": "gross pre-rejection bids; QIB includes anchor; total includes reservations"
+      },
+      "manual_counts": [
+        {
+          "symbol": "BLEL",
+          "role": "retail",
+          "applied_shares": 204045192,
+          "reserved_shares": 3704106,
+          "reported_times": 55.09,
+          "source_page": 2,
+          "origin": "reviewed scan transcription"
+        },
+        {
+          "symbol": "BLEL",
+          "role": "nii",
+          "applied_shares": 96218304,
+          "reserved_shares": 529158,
+          "reported_times": 181.83,
+          "source_page": 2,
+          "origin": "reviewed scan transcription"
+        },
+        {
+          "symbol": "BLEL",
+          "role": "nii",
+          "applied_shares": 172644992,
+          "reserved_shares": 1058316,
+          "reported_times": 163.13,
+          "source_page": 2,
+          "origin": "reviewed scan transcription"
+        },
+        {
+          "symbol": "BLEL",
+          "role": "qib",
+          "applied_shares": 335662912,
+          "reserved_shares": 2116632,
+          "reported_times": 158.58,
+          "source_page": 2,
+          "origin": "reviewed scan transcription"
+        },
+        {
+          "symbol": "BLEL",
+          "role": "anchor",
+          "applied_shares": 4456348,
+          "reserved_shares": 3174946,
+          "reported_times": 1.4,
+          "source_page": 2,
+          "origin": "reviewed scan transcription"
+        },
+        {
+          "symbol": "BLEL",
+          "role": "total",
+          "applied_shares": 813027748,
+          "reserved_shares": 10583158,
+          "reported_times": 76.82,
+          "source_page": 2,
+          "origin": "reviewed scan transcription"
+        }
+      ]
+    },
+    {
+      "symbol": "PNGSREVA",
+      "source_sha256": "0dcc796a78f65181e3836e0305c8ce582668d2fed8b13aac45b9e6fd11fb8650",
+      "review_date": "2026-12-10",
+      "method": "manual transcription from rendered scanned official basis notice",
+      "subscription_page": 2,
+      "pricing_page": 1,
+      "amount_page": 1,
+      "opening_page": 1,
+      "manual_features": {
+        "symbol": "PNGSREVA",
+        "Company": "PNGS Reva Diamond Jewellery Limited",
+        "ISIN": "INE1RDG01013",
+        "Opening Date": "2026-02-24",
+        "Listing Date": "2026-03-04",
+        "Issue_Price": 386,
+        "Issue_Amount_Cr": 379.515,
+        "QIB_Subscription": 1.218492854049372,
+        "QIB_Ex_Anchor_Sensitivity": 1.090668103448276,
+        "NII_Subscription": 1.6429615384615384,
+        "RII_Subscription": 1.4425961097648832,
+        "Total_Subscription": 1.3082432872253864,
+        "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE1RDG01013_02MAR2026.pdf",
+        "source_sha256": "0dcc796a78f65181e3836e0305c8ce582668d2fed8b13aac45b9e6fd11fb8650",
+        "source_last_modified_utc": "2026-03-02T14:20:05+00:00",
+        "prediction_asof_utc": "2026-03-02T18:29:59+00:00",
+        "observed_at": "2026-12-04T13:41:56.2939114Z",
+        "source_page": 2,
+        "pricing_source_page": 1,
+        "amount_source_page": 1,
+        "definition": "gross pre-rejection bids; QIB includes anchor; total includes reservations"
+      },
+      "manual_counts": [
+        {
+          "symbol": "PNGSREVA",
+          "role": "retail",
+          "applied_shares": 1409728,
+          "reserved_shares": 977216,
+          "reported_times": 1.44,
+          "source_page": 2,
+          "origin": "reviewed scan transcription"
+        },
+        {
+          "symbol": "PNGSREVA",
+          "role": "nii",
+          "applied_shares": 714464,
+          "reserved_shares": 485333,
+          "reported_times": 1.47,
+          "source_page": 2,
+          "origin": "reviewed scan transcription"
+        },
+        {
+          "symbol": "PNGSREVA",
+          "role": "nii",
+          "applied_shares": 1677688,
+          "reserved_shares": 970667,
+          "reported_times": 1.73,
+          "source_page": 2,
+          "origin": "reviewed scan transcription"
+        },
+        {
+          "symbol": "PNGSREVA",
+          "role": "qib",
+          "applied_shares": 3238848,
+          "reserved_shares": 2969600,
+          "reported_times": 1.09,
+          "source_page": 2,
+          "origin": "reviewed scan transcription"
+        },
+        {
+          "symbol": "PNGSREVA",
+          "role": "anchor",
+          "applied_shares": 5764352,
+          "reserved_shares": 4419200,
+          "reported_times": 1.3,
+          "source_page": 2,
+          "origin": "reviewed scan transcription"
+        },
+        {
+          "symbol": "PNGSREVA",
+          "role": "other",
+          "applied_shares": 57568,
+          "reserved_shares": 9984,
+          "reported_times": 5.77,
+          "source_page": 2,
+          "origin": "reviewed scan transcription"
+        },
+        {
+          "symbol": "PNGSREVA",
+          "role": "total",
+          "applied_shares": 12862648,
+          "reserved_shares": 9832000,
+          "reported_times": 1.31,
+          "source_page": 2,
+          "origin": "reviewed scan transcription"
+        }
+      ]
+    },
+    {
+      "symbol": "HTEL",
+      "source_sha256": "3ace541a83f8b082a96770b5cf847f2310751c0f4e954251ec0443b78b29c2a4",
+      "review_date": "2026-12-10",
+      "method": "manual transcription from rendered scanned official basis notice",
+      "subscription_page": 2,
+      "pricing_page": 1,
+      "amount_page": 1,
+      "opening_page": 2,
+      "manual_features": {
+        "symbol": "HTEL",
+        "Company": "Hy-Tech Engineers Limited",
+        "ISIN": "INE0LEG01024",
+        "Opening Date": "2026-08-24",
+        "Listing Date": "2026-09-01",
+        "Issue_Price": 53,
+        "Issue_Amount_Cr": 135.734,
+        "QIB_Subscription": 100.06668467511501,
+        "QIB_Ex_Anchor_Sensitivity": 248.1508898503546,
+        "NII_Subscription": 417.3795299322067,
+        "RII_Subscription": 176.96007138671948,
+        "Total_Subscription": 174.5763035702488,
+        "source_url": "https://nsearchives.nseindia.in/corporate/IPO_31082026185129_BOAAdNewsPaperClipping.zip",
+        "source_sha256": "3ace541a83f8b082a96770b5cf847f2310751c0f4e954251ec0443b78b29c2a4",
+        "source_last_modified_utc": "2026-08-31T13:22:00+00:00",
+        "prediction_asof_utc": "2026-08-31T18:29:59+00:00",
+        "observed_at": "2026-12-10T10:55:24.6490253Z",
+        "source_page": 2,
+        "pricing_source_page": 1,
+        "amount_source_page": 1,
+        "definition": "gross pre-rejection bids; QIB includes anchor; total includes reservations"
+      },
+      "manual_counts": [
+        {
+          "symbol": "HTEL",
+          "role": "retail",
+          "applied_shares": 1586194341,
+          "reserved_shares": 8963572,
+          "reported_times": 176.96,
+          "source_page": 2,
+          "origin": "reviewed scan transcription"
+        },
+        {
+          "symbol": "HTEL",
+          "role": "nii",
+          "applied_shares": 723323096,
+          "reserved_shares": 1280510,
+          "reported_times": 564.87,
+          "source_page": 2,
+          "origin": "reviewed scan transcription"
+        },
+        {
+          "symbol": "HTEL",
+          "role": "nii",
+          "applied_shares": 880053307,
+          "reserved_shares": 2561021,
+          "reported_times": 343.63,
+          "source_page": 2,
+          "origin": "reviewed scan transcription"
+        },
+        {
+          "symbol": "HTEL",
+          "role": "qib",
+          "applied_shares": 1271039032,
+          "reserved_shares": 5122041,
+          "reported_times": 248.15,
+          "source_page": 2,
+          "origin": "reviewed scan transcription"
+        },
+        {
+          "symbol": "HTEL",
+          "role": "anchor",
+          "applied_shares": 10324972,
+          "reserved_shares": 7683060,
+          "reported_times": 1.34,
+          "source_page": 2,
+          "origin": "reviewed scan transcription"
+        },
+        {
+          "symbol": "HTEL",
+          "role": "total",
+          "applied_shares": 4470934748,
+          "reserved_shares": 25610204,
+          "reported_times": 174.58,
+          "source_page": 2,
+          "origin": "reviewed scan transcription"
+        }
+      ],
+      "source_member": "Business Standard English  HY TECH IPO.pdf",
+      "source_member_sha256": "895c2e779c162fe9044b88db186ca37374acf6e27c9e03dc09e0c255c2840288",
+      "diagnosis": "Original .pdf filename contained ZIP bytes; English member is a scanned newspaper notice"
+    },
+    {
+      "symbol": "SHAHINVEST",
+      "source_sha256": "394aecfbe1ac06822cb08c75678c59b3d9d4f034e54ce969dcf9e6709a9bd527",
+      "review_date": "2026-12-10",
+      "method": "manual transcription from rendered scanned official basis notice",
+      "subscription_page": 2,
+      "pricing_page": 1,
+      "amount_page": 1,
+      "opening_page": 2,
+      "manual_features": {
+        "symbol": "SHAHINVEST",
+        "Company": "Shah Investor's Home Limited",
+        "ISIN": "INE029N01014",
+        "Opening Date": "2026-09-28",
+        "Listing Date": "2026-10-06",
+        "Issue_Price": 167,
+        "Issue_Amount_Cr": 90.1666,
+        "QIB_Subscription": 12.04565491183879,
+        "QIB_Ex_Anchor_Sensitivity": 27.89593828715365,
+        "NII_Subscription": 95.84750209907641,
+        "RII_Subscription": 19.320663907880533,
+        "Total_Subscription": 27.162185138539044,
+        "source_url": "https://nsearchives.nseindia.in/corporate/IPO_05102026194259_BOA.pdf",
+        "source_sha256": "394aecfbe1ac06822cb08c75678c59b3d9d4f034e54ce969dcf9e6709a9bd527",
+        "source_last_modified_utc": "2026-10-05T14:13:04+00:00",
+        "prediction_asof_utc": "2026-10-05T18:29:59+00:00",
+        "observed_at": "2026-12-04T13:50:54.8618744Z",
+        "source_page": 2,
+        "pricing_source_page": 1,
+        "amount_source_page": 1,
+        "definition": "gross pre-rejection bids; QIB includes anchor; total includes reservations"
+      },
+      "manual_counts": [
+        {
+          "symbol": "SHAHINVEST",
+          "role": "anchor",
+          "applied_shares": 2395300,
+          "reserved_shares": 1619760,
+          "reported_times": 1.4788,
+          "source_page": 2,
+          "origin": "reviewed scan transcription"
+        },
+        {
+          "symbol": "SHAHINVEST",
+          "role": "qib",
+          "applied_shares": 30123150,
+          "reserved_shares": 1079840,
+          "reported_times": 27.8959,
+          "source_page": 2,
+          "origin": "reviewed scan transcription"
+        },
+        {
+          "symbol": "SHAHINVEST",
+          "role": "nii",
+          "applied_shares": 20688915,
+          "reserved_shares": 269960,
+          "reported_times": 76.637,
+          "source_page": 2,
+          "origin": "reviewed scan transcription"
+        },
+        {
+          "symbol": "SHAHINVEST",
+          "role": "nii",
+          "applied_shares": 56936060,
+          "reserved_shares": 539920,
+          "reported_times": 105.4528,
+          "source_page": 2,
+          "origin": "reviewed scan transcription"
+        },
+        {
+          "symbol": "SHAHINVEST",
+          "role": "retail",
+          "applied_shares": 36510645,
+          "reserved_shares": 1889720,
+          "reported_times": 19.3207,
+          "source_page": 2,
+          "origin": "reviewed scan transcription"
+        },
+        {
+          "symbol": "SHAHINVEST",
+          "role": "total",
+          "applied_shares": 146654070,
+          "reserved_shares": 5399200,
+          "reported_times": 27.1622,
+          "source_page": 2,
+          "origin": "reviewed scan transcription"
+        }
+      ]
+    },
+    {
+      "symbol": "AASTHA",
+      "source_sha256": "f131f0f49b5b8bf48d261628b6d800ff03be92e123cb7886ae3ba6ec7b173208",
+      "review_date": "2026-12-10",
+      "method": "Primary table extraction checked against rendered table",
+      "subscription_page": 2,
+      "pricing_page": 1,
+      "amount_page": 1,
+      "opening_page": 2,
+      "manual_features": null,
+      "manual_counts": null,
+      "initial_offer_classification": "Official advertisement register confirms Main Board IPO; headline says PUBLIC OFFERING rather than INITIAL PUBLIC OFFER"
+    },
+    {
+      "symbol": "CORDELIA",
+      "source_sha256": "1e5638b61dd585e37d61b2c0c40e36db0e2c3114645e1c2ac2e7321033ccd508",
+      "review_date": "2026-12-10",
+      "method": "Primary table extraction checked against rendered table",
+      "subscription_page": 2,
+      "pricing_page": 1,
+      "amount_page": 1,
+      "opening_page": 2,
+      "manual_features": null,
+      "manual_counts": null,
+      "identity_mapping": {
+        "historical_isin": "INE0LZF01013",
+        "current_isin": "INE0LZF01039",
+        "effective_date": "2026-08-25",
+        "reason": "Official clearing circular CMPT75889 explicitly records old ISIN; CML75908 corrects stock split effective date",
+        "official_sources": [
+          {
+            "checked_utc": "2026-12-10T10:56:00.6390965Z",
+            "sha256": "2264819ba158ba167bd1948241c3dd6bb96c236c371cbe86a89916bd33a049a8",
+            "last_modified": "Mon, 24 Aug 2026 10:51:08 GMT",
+            "status": "downloaded",
+            "url": "https://nsearchives.nseindia.com/content/circulars/CML75908.pdf",
+            "name": "CORDELIA-corrigendum.pdf"
+          },
+          {
+            "checked_utc": "2026-12-10T10:56:01.0258775Z",
+            "sha256": "307ded61a0a53ef79001451837be69d5d2f46ceed7f830b2ecaf09890f41c244",
+            "last_modified": "Tue, 18 Aug 2026 12:39:08 GMT",
+            "status": "downloaded",
+            "url": "https://nsearchives.nseindia.com/content/circulars/CML75804.pdf",
+            "name": "CORDELIA-split.pdf"
+          },
+          {
+            "checked_utc": "2026-12-10T10:56:01.0285465Z",
+            "sha256": "2faa986a2ab62fc4cf87eb9bcd5eacf13458dae347d59cce85c0551b8aa595f5",
+            "last_modified": "Mon, 24 Aug 2026 05:21:08 GMT",
+            "status": "downloaded",
+            "url": "https://nsearchives.nseindia.com/content/circulars/CMPT75889.pdf",
+            "name": "CORDELIA-old-isin.pdf"
+          }
+        ]
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "symbol": "ACEVECTOR",
+      "reason": "Final price is visible in rendered notice, but summary qualifies counts as considering only valid bids; gross-definition ambiguity remains"
+    },
+    {
+      "symbol": "SONA",
+      "reason": "Small NII reserved count printed as 715,00 conflicts with ratio and category sum; 715,000 is arithmetically implied but lacks independently verified official correction"
+    },
+    {
+      "symbol": "SRTL",
+      "reason": "Several printed gross category ratios contradict applied/reserved counts; independent corrected primary notice required"
+    },
+    {
+      "symbol": "GERMAN",
+      "reason": "Official basis notice provides anchor allocation but not independently reconciled gross anchor demand"
+    },
+    {
+      "symbol": "XTRANET",
+      "reason": "Official basis notice provides anchor allocation but not independently reconciled gross anchor demand"
+    }
+  ],
+  "additional_attempts": {
+    "SONA_price_band": {
+      "url": "https://nsearchives.nseindia.in/corporate/IPO_11092026155101_7_PricebandAd.zip",
+      "sha256": "46b042a7eeb7f461c140d556780217573d8578ffbdd80545d321184170038732",
+      "last_modified": "Fri, 11 Sep 2026 10:25:39 GMT",
+      "checked_utc": "2026-12-10T15:51:31.7892182Z"
+    },
+    "fresh_basis_downloads": [
+      {
+        "status": "downloaded",
+        "name": "GERMAN-basis-0.pdf",
+        "sha256": "e64db37daf43be6de47374c49609cf9ad255846e732d045d3b0f6a8b979976ae",
+        "symbol": "GERMAN",
+        "url": "https://nsearchives.nseindia.in/corporate/IPO_01102026201144_BasisOfAllotment.pdf",
+        "checked_utc": "2026-12-10T10:54:59.3096586Z",
+        "last_modified": "Thu, 01 Oct 2026 14:41:51 GMT"
+      },
+      {
+        "status": "downloaded",
+        "name": "HTEL-basis-0.zip",
+        "sha256": "3ace541a83f8b082a96770b5cf847f2310751c0f4e954251ec0443b78b29c2a4",
+        "symbol": "HTEL",
+        "url": "https://nsearchives.nseindia.in/corporate/IPO_31082026185129_BOAAdNewsPaperClipping.zip",
+        "checked_utc": "2026-12-10T10:55:24.6490253Z",
+        "last_modified": "Mon, 31 Aug 2026 13:22:00 GMT"
+      }
+    ]
+  }
+}

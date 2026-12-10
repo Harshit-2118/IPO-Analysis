@@ -1,0 +1,1756 @@
+{
+  "status": "retrospective_challenger_not_prospective",
+  "selection": {
+    "selected": "huber",
+    "status": "selected_by_2024_quarterly_validation",
+    "scored_folds": 3,
+    "scores": {
+      "training_median": 1.0,
+      "ridge_100": 0.908172535605642,
+      "ridge_10": 0.9072728650939443,
+      "ridge_1": 0.9210254674140538,
+      "huber": 0.7831467187602813,
+      "shallow_booster": 1.0076783458972172
+    },
+    "folds": [
+      {
+        "quarter": "2024Q1",
+        "model": "training_median",
+        "train_n": 34,
+        "validation_n": 14,
+        "cutoff_utc": "2023-12-31T18:30:00+00:00",
+        "last_training_label": "2023-12-29T18:29:59+00:00",
+        "mae_pp": 22.65982385908964,
+        "relative_mae": 1.0
+      },
+      {
+        "quarter": "2024Q1",
+        "model": "ridge_100",
+        "train_n": 34,
+        "validation_n": 14,
+        "cutoff_utc": "2023-12-31T18:30:00+00:00",
+        "last_training_label": "2023-12-29T18:29:59+00:00",
+        "mae_pp": 23.378740080832102,
+        "relative_mae": 1.0317264699943411
+      },
+      {
+        "quarter": "2024Q1",
+        "model": "ridge_10",
+        "train_n": 34,
+        "validation_n": 14,
+        "cutoff_utc": "2023-12-31T18:30:00+00:00",
+        "last_training_label": "2023-12-29T18:29:59+00:00",
+        "mae_pp": 18.775235624253813,
+        "relative_mae": 0.8285693543342534
+      },
+      {
+        "quarter": "2024Q1",
+        "model": "ridge_1",
+        "train_n": 34,
+        "validation_n": 14,
+        "cutoff_utc": "2023-12-31T18:30:00+00:00",
+        "last_training_label": "2023-12-29T18:29:59+00:00",
+        "mae_pp": 19.43460991347649,
+        "relative_mae": 0.8576681811090333
+      },
+      {
+        "quarter": "2024Q1",
+        "model": "huber",
+        "train_n": 34,
+        "validation_n": 14,
+        "cutoff_utc": "2023-12-31T18:30:00+00:00",
+        "last_training_label": "2023-12-29T18:29:59+00:00",
+        "mae_pp": 16.46986443036943,
+        "relative_mae": 0.7268310880432018
+      },
+      {
+        "quarter": "2024Q1",
+        "model": "shallow_booster",
+        "train_n": 34,
+        "validation_n": 14,
+        "cutoff_utc": "2023-12-31T18:30:00+00:00",
+        "last_training_label": "2023-12-29T18:29:59+00:00",
+        "mae_pp": 20.73895021430107,
+        "relative_mae": 0.9152299833955663
+      },
+      {
+        "quarter": "2024Q2",
+        "model": "training_median",
+        "train_n": 48,
+        "validation_n": 6,
+        "cutoff_utc": "2024-03-31T18:30:00+00:00",
+        "last_training_label": "2024-03-21T18:29:59+00:00",
+        "mae_pp": 13.27946116380619,
+        "relative_mae": 1.0
+      },
+      {
+        "quarter": "2024Q2",
+        "model": "ridge_100",
+        "train_n": 48,
+        "validation_n": 6,
+        "cutoff_utc": "2024-03-31T18:30:00+00:00",
+        "last_training_label": "2024-03-21T18:29:59+00:00",
+        "mae_pp": 14.514122219872808,
+        "relative_mae": 1.0929752375368773
+      },
+      {
+        "quarter": "2024Q2",
+        "model": "ridge_10",
+        "train_n": 48,
+        "validation_n": 6,
+        "cutoff_utc": "2024-03-31T18:30:00+00:00",
+        "last_training_label": "2024-03-21T18:29:59+00:00",
+        "mae_pp": 17.301445094205032,
+        "relative_mae": 1.3028725247799176
+      },
+      {
+        "quarter": "2024Q2",
+        "model": "ridge_1",
+        "train_n": 48,
+        "validation_n": 6,
+        "cutoff_utc": "2024-03-31T18:30:00+00:00",
+        "last_training_label": "2024-03-21T18:29:59+00:00",
+        "mae_pp": 16.570354399786382,
+        "relative_mae": 1.2478182808312794
+      },
+      {
+        "quarter": "2024Q2",
+        "model": "huber",
+        "train_n": 48,
+        "validation_n": 6,
+        "cutoff_utc": "2024-03-31T18:30:00+00:00",
+        "last_training_label": "2024-03-21T18:29:59+00:00",
+        "mae_pp": 12.93720042397248,
+        "relative_mae": 0.9742263081602619
+      },
+      {
+        "quarter": "2024Q2",
+        "model": "shallow_booster",
+        "train_n": 48,
+        "validation_n": 6,
+        "cutoff_utc": "2024-03-31T18:30:00+00:00",
+        "last_training_label": "2024-03-21T18:29:59+00:00",
+        "mae_pp": 18.483308767165195,
+        "relative_mae": 1.3918718944366766
+      },
+      {
+        "quarter": "2024Q4",
+        "model": "training_median",
+        "train_n": 58,
+        "validation_n": 23,
+        "cutoff_utc": "2024-09-30T18:30:00+00:00",
+        "last_training_label": "2024-09-30T18:29:59+00:00",
+        "mae_pp": 32.32307472715219,
+        "relative_mae": 1.0
+      },
+      {
+        "quarter": "2024Q4",
+        "model": "ridge_100",
+        "train_n": 58,
+        "validation_n": 23,
+        "cutoff_utc": "2024-09-30T18:30:00+00:00",
+        "last_training_label": "2024-09-30T18:29:59+00:00",
+        "mae_pp": 19.387894135145913,
+        "relative_mae": 0.5998158992857074
+      },
+      {
+        "quarter": "2024Q4",
+        "model": "ridge_10",
+        "train_n": 58,
+        "validation_n": 23,
+        "cutoff_utc": "2024-09-30T18:30:00+00:00",
+        "last_training_label": "2024-09-30T18:29:59+00:00",
+        "mae_pp": 19.082790713858056,
+        "relative_mae": 0.590376716167662
+      },
+      {
+        "quarter": "2024Q4",
+        "model": "ridge_1",
+        "train_n": 58,
+        "validation_n": 23,
+        "cutoff_utc": "2024-09-30T18:30:00+00:00",
+        "last_training_label": "2024-09-30T18:29:59+00:00",
+        "mae_pp": 21.255328780200205,
+        "relative_mae": 0.6575899403018488
+      },
+      {
+        "quarter": "2024Q4",
+        "model": "huber",
+        "train_n": 58,
+        "validation_n": 23,
+        "cutoff_utc": "2024-09-30T18:30:00+00:00",
+        "last_training_label": "2024-09-30T18:29:59+00:00",
+        "mae_pp": 20.95772440577834,
+        "relative_mae": 0.6483827600773799
+      },
+      {
+        "quarter": "2024Q4",
+        "model": "shallow_booster",
+        "train_n": 58,
+        "validation_n": 23,
+        "cutoff_utc": "2024-09-30T18:30:00+00:00",
+        "last_training_label": "2024-09-30T18:29:59+00:00",
+        "mae_pp": 23.141161025781873,
+        "relative_mae": 0.7159331598594091
+      }
+    ],
+    "skipped": [
+      {
+        "quarter": "2024Q3",
+        "train_n": 54,
+        "validation_n": 4,
+        "reason": "Below predeclared minimums"
+      }
+    ]
+  },
+  "training_n": 81,
+  "calibration_n": 65,
+  "evaluation_n": 95,
+  "point": {
+    "n": 95,
+    "mae_pp": 14.968632438920709,
+    "rmse_pp": 19.33365586820761,
+    "r2": 0.4561943574333285,
+    "direction_accuracy": 0.7789473684210526
+  },
+  "training_median": {
+    "n": 95,
+    "mae_pp": 20.03184167938991,
+    "rmse_pp": 26.286859886800805,
+    "r2": -0.00529416552334161,
+    "direction_accuracy": 0.7052631578947368
+  },
+  "intervals": [
+    {
+      "n": 95,
+      "covered": 75,
+      "nominal_coverage": 0.8,
+      "coverage": 0.7894736842105263,
+      "coverage_wilson_low": 0.697068523805465,
+      "coverage_wilson_high": 0.8593781399348401,
+      "mean_width_pp": 45.823531833819345,
+      "interval_score_pp": 70.52545681179193,
+      "status": "evaluated"
+    },
+    {
+      "n": 95,
+      "covered": 79,
+      "nominal_coverage": 0.9,
+      "coverage": 0.8315789473684211,
+      "coverage_wilson_low": 0.743796910314561,
+      "coverage_wilson_high": 0.8935874499697887,
+      "mean_width_pp": 56.047594104046404,
+      "interval_score_pp": 85.87760123019619,
+      "status": "evaluated"
+    }
+  ],
+  "monthly": [
+    {
+      "month": "2026-01",
+      "n": 2,
+      "challenger": {
+        "n": 2,
+        "mae_pp": 20.663529053986757,
+        "rmse_pp": 21.99191480001619,
+        "r2": -31.005930448276978,
+        "direction_accuracy": 0.0
+      },
+      "training_median": {
+        "n": 2,
+        "mae_pp": 24.342230707367882,
+        "rmse_pp": 24.650664904197967,
+        "r2": -39.21255283862606,
+        "direction_accuracy": 0.0
+      }
+    },
+    {
+      "month": "2026-02",
+      "n": 2,
+      "challenger": {
+        "n": 2,
+        "mae_pp": 8.968446904659974,
+        "rmse_pp": 9.048414127907657,
+        "r2": -8.727055647967967,
+        "direction_accuracy": 0.5
+      },
+      "training_median": {
+        "n": 2,
+        "mae_pp": 19.894071755118276,
+        "rmse_pp": 20.104507240102418,
+        "r2": -47.02012964317677,
+        "direction_accuracy": 0.0
+      }
+    },
+    {
+      "month": "2026-03",
+      "n": 7,
+      "challenger": {
+        "n": 7,
+        "mae_pp": 12.747869737478215,
+        "rmse_pp": 14.37643957456366,
+        "r2": -0.5288470402100669,
+        "direction_accuracy": 0.7142857142857143
+      },
+      "training_median": {
+        "n": 7,
+        "mae_pp": 25.356417979472834,
+        "rmse_pp": 27.895090795613278,
+        "r2": -4.755948623538559,
+        "direction_accuracy": 0.2857142857142857
+      }
+    },
+    {
+      "month": "2026-04",
+      "n": 3,
+      "challenger": {
+        "n": 3,
+        "mae_pp": 19.308412189157636,
+        "rmse_pp": 20.972787508582016,
+        "r2": -17.82614663822953,
+        "direction_accuracy": 0.3333333333333333
+      },
+      "training_median": {
+        "n": 3,
+        "mae_pp": 12.679099484000032,
+        "rmse_pp": 13.569221113685247,
+        "r2": -6.880594162302216,
+        "direction_accuracy": 0.6666666666666666
+      }
+    },
+    {
+      "month": "2026-05",
+      "n": 1,
+      "challenger": {
+        "n": 1,
+        "mae_pp": 14.301283920567265,
+        "rmse_pp": 14.301283920567265,
+        "r2": null,
+        "direction_accuracy": 1.0
+      },
+      "training_median": {
+        "n": 1,
+        "mae_pp": 5.08277103013943,
+        "rmse_pp": 5.08277103013943,
+        "r2": null,
+        "direction_accuracy": 1.0
+      }
+    },
+    {
+      "month": "2026-06",
+      "n": 2,
+      "challenger": {
+        "n": 2,
+        "mae_pp": 1.522064562329403,
+        "rmse_pp": 1.5313765888326185,
+        "r2": 0.983040920495116,
+        "direction_accuracy": 1.0
+      },
+      "training_median": {
+        "n": 2,
+        "mae_pp": 16.104582771030145,
+        "rmse_pp": 19.94087103461998,
+        "r2": -1.8755870475187102,
+        "direction_accuracy": 0.5
+      }
+    },
+    {
+      "month": "2026-07",
+      "n": 12,
+      "challenger": {
+        "n": 12,
+        "mae_pp": 14.067734546162866,
+        "rmse_pp": 16.62289546700155,
+        "r2": 0.3148717767051836,
+        "direction_accuracy": 0.9166666666666666
+      },
+      "training_median": {
+        "n": 12,
+        "mae_pp": 17.050819951968204,
+        "rmse_pp": 20.196877022425937,
+        "r2": -0.011409323577562747,
+        "direction_accuracy": 0.75
+      }
+    },
+    {
+      "month": "2026-08",
+      "n": 15,
+      "challenger": {
+        "n": 15,
+        "mae_pp": 16.897883886473053,
+        "rmse_pp": 22.071647213055183,
+        "r2": 0.40222803322883516,
+        "direction_accuracy": 0.8666666666666667
+      },
+      "training_median": {
+        "n": 15,
+        "mae_pp": 22.71587929491271,
+        "rmse_pp": 30.392548768049252,
+        "r2": -0.13344459844248835,
+        "direction_accuracy": 0.8666666666666667
+      }
+    },
+    {
+      "month": "2026-09",
+      "n": 29,
+      "challenger": {
+        "n": 29,
+        "mae_pp": 16.559296072044607,
+        "rmse_pp": 22.354499117732548,
+        "r2": 0.44282358357110974,
+        "direction_accuracy": 0.8275862068965517
+      },
+      "training_median": {
+        "n": 29,
+        "mae_pp": 21.214997854375433,
+        "rmse_pp": 30.056470787932874,
+        "r2": -0.007253553846017002,
+        "direction_accuracy": 0.7586206896551724
+      }
+    },
+    {
+      "month": "2026-10",
+      "n": 14,
+      "challenger": {
+        "n": 14,
+        "mae_pp": 14.289339698364406,
+        "rmse_pp": 17.63889005126804,
+        "r2": 0.31255895422252233,
+        "direction_accuracy": 0.7857142857142857
+      },
+      "training_median": {
+        "n": 14,
+        "mae_pp": 17.47015099321513,
+        "rmse_pp": 21.538935409523212,
+        "r2": -0.02504143468789022,
+        "direction_accuracy": 0.7142857142857143
+      }
+    },
+    {
+      "month": "2026-11",
+      "n": 7,
+      "challenger": {
+        "n": 7,
+        "mae_pp": 12.98027167337336,
+        "rmse_pp": 16.514288859279,
+        "r2": 0.623533345939737,
+        "direction_accuracy": 0.7142857142857143
+      },
+      "training_median": {
+        "n": 7,
+        "mae_pp": 19.999436746668938,
+        "rmse_pp": 26.945517458939797,
+        "r2": -0.0022586587237396483,
+        "direction_accuracy": 0.8571428571428571
+      }
+    },
+    {
+      "month": "2026-12",
+      "n": 1,
+      "challenger": {
+        "n": 1,
+        "mae_pp": 4.837075574068327,
+        "rmse_pp": 4.837075574068327,
+        "r2": null,
+        "direction_accuracy": 0.0
+      },
+      "training_median": {
+        "n": 1,
+        "mae_pp": 16.567055980668545,
+        "rmse_pp": 16.567055980668545,
+        "r2": null,
+        "direction_accuracy": 1.0
+      }
+    }
+  ],
+  "predictions": [
+    {
+      "symbol": "AMAGI",
+      "isin": "INE121R01077",
+      "listing_date": "2026-01-21",
+      "actual_pp": -3.5318559556786755,
+      "prediction_pp": 24.6591483461064,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "SHADOWFAX",
+      "isin": "INE12UN01015",
+      "listing_date": "2026-01-28",
+      "actual_pp": -11.306451612903224,
+      "prediction_pp": 1.8296021932852113,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "AYE",
+      "isin": "INE501X01029",
+      "listing_date": "2026-02-16",
+      "actual_pp": -0.06976744186046879,
+      "prediction_pp": -10.238530283436152,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "FRACTAL",
+      "isin": "INE212S01015",
+      "listing_date": "2026-02-16",
+      "actual_pp": -5.872222222222224,
+      "prediction_pp": 1.8959087455220391,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "CLEANMAX",
+      "isin": "INE647U01026",
+      "listing_date": "2026-03-02",
+      "actual_pp": -17.616334283000946,
+      "prediction_pp": -4.799717339161621,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "OMNI",
+      "isin": "INE0UH301010",
+      "listing_date": "2026-03-05",
+      "actual_pp": -9.722466960352417,
+      "prediction_pp": -14.065154076730717,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "SEDEMAC",
+      "isin": "INE00XB01019",
+      "listing_date": "2026-03-11",
+      "actual_pp": 7.3298816568047265,
+      "prediction_pp": -5.6133148054048725,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "RSL",
+      "isin": "INE313L01016",
+      "listing_date": "2026-03-19",
+      "actual_pp": -7.352459016393443,
+      "prediction_pp": -19.647719305514887,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "INNOVISION",
+      "isin": "INE0ADB01012",
+      "listing_date": "2026-03-23",
+      "actual_pp": -27.89980732177264,
+      "prediction_pp": -5.5571325538220115,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "CMPDI",
+      "isin": "INE05HV01027",
+      "listing_date": "2026-03-30",
+      "actual_pp": -10.43023255813953,
+      "prediction_pp": -6.719902928641009,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "POWERICA",
+      "isin": "INE921L01032",
+      "listing_date": "2026-04-02",
+      "actual_pp": -1.2658227848101222,
+      "prediction_pp": -9.29527216842904,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "SAIPARENT",
+      "isin": "INE0H9F01037",
+      "listing_date": "2026-04-02",
+      "actual_pp": 3.4948979591836737,
+      "prediction_pp": -19.182907430923944,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "OMPOWER",
+      "isin": "INE25E901019",
+      "listing_date": "2026-04-17",
+      "actual_pp": 10.502857142857147,
+      "prediction_pp": -16.715124650889226,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "KISSHT",
+      "isin": "INE12F801023",
+      "listing_date": "2026-05-08",
+      "actual_pp": 22.00584795321636,
+      "prediction_pp": 7.704564032649095,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "FUSIONCX",
+      "isin": "INE0N2201019",
+      "listing_date": "2026-10-22",
+      "actual_pp": 0.22491349480968648,
+      "prediction_pp": 1.3615599166016494,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "BONFIG",
+      "isin": "INE28SO01013",
+      "listing_date": "2026-10-23",
+      "actual_pp": -1.9624573378839605,
+      "prediction_pp": 33.57188965409763,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "HDFIRE",
+      "isin": "INE18AK01028",
+      "listing_date": "2026-10-21",
+      "actual_pp": 13.191881918819192,
+      "prediction_pp": 43.209361789111824,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "TONBO",
+      "isin": "INE0LDG01026",
+      "listing_date": "2026-10-23",
+      "actual_pp": 61.97142857142857,
+      "prediction_pp": 45.689233709157776,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "ZETWERK",
+      "isin": "INE09PO01019",
+      "listing_date": "2026-10-23",
+      "actual_pp": -8.443708609271528,
+      "prediction_pp": 4.241539913716011,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "EDELALTS",
+      "isin": "INE528L01027",
+      "listing_date": "2026-11-02",
+      "actual_pp": 3.7717717717717703,
+      "prediction_pp": 2.556003612666011,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "SFCTECH",
+      "isin": "INE0PKN01028",
+      "listing_date": "2026-11-03",
+      "actual_pp": 29.121212121212125,
+      "prediction_pp": 5.088534614159922,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "MAHACOAL",
+      "isin": "INE03K401026",
+      "listing_date": "2026-11-27",
+      "actual_pp": -2.573529411764708,
+      "prediction_pp": 5.945261730455368,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "FOODLINK",
+      "isin": "INE0PJD01021",
+      "listing_date": "2026-12-03",
+      "actual_pp": 0.356020942408386,
+      "prediction_pp": -4.481054631659941,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "CRYSTALCP",
+      "isin": "INE101P01016",
+      "listing_date": "2026-11-26",
+      "actual_pp": 2.150735294117645,
+      "prediction_pp": 11.11286453984763,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "MKJEWELS",
+      "isin": "INE2IXO01012",
+      "listing_date": "2026-11-04",
+      "actual_pp": 0.12345679012344402,
+      "prediction_pp": -9.285751484411929,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "JPL",
+      "isin": "INE0BJO01010",
+      "listing_date": "2026-10-28",
+      "actual_pp": 26.675603217158184,
+      "prediction_pp": 40.48547273599593,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "SMT",
+      "isin": "INE356Y01018",
+      "listing_date": "2026-10-23",
+      "actual_pp": 9.78197674418604,
+      "prediction_pp": 7.876864102890554,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "NITYAS",
+      "isin": "INE211501023",
+      "listing_date": "2026-10-08",
+      "actual_pp": 11.986666666666657,
+      "prediction_pp": -16.77687956903635,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "VNL",
+      "isin": "INE1O5L01025",
+      "listing_date": "2026-10-08",
+      "actual_pp": -7.159090909090904,
+      "prediction_pp": -17.395397872906248,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "SRIT",
+      "isin": "INE307K01028",
+      "listing_date": "2026-10-06",
+      "actual_pp": 19.300000000000004,
+      "prediction_pp": 34.24990290714861,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "RUNWALENTR",
+      "isin": "INE804W01029",
+      "listing_date": "2026-10-05",
+      "actual_pp": -1.163934426229507,
+      "prediction_pp": -9.844839640905832,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "AONESTEELS",
+      "isin": "INE0OTC01025",
+      "listing_date": "2026-10-01",
+      "actual_pp": 2.851851851851861,
+      "prediction_pp": 5.691406477264163,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "MONEYVIEW",
+      "isin": "INE0PTN01011",
+      "listing_date": "2026-10-01",
+      "actual_pp": 58.470588235294116,
+      "prediction_pp": 41.29621256007597,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "SWASTIKAIN",
+      "isin": "INE1QJA01015",
+      "listing_date": "2026-09-30",
+      "actual_pp": 13.513513513513509,
+      "prediction_pp": -7.242247148271616,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "ARMEE",
+      "isin": "INE0TWE01016",
+      "listing_date": "2026-09-30",
+      "actual_pp": -19.999999999999996,
+      "prediction_pp": -9.024994754455594,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "ELEVATE",
+      "isin": "INE147X01013",
+      "listing_date": "2026-09-30",
+      "actual_pp": -10.78729281767956,
+      "prediction_pp": -2.5194257994055995,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "ADROITIND",
+      "isin": "INE505M01015",
+      "listing_date": "2026-09-30",
+      "actual_pp": 85.36567164179102,
+      "prediction_pp": 40.32292947638844,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "VARMORA",
+      "isin": "INE0M5301040",
+      "listing_date": "2026-09-29",
+      "actual_pp": 2.831081081081077,
+      "prediction_pp": -9.87404620165788,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "JSIPL",
+      "isin": "INE1DLO01028",
+      "listing_date": "2026-09-23",
+      "actual_pp": 35.48387096774193,
+      "prediction_pp": 39.530369221328286,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "SSRETAIL",
+      "isin": "INE1EQW01028",
+      "listing_date": "2026-09-23",
+      "actual_pp": 76.60377358490564,
+      "prediction_pp": 40.82400032897157,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "MANIKA",
+      "isin": "INE0KWF01020",
+      "listing_date": "2026-09-21",
+      "actual_pp": 0.32558139534883956,
+      "prediction_pp": 8.265826021947072,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "VEEGALAND",
+      "isin": "INE1JTV01015",
+      "listing_date": "2026-09-18",
+      "actual_pp": 4.500000000000015,
+      "prediction_pp": 6.349540202564478,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "ARCIL",
+      "isin": "INE148G01016",
+      "listing_date": "2026-09-17",
+      "actual_pp": -1.4244604316546727,
+      "prediction_pp": 14.39943498360271,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "STEAMHOUSE",
+      "isin": "INE0FRO01022",
+      "listing_date": "2026-09-17",
+      "actual_pp": 26.60493827160493,
+      "prediction_pp": 21.20055053517062,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "RENTOMOJO",
+      "isin": "INE08T701025",
+      "listing_date": "2026-09-17",
+      "actual_pp": 32.24009900990099,
+      "prediction_pp": 38.549355084202375,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "LCCPROJECT",
+      "isin": "INE1FPN01026",
+      "listing_date": "2026-09-17",
+      "actual_pp": 16.506849315068493,
+      "prediction_pp": 28.57376831574857,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "MPIMANIPAL",
+      "isin": "INE241U01028",
+      "listing_date": "2026-09-17",
+      "actual_pp": 1.8141592920353888,
+      "prediction_pp": -7.43097921480695,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "KARAMTARA",
+      "isin": "INE590T01012",
+      "listing_date": "2026-09-17",
+      "actual_pp": 38.582677165354326,
+      "prediction_pp": 34.740521661222964,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "PRASOLCHEM",
+      "isin": "INE455U01024",
+      "listing_date": "2026-09-16",
+      "actual_pp": -0.7396449704141994,
+      "prediction_pp": -5.1428760015994115,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "GLASSWALL",
+      "isin": "INE644Q01039",
+      "listing_date": "2026-09-16",
+      "actual_pp": 18.04945054945055,
+      "prediction_pp": 36.21736796971495,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "KANOHAR",
+      "isin": "INE877D01025",
+      "listing_date": "2026-09-16",
+      "actual_pp": 18.908227848101266,
+      "prediction_pp": 41.23628087240212,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "PRANAV",
+      "isin": "INE0H4201019",
+      "listing_date": "2026-09-15",
+      "actual_pp": 6.451612903225801,
+      "prediction_pp": 41.300095869099735,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "DEEPA",
+      "isin": "INE1M2N01020",
+      "listing_date": "2026-09-08",
+      "actual_pp": 9.813559322033893,
+      "prediction_pp": 22.469108470382565,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "PERNIASPOP",
+      "isin": "INE0I1B01016",
+      "listing_date": "2026-09-07",
+      "actual_pp": -1.1217391304347957,
+      "prediction_pp": -9.800107119089443,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "ESDS",
+      "isin": "INE0DRI01029",
+      "listing_date": "2026-09-04",
+      "actual_pp": 111.74825174825176,
+      "prediction_pp": 46.20781045520717,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "PRIORITY",
+      "isin": "INE15EH01014",
+      "listing_date": "2026-09-04",
+      "actual_pp": 20.75,
+      "prediction_pp": 27.238405745458785,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "ANNU",
+      "isin": "INE103001017",
+      "listing_date": "2026-09-02",
+      "actual_pp": -23.636363636363644,
+      "prediction_pp": -13.839237552408473,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "SKYWAYS",
+      "isin": "INE0PX301025",
+      "listing_date": "2026-09-01",
+      "actual_pp": -9.014492753623182,
+      "prediction_pp": 34.87576680074573,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "SYMBIOTEC",
+      "isin": "INE899I01028",
+      "listing_date": "2026-09-01",
+      "actual_pp": 11.103238866396769,
+      "prediction_pp": 40.35796000645003,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "AUGMONT",
+      "isin": "INE16W401027",
+      "listing_date": "2026-08-31",
+      "actual_pp": 15.247461928934003,
+      "prediction_pp": 44.00315326588475,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "TEMPSENS",
+      "isin": "INE1KZI01025",
+      "listing_date": "2026-08-28",
+      "actual_pp": 95.55,
+      "prediction_pp": 49.5822474143248,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "GAJA",
+      "isin": "INE18UN01038",
+      "listing_date": "2026-08-26",
+      "actual_pp": 5.418749999999983,
+      "prediction_pp": 20.58478588285196,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "SUNSHINE",
+      "isin": "INE1B3O01011",
+      "listing_date": "2026-08-25",
+      "actual_pp": 2.5555555555555554,
+      "prediction_pp": 36.46131256310732,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "SHANKESH",
+      "isin": "INE1WFC01025",
+      "listing_date": "2026-08-25",
+      "actual_pp": 1.9569892473118244,
+      "prediction_pp": -10.692947147505993,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "HORIZONIND",
+      "isin": "INE685T01010",
+      "listing_date": "2026-08-24",
+      "actual_pp": -3.066666666666673,
+      "prediction_pp": -2.8853271749732095,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "LALITHAA",
+      "isin": "INE0K9O01026",
+      "listing_date": "2026-08-24",
+      "actual_pp": 23.601990049751254,
+      "prediction_pp": 37.73570719297773,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "MILKYMIST",
+      "isin": "INE00IT01020",
+      "listing_date": "2026-08-18",
+      "actual_pp": 29.64285714285715,
+      "prediction_pp": 34.969447043026776,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "MOLBIO",
+      "isin": "INE869T01028",
+      "listing_date": "2026-08-17",
+      "actual_pp": 29.083023543990084,
+      "prediction_pp": 35.881955626071544,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "TECHNOCRAF",
+      "isin": "INE1D0W01018",
+      "listing_date": "2026-08-14",
+      "actual_pp": 46.7688679245283,
+      "prediction_pp": 20.795420052070988,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "MANIPALHOS",
+      "isin": "INE459N01021",
+      "listing_date": "2026-08-05",
+      "actual_pp": 13.042372881355945,
+      "prediction_pp": 12.895247139621908,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "INDOMIM",
+      "isin": "INE084101034",
+      "listing_date": "2026-07-30",
+      "actual_pp": 52.9381443298969,
+      "prediction_pp": 41.51414363551311,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "LCL",
+      "isin": "INE0QJW01029",
+      "listing_date": "2026-07-30",
+      "actual_pp": 16.376470588235303,
+      "prediction_pp": 4.045585111528855,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "SBIFUNDS",
+      "isin": "INE640G01020",
+      "listing_date": "2026-07-21",
+      "actual_pp": 6.228222996515687,
+      "prediction_pp": 40.34434043593528,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "ALPINETEX",
+      "isin": "INE1JCQ01037",
+      "listing_date": "2026-07-21",
+      "actual_pp": -5.000000000000004,
+      "prediction_pp": -21.586349553342014,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "LASERPOWER",
+      "isin": "INE17IR01028",
+      "listing_date": "2026-07-16",
+      "actual_pp": 22.626168224299082,
+      "prediction_pp": 24.394207330007912,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "KUSUMGAR",
+      "isin": "INE0ISX01025",
+      "listing_date": "2026-07-15",
+      "actual_pp": 43.86634844868733,
+      "prediction_pp": 43.1701187371919,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "KNACK",
+      "isin": "INE17QZ01016",
+      "listing_date": "2026-07-08",
+      "actual_pp": 7.635294117647051,
+      "prediction_pp": 33.2415058917422,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "CSM",
+      "isin": "INE0ZK601013",
+      "listing_date": "2026-07-02",
+      "actual_pp": -5.000000000000004,
+      "prediction_pp": -20.710226122844336,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "RAMBHAJO",
+      "isin": "INE1SJO01012",
+      "listing_date": "2026-07-01",
+      "actual_pp": 30.04347826086957,
+      "prediction_pp": 40.77652628845309,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "TURTLEMINT",
+      "isin": "INE0OC301013",
+      "listing_date": "2026-06-29",
+      "actual_pp": -10.940789473684209,
+      "prediction_pp": -9.587347937438523,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "HEXAGON",
+      "isin": "INE0JUI01012",
+      "listing_date": "2026-06-12",
+      "actual_pp": 12.577777777777776,
+      "prediction_pp": 14.268465366190895,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "LEAPIND",
+      "isin": "INE00GO01025",
+      "listing_date": "2026-08-14",
+      "actual_pp": -8.849056603773576,
+      "prediction_pp": 11.066031583359516,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "HEROMOTORS",
+      "isin": "INE012G01022",
+      "listing_date": "2026-09-23",
+      "actual_pp": 17.14285714285715,
+      "prediction_pp": 5.188062995527019,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "LUMINO",
+      "isin": "INE185Q01025",
+      "listing_date": "2026-09-03",
+      "actual_pp": 34.53658536585365,
+      "prediction_pp": 44.026456434551235,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "DHOOTTRANS",
+      "isin": "INE01NH01023",
+      "listing_date": "2026-08-17",
+      "actual_pp": 36.285878300803674,
+      "prediction_pp": 41.82280730913517,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "MVELECTRO",
+      "isin": "INE0OWZ01020",
+      "listing_date": "2026-08-06",
+      "actual_pp": 46.82352941176471,
+      "prediction_pp": 45.901098353680965,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "BLSPOLY",
+      "isin": "INE0ZCQ01019",
+      "listing_date": "2026-11-03",
+      "actual_pp": 79.2,
+      "prediction_pp": 46.8223140667924,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "CMLL",
+      "isin": "INE11XY01018",
+      "listing_date": "2026-07-24",
+      "actual_pp": 24.575471698113226,
+      "prediction_pp": 43.15256752577471,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "BCSSL",
+      "isin": "INE0XFY01011",
+      "listing_date": "2026-11-05",
+      "actual_pp": 15.621951219512198,
+      "prediction_pp": 21.967592671274733,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "BLEL",
+      "isin": "INE1EEM01017",
+      "listing_date": "2026-08-19",
+      "actual_pp": 76.21052631578947,
+      "prediction_pp": 38.123041711451805,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "PNGSREVA",
+      "isin": "INE1RDG01013",
+      "listing_date": "2026-03-04",
+      "actual_pp": 6.658031088082894,
+      "prediction_pp": -14.126291865266811,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "HTEL",
+      "isin": "INE0LEG01024",
+      "listing_date": "2026-09-01",
+      "actual_pp": 48.584905660377366,
+      "prediction_pp": 45.916851132695,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "SHAHINVEST",
+      "isin": "INE029N01014",
+      "listing_date": "2026-10-06",
+      "actual_pp": 4.065868263473038,
+      "prediction_pp": 10.101133589143279,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "AASTHA",
+      "isin": "INE2FMX01012",
+      "listing_date": "2026-07-06",
+      "actual_pp": 0.3602941176470642,
+      "prediction_pp": -9.330144805477833,
+      "baseline_pp": 16.92307692307693
+    },
+    {
+      "symbol": "CORDELIA",
+      "isin": "INE0LZF01013",
+      "listing_date": "2026-07-01",
+      "actual_pp": -17.314356435643564,
+      "prediction_pp": -5.740184538054674,
+      "baseline_pp": 16.92307692307693
+    }
+  ],
+  "artifact_hash": "3abe69c6e6335f653b1b2f0c0892a7ba6f21028dfbe013f3f9059ac7903d2e6d",
+  "limitations": [
+    "2026 outcomes were already inspected in prior project versions; evaluation is retrospective",
+    "Current-master survivor and primary archive availability selection",
+    "Chronological distribution shift can invalidate nominal conformal coverage",
+    "No prospective superiority claim or replacement of the registered model"
+  ],
+  "definition_audit": {
+    "reviewed_records_n": 258,
+    "flagged_n": 17,
+    "historical_excluded_n": 7,
+    "evaluation_excluded_n": 10,
+    "inventory_manifest": {
+      "review_date": "2026-12-10",
+      "method": "Exact source bytes checked; primary PDF text scanned for the specific valid-bid qualifier; five scan-based recoveries retain manual rendered review",
+      "policy": "Preserve original study inputs and results, flag uncertainty explicitly, exclude flagged identities from every challenger phase",
+      "reviewed_n": 258,
+      "flagged_n": 17,
+      "unflagged_n": 241,
+      "limitations": [
+        "Phrase audit is conservative and is not a complete semantic proof of gross counts",
+        "Absence of this phrase does not independently certify every source definition"
+      ],
+      "feature_sha256": {
+        "evaluation_2026": "43ac51e4cbab8072224faefe5f4d5a0d853fd7dfa0bc41767db81a83780a9e35",
+        "verified_extension": "e7f80b04b592aa1bdc53698cc0d308c5927fa9c626256335d9ee726caca26b68",
+        "coverage_2026": "52b8ace2df9a0dca9acc652f441fdf140e0dab440e3cc9dbab097af819dd96fc",
+        "verified_training": "0fdf7ff0a687c8cc9dbe62427bf719baef487ef5ae573ed5af73c73424cb8b2d"
+      },
+      "sha256": {
+        "inventory.json": "fd349e2e081a26baf7786b6a27d166f78f4a166b77d875a5ef1a06e7f81e51d6",
+        "flags.json": "283c26c76d6d0636687dde2f037ddcb593a15ed0393dc29fba357634e818a5f5"
+      }
+    },
+    "flags": [
+      {
+        "cohort": "evaluation_2026",
+        "symbol": "BHARATCOAL",
+        "isin": "INE05XR01022",
+        "year": 2026,
+        "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE05XR01022_16JAN2026.pdf",
+        "source_sha256": "9addf3a501f9ca1a2efdab3a8c73fad7fee8b4586d5a0e603d536f43b2e75711",
+        "status": "ambiguous_valid_bid_qualifier",
+        "evidence": [
+          {
+            "source_page": 2,
+            "phrase": "prior to rejections considering only valid bids"
+          }
+        ],
+        "reason": "Pre-rejection summary qualified as considering only valid bids; gross-definition ambiguity, not proof of an erroneous count"
+      },
+      {
+        "cohort": "evaluation_2026",
+        "symbol": "GAUDIUMIVF",
+        "isin": "INE0P8B01020",
+        "year": 2026,
+        "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0P8B01020_26FEB2026.pdf",
+        "source_sha256": "9f7f9c1c5b86f7ecc36bdd9bed2cf109d893db7d7aa0b712688a20bbdb8440b9",
+        "status": "ambiguous_valid_bid_qualifier",
+        "evidence": [
+          {
+            "source_page": 2,
+            "phrase": "prior to rejections considering only valid bids"
+          }
+        ],
+        "reason": "Pre-rejection summary qualified as considering only valid bids; gross-definition ambiguity, not proof of an erroneous count"
+      },
+      {
+        "cohort": "evaluation_2026",
+        "symbol": "GSPCROP",
+        "isin": "INE713R01022",
+        "year": 2026,
+        "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE713R01022_23MAR2026.pdf",
+        "source_sha256": "ae03c3343d2d59d21e991f13ad6c447f1843b8bf3c11c67ee5d05531fa954493",
+        "status": "ambiguous_valid_bid_qualifier",
+        "evidence": [
+          {
+            "source_page": 2,
+            "phrase": "prior to rejections considering only valid bids"
+          }
+        ],
+        "reason": "Pre-rejection summary qualified as considering only valid bids; gross-definition ambiguity, not proof of an erroneous count"
+      },
+      {
+        "cohort": "evaluation_2026",
+        "symbol": "AEROPLANE",
+        "isin": "INE05TO01019",
+        "year": 2026,
+        "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE05TO01019_01APR2026.pdf",
+        "source_sha256": "a994eadded67753d11d390ebba5845dbce6beb92beefc4623406fcaf2c02e7aa",
+        "status": "ambiguous_valid_bid_qualifier",
+        "evidence": [
+          {
+            "source_page": 2,
+            "phrase": "prior to rejections considering only valid bids"
+          }
+        ],
+        "reason": "Pre-rejection summary qualified as considering only valid bids; gross-definition ambiguity, not proof of an erroneous count"
+      },
+      {
+        "cohort": "verified_extension",
+        "symbol": "DIFFNKG",
+        "isin": "INE184O01015",
+        "year": 2024,
+        "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE184O01015_03OCT2024.pdf",
+        "source_sha256": "455fa4b8ed963f783c8ef2b167232b9f0b00a8664ebb9d8541cf965afd9ffa5c",
+        "status": "ambiguous_valid_bid_qualifier",
+        "evidence": [
+          {
+            "source_page": 2,
+            "phrase": "prior to rejections considering only valid bids"
+          }
+        ],
+        "reason": "Pre-rejection summary qualified as considering only valid bids; gross-definition ambiguity, not proof of an erroneous count"
+      },
+      {
+        "cohort": "verified_extension",
+        "symbol": "SAMBHV",
+        "isin": "INE12NJ01018",
+        "year": 2025,
+        "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE12NJ01018_01JUL2025.pdf",
+        "source_sha256": "f6724d4cce2bb1d1cb74f51226c51207767759019cfd136f3399b383f1d52092",
+        "status": "ambiguous_valid_bid_qualifier",
+        "evidence": [
+          {
+            "source_page": 2,
+            "phrase": "prior to rejections considering only valid bids"
+          }
+        ],
+        "reason": "Pre-rejection summary qualified as considering only valid bids; gross-definition ambiguity, not proof of an erroneous count"
+      },
+      {
+        "cohort": "verified_extension",
+        "symbol": "SMARTWORKS",
+        "isin": "INE0NAZ01010",
+        "year": 2025,
+        "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0NAZ01010_16JUL2025.pdf",
+        "source_sha256": "97c37dcc23d5a6a615b2346b45760e27e6e8b7a44674da960fba37a3a436ce71",
+        "status": "ambiguous_valid_bid_qualifier",
+        "evidence": [
+          {
+            "source_page": 2,
+            "phrase": "prior to rejections considering only valid bids"
+          }
+        ],
+        "reason": "Pre-rejection summary qualified as considering only valid bids; gross-definition ambiguity, not proof of an erroneous count"
+      },
+      {
+        "cohort": "verified_extension",
+        "symbol": "CPPLUS",
+        "isin": "INE819V01029",
+        "year": 2025,
+        "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE819V01029_04AUG2025.pdf",
+        "source_sha256": "6fc58a05df31ed20334dac57c883fc9625351d7fe2ee1f6fb7304044eb4aa854",
+        "status": "ambiguous_valid_bid_qualifier",
+        "evidence": [
+          {
+            "source_page": 2,
+            "phrase": "prior to rejections considering only valid bids"
+          }
+        ],
+        "reason": "Pre-rejection summary qualified as considering only valid bids; gross-definition ambiguity, not proof of an erroneous count"
+      },
+      {
+        "cohort": "verified_extension",
+        "symbol": "GEMAROMA",
+        "isin": "INE06XZ01023",
+        "year": 2025,
+        "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE06XZ01023_25AUG2025.pdf",
+        "source_sha256": "425f8729c370e46a4136e58262dde27644f67afc838b77c396d4cc50eddd0d6b",
+        "status": "ambiguous_valid_bid_qualifier",
+        "evidence": [
+          {
+            "source_page": 1,
+            "phrase": "prior to technical rejections considering only valid bids"
+          }
+        ],
+        "reason": "Pre-rejection summary qualified as considering only valid bids; gross-definition ambiguity, not proof of an erroneous count"
+      },
+      {
+        "cohort": "verified_extension",
+        "symbol": "MEIL",
+        "isin": "INE0PKD01011",
+        "year": 2025,
+        "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0PKD01011_26AUG2025.pdf",
+        "source_sha256": "5f98b85fe2831023b013962335b4dc65a14c64aeeb64d1b4290bd8d59a974ef0",
+        "status": "ambiguous_valid_bid_qualifier",
+        "evidence": [
+          {
+            "source_page": 1,
+            "phrase": "prior to technical rejections considering only valid bids"
+          }
+        ],
+        "reason": "Pre-rejection summary qualified as considering only valid bids; gross-definition ambiguity, not proof of an erroneous count"
+      },
+      {
+        "cohort": "verified_extension",
+        "symbol": "VIKRAN",
+        "isin": "INE01R501028",
+        "year": 2025,
+        "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE01R501028_02SEP2025.pdf",
+        "source_sha256": "62ceccfcc109ea2fdc663bc75a93b8064304de1662ab533746342c866b1a4346",
+        "status": "ambiguous_valid_bid_qualifier",
+        "evidence": [
+          {
+            "source_page": 2,
+            "phrase": "prior to technical rejections considering only valid bids"
+          }
+        ],
+        "reason": "Pre-rejection summary qualified as considering only valid bids; gross-definition ambiguity, not proof of an erroneous count"
+      },
+      {
+        "cohort": "coverage_2026",
+        "symbol": "ORIENTCABL",
+        "isin": "INE0J1N01028",
+        "year": 2026,
+        "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0J1N01028_01OCT2026.pdf",
+        "source_sha256": "4863e4e6a8f2a8f0fe301191928fec7673cbf79d48946a15a8a9c574056d2ea4",
+        "status": "ambiguous_valid_bid_qualifier",
+        "evidence": [
+          {
+            "source_page": 2,
+            "phrase": "prior to rejections considering only valid bids"
+          }
+        ],
+        "reason": "Pre-rejection summary qualified as considering only valid bids; gross-definition ambiguity, not proof of an erroneous count"
+      },
+      {
+        "cohort": "coverage_2026",
+        "symbol": "SHIPROCKET",
+        "isin": "INE0FOO01011",
+        "year": 2026,
+        "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0FOO01011_18AUG2026.pdf",
+        "source_sha256": "b71a5303ffacef90c34458f6f129369dfcb6a5b099fe99c4ad97fd88ce0dff79",
+        "status": "ambiguous_valid_bid_qualifier",
+        "evidence": [
+          {
+            "source_page": 2,
+            "phrase": "prior to rejections considering only valid bids"
+          }
+        ],
+        "reason": "Pre-rejection summary qualified as considering only valid bids; gross-definition ambiguity, not proof of an erroneous count"
+      },
+      {
+        "cohort": "coverage_2026",
+        "symbol": "ARDEE",
+        "isin": "INE0XNF01022",
+        "year": 2026,
+        "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0XNF01022_11AUG2026.pdf",
+        "source_sha256": "5d11a8b0e11a78210b17147a713d1b4bfc0273ee36517b69fa8e2004357a46d9",
+        "status": "ambiguous_valid_bid_qualifier",
+        "evidence": [
+          {
+            "source_page": 2,
+            "phrase": "prior to rejections considering only valid bids"
+          }
+        ],
+        "reason": "Pre-rejection summary qualified as considering only valid bids; gross-definition ambiguity, not proof of an erroneous count"
+      },
+      {
+        "cohort": "coverage_2026",
+        "symbol": "JNPR",
+        "isin": "INE05C901015",
+        "year": 2026,
+        "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE05C901015_05AUG2026.pdf",
+        "source_sha256": "023fd0cfae0c6a4d264aebbf0d3a2020bcc10483b8ccbc55b0be5059e3011a2c",
+        "status": "ambiguous_valid_bid_qualifier",
+        "evidence": [
+          {
+            "source_page": 2,
+            "phrase": "prior to rejections considering only valid bids"
+          }
+        ],
+        "reason": "Pre-rejection summary qualified as considering only valid bids; gross-definition ambiguity, not proof of an erroneous count"
+      },
+      {
+        "cohort": "coverage_2026",
+        "symbol": "CMRGREEN",
+        "isin": "INE00WV01027",
+        "year": 2026,
+        "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE00WV01027_09JUN2026.pdf",
+        "source_sha256": "173d71c14cab6d8a81e4a16b9eb9bb8b04689a0a961a7d7000b6beffea5f3251",
+        "status": "ambiguous_valid_bid_qualifier",
+        "evidence": [
+          {
+            "source_page": 2,
+            "phrase": "prior to rejections considering only valid bids"
+          }
+        ],
+        "reason": "Pre-rejection summary qualified as considering only valid bids; gross-definition ambiguity, not proof of an erroneous count"
+      },
+      {
+        "cohort": "coverage_2026",
+        "symbol": "PARASHLTH",
+        "isin": "INE661T01029",
+        "year": 2026,
+        "source_url": "https://nsearchives.nseindia.in/corporate/IPO_27102026180507_BOAAd.pdf",
+        "source_sha256": "cb1cf2ed7d7e5ec807ac600c86dc428656b7065c6d5e7bef06d5f8aaa35f5091",
+        "status": "ambiguous_valid_bid_qualifier",
+        "evidence": [
+          {
+            "source_page": 2,
+            "phrase": "prior to rejections considering only valid bids"
+          }
+        ],
+        "reason": "Pre-rejection summary qualified as considering only valid bids; gross-definition ambiguity, not proof of an erroneous count"
+      }
+    ],
+    "policy": "Flagged records are excluded from every challenger phase. Original study data and metrics are preserved with explicit caveats."
+  },
+  "registered_model_comparison": {
+    "model_hash": "844914f8f8728bca01cede430a6bd25fb3f0519beb3db8f765ca2c4f00559c61",
+    "same_evaluation_n": 95,
+    "registered_model": {
+      "n": 95,
+      "mae_pp": 16.099983702481232,
+      "rmse_pp": 20.480561407209397,
+      "r2": 0.3897617078936997,
+      "direction_accuracy": 0.7789473684210526
+    },
+    "registered_intervals": [
+      {
+        "n": 95,
+        "covered": 81,
+        "nominal_coverage": 0.8,
+        "coverage": 0.8526315789473684,
+        "coverage_wilson_low": 0.7677140150925396,
+        "coverage_wilson_high": 0.9101391934638322,
+        "mean_width_pp": 61.18534223680833,
+        "interval_score_pp": 74.82324037989008,
+        "status": "evaluated"
+      },
+      {
+        "n": 95,
+        "covered": 83,
+        "nominal_coverage": 0.9,
+        "coverage": 0.8736842105263158,
+        "coverage_wilson_low": 0.7920785988097695,
+        "coverage_wilson_high": 0.9262434580186244,
+        "mean_width_pp": 64.57379579602512,
+        "interval_score_pp": 87.17018978679873,
+        "status": "evaluated"
+      }
+    ],
+    "challenger_mae_improvement_pp": 1.1313512635605232,
+    "paired_listing_date_cluster_95_ci_pp": [
+      -0.6796674430975368,
+      2.9930417438673698
+    ],
+    "bootstrap": "5000 paired listing-date cluster resamples; seed 42; retrospective, not a promotion decision"
+  },
+  "design": {
+    "created_at": "2026-12-10T10:45:19.716109+00:00",
+    "status": "retrospective_challenger_design_before_source_expansion",
+    "scope": "Explicitly classified NSE Main Board IPOs currently present in official securities master, listed 2023-2025; existing reviewed identities excluded from new downloads; survivors/source-availability bias retained",
+    "source_selection": "All 2023-2024 current master identities not already reviewed, excluding explicit SME/FPO classifications; 2025 classified Main Board IPOs not already reviewed. Classification requires official advertisement designation or an explicit mainboard IPO designation in the original basis notice; unmatched/ambiguous cases remain excluded. No selection on listing gains.",
+    "fitting_years": [
+      2023,
+      2024
+    ],
+    "model_selection": "Quarterly expanding-origin validation during 2024; train labels available before each validation cutoff; at least 30 training and 5 validation records per scored fold; require at least 3 scored quarters for data-supported selection",
+    "candidates": {
+      "training_median": {},
+      "ridge_1": {
+        "log1p": true,
+        "training_only_standardization": true,
+        "alpha": 1
+      },
+      "ridge_10": {
+        "log1p": true,
+        "training_only_standardization": true,
+        "alpha": 10
+      },
+      "ridge_100": {
+        "log1p": true,
+        "training_only_standardization": true,
+        "alpha": 100
+      },
+      "huber": {
+        "log1p": true,
+        "training_only_standardization": true,
+        "epsilon": 1.35,
+        "alpha": 1,
+        "max_iter": 2000
+      },
+      "shallow_booster": {
+        "loss": "absolute_error",
+        "max_iter": 100,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 15,
+        "l2_regularization": 10,
+        "learning_rate": 0.05,
+        "random_state": 42
+      }
+    },
+    "selection_rule": "Lowest equally weighted quarterly MAE divided by fold training-median MAE; numerical ties within 1% prefer simpler median then Ridge (larger alpha first), Huber then booster; report every candidate and fold",
+    "calibration_years": [
+      2025
+    ],
+    "calibration": "Chronological split conformal absolute residuals; 80% and 90%; no recalibration from 2026 outcomes",
+    "evaluation": "Every admissible reviewed 2026 record including recovered exclusions, explicitly retrospective; 2026 outcomes cannot select the model or its hyperparameters",
+    "registered_prospective_model": "Unchanged exact frozen artifact and protocol; this challenger is research-only and will not rewrite or replace study forecasts",
+    "promotion": "No claim of prospective superiority; if selection folds insufficient, report that limitation and keep fixed Ridge alpha=10 as predeclared fallback"
+  },
+  "additional_data_manifest": {
+    "version": 1,
+    "review_status": "reviewed",
+    "scope": "2023–2024 current NSE master identities plus officially classified 2025 Main Board IPOs; excludes original verified extension identities",
+    "candidate_n": 313,
+    "accepted_n": 91,
+    "excluded_n": 222,
+    "year_counts": {
+      "2023": 34,
+      "2024": 25,
+      "2025": 32
+    },
+    "universe_complete": false,
+    "limitations": [
+      "Current-master survivor selection",
+      "Primary archive availability selection",
+      "NSE scope excludes BSE-only listings; not the complete Indian IPO universe"
+    ],
+    "reviewed_source_hashes": [
+      "03353ad1207dbd1c2b4e6add786f6a16efd065458b6b3b691becc47dd564cb4e",
+      "043c37f167c8696c50338dadd8649006427d29be77a87ee9327015bc4c0901f2",
+      "054d517c88f87459a4a188acaaea4e64149b56a33d07ffaedc39b6838b3d458c",
+      "0b9c25c68c6daadfc81de4f9bab2f7e0d93ada80d1befa9cec2e85c84f5713ab",
+      "0bfe9b0461db4044d669e9ac3dc2b6f0731e9ee064203fad28a3558cbe56db66",
+      "0ffa3e9dbffcfffb5b92046a3dc2f385a5088c847c9d5eb32288db2a37d27296",
+      "11e048ccbfe22d7ec07783b4424ec4692ef242de9e698481c4fe2f94733d600c",
+      "12a1db223513238e7d719ed5e3338e9fd568572ad92177788246b6b9e260f4fc",
+      "18577da6510e97fe02fe43536d7f40cbeadd3b77dfa197f4d20d6d6875d103b2",
+      "1a47529289f57f2cae04436a874fb86997f8e8b90e44e6508d2a88afac460370",
+      "1c08896edc816c32de69cc50d0b24459e17928c721192c044ede1b7f7dbfe179",
+      "1c198ab0aafc445cfe3bf6f8eadb273d68ee827872316f1ad53a41a42f355a1f",
+      "1d91f8872f7567ea237c1885a8eb0f24849a985bf67d688a666969fe14b57cf2",
+      "1dfc49a64e4fa3d607dbb981ad634094e479215e887f5bee3f77b7339cbc6eb8",
+      "218f1bec8f84db9be234726357aca06f9ae4df48bcd60a74f438c2eb44afec57",
+      "2b6d6ad57680cbd1af4579982ae5ca1c5e3d7dd14f25fd813b22bf63d31dd7f4",
+      "2bde304f27b607e6e0c103610222f1501eba335dd39160d0a7982308d0b8a1ab",
+      "2eb4484503b7cb9b8454384461075aa7459eba1badee6f3c8ca9a1f0f47227fe",
+      "2f1f9c898387f98502a34828cade78342644080eb23779950040324532e52995",
+      "3076c83872a3072ddf33002eab470ab369803967cb35913cee765ce8d7a0f1ea",
+      "30bd312b433e62afe5f6a10be5a6472f35af0b36159d587e2ac7153017eb63e3",
+      "3111de158efeba648349e16188895a7403959bb4eb4f80dfc388f3d3d0ede27f",
+      "34be8140c4b4604ffca17ffec98a7dc72aefe097aafa9efbc96ae0f6c0d78353",
+      "36ab44023c000e505a271ed1d34409034bfddb674bdba87a2cb764e8ea50404e",
+      "39f54284981b9a71d5a748a91932e3ef3da1da40edc19e70018d8678d5feca59",
+      "3d3a307ca55777014fc540538e7c5cc0e1dcc1fd1ef5568d9a99d2d899289b67",
+      "3ecf76450d3c166b2094ca71375062f47f011f23320234ce16a461b1c0db205e",
+      "3f235f1e23402ce263eaed1a401ed912baba64185edfb87e66d326e507214d7c",
+      "4226a45569f84705c293a2d5f562d4283d4de92ac445cb004dbb18319d51a19b",
+      "45e2e47a8d7df6d896e4a877d0d02dd4c4821d29ecf0cd3ce55fb46142372559",
+      "4d92d1ca35958d043fedfbc742389b610ef926d69fb2ff480dd67a83210a9857",
+      "591451e2af01348974fb80c57a290c80438bf8e06358b6258f8595abc269947d",
+      "5b30c259edcb526b38d9423f378f9f8e47f07cc366920b52cfdda72f15e0ca19",
+      "611a9e889245c07828219780042df8079b13e6110767e685f7f4401ec7a1b3a7",
+      "624a38d954e89672c7a50d183236e58387aa53067e1296456eede99829be5794",
+      "6622329a4818b83fca6a1b939e7ec672af59b33bd4a74665d6b5ee0b6839514c",
+      "69855f02dc068711ce0978607e8cdc04b9283a9d9fe6f08e9a3b5e03bb2cf9a2",
+      "6d17d4d0d8c35795c8138e52eff27cfd9cada7274c71af8f1f068171e3bdc74e",
+      "6dece5256ca5fbc8ae2ab3d959ed7cd60dc1549e3b5a3c910fd4e3d2523f1d88",
+      "7071e8833ec16d8c2984c95a795f404da719f29e0c9cc0ebd315a9cff44c4593",
+      "711ee03fcb85546c4d22bef3fda4da6c8a247050232fd09890d2950d03646127",
+      "7140e2709d05b0c17da7b9be63b0d8df23cc2becf3a96c179fb83b5db0524beb",
+      "71551dd28335632c78357b942f25d2fdf2efaecc4071898133cc7dc3dea8c008",
+      "725845460fe96782d69fc794a927c4653bbf1707bec567c3a4698b28a952ba1e",
+      "732842bdaec1ee488228f5bdec9032ce21e3ca5ee84c7f6623b4c5b770d723d5",
+      "74fa24e35dce43fb0d2a12cafaca0c4aa562fc6798e2a76349c631387013e0d3",
+      "751d8410d65e07924c5f964751f7f62505a9d606b0bc3e33b4593ba02cb4ed8c",
+      "75c3641672ddcf18d9f6e76e5686d018af0c98502e29f6cf178d28b821131fd9",
+      "79a3ffa0a5a1ff4e2596abe2567c07bcdb36f4d85c5e04dcf566beb199bee3aa",
+      "7b0f2b29b33c8a7969dc96fa0aa9e39ce3ae2c1d680208b21f83c3d669a434e1",
+      "7f41c75d8ad0c33db5de92f1b485701010656444d32995cdfdc20cbe6dc1de80",
+      "80bf4a8b1073b7081ee2742678986bc5f779dcb0bf1b362c4cc12d21ba12af7b",
+      "83b977d6946c8eb8eedb5b2465ae0e3a6e2d4dbc9026b6481fa864e9e7786ebf",
+      "84827c7b10ff97b2205e540f87dbf532ad1ec25688db34759017526ea516cb2a",
+      "84aca9fde185c657db7a86d094e747843a2d859ec41c684381a82782c646e346",
+      "86b63f77df61b6aaa04011adbf5cd022926ec65da43e158041478c96cc3467a0",
+      "870d0e0077e6e78c188ef420e971c0fcfeb87e98fdb87fc777f46a444f97d5c5",
+      "88f4cd67e4d10995e7647f19b089d3d2334ab52f8a95b9787606e73055dbccb5",
+      "89600cf4fac7521e9916e80044cc8bb467f5a1335c3a080b299f6377270a1ca2",
+      "899a94243090074d16e5d2860a1edda8a8d99e4e3ab04423ef0622eddf3b1ae8",
+      "8b537034040139f83bc24c658659d68e0b95ea2362447e92471861d52e35db6b",
+      "8ff304a16ae61a01b690bb340bfe2d2c926f1018b11fb579c366e2a47859021f",
+      "9b8b820fddb79fdbab708a685cce72dfa7c3e3a7fba72b188bde76438ee4f2b3",
+      "9c5e0f39fbb91f1ce87cefd852e9ee59a195454314115175925b9cca0e087718",
+      "9e9bcb975867c59587370f04daa1997e3d6ea7d70afef95dd99c69201dcc5448",
+      "a0e91371a306f04bf1a7b79e3c92b104c967032008184810f2902653a9baa95e",
+      "a162dcf36a69af10fb94b0e43190ba98c4ede4a781637e3dc18757551ebe6b96",
+      "a68d7f9cbe9d0030631e18eb5da96b5849aedc2037710c3e151b272c3bb7f776",
+      "ab34ef2cb16b7d790e050381690f2b7fdfe67121589305b5481a6cf52a5e5610",
+      "b0c9c6fe5c925a6d9378fd4d0bc0ed3670f017b54acd7623484b365cbf3933a9",
+      "b7e36f4bda7947685ca005dab76e104e6157f996ea2d8e557c4bcb350c93dceb",
+      "c6030be21c1f48162af70cb31c21921d5d17b24854ed97676e5cbf0b4dbefcb0",
+      "d45e5273992e4dce23b3576c8498e219346c8ab69b6771e66173c6cee76e1c3a",
+      "d5940e35f9821872ec9957eea1d864e699f6650d64a50aedad54f85851ff692a",
+      "dab496cae3faf6d165956124e7d77bbb2032c2c26965611be2b40bc31bfc7d7b",
+      "dbd10d43170cc23c89a3aafdd056c5d5faef2380cdb66ca6a7ae629ca5595d80",
+      "dec09279925fcbb9fdafa175aa811568894b96bc85c6dd625d8febf88621b8f4",
+      "e311faee6d91e49c1ef3e0d9235d9aa937158068b2ee9e8f9fc467cfec3bb27e",
+      "e4d6a0bd2e5402acee971fb31dfc65fc9730c1cf8b231f7f09cc3d79096e990a",
+      "e54db94e155b8bc31511b71d5beefffc3ab387ea23aebc174394f3ad11e39de4",
+      "e689dca52131b81a3eeb25594b4071f10b83c584d5603ff74be7e8be081beb79",
+      "e8621db764d8e922c3df6236f80bff12b79315344e5845d0e527b25cc73e188a",
+      "eb657b9919f2250e1a63155574eb1ada5bf3067f51f5c7b72b31dc235210bd03",
+      "ebd6c22554a2f03f2ce808195ca64b419bdf9c4975df924be826aa6d82e02054",
+      "ef4829c819c126e01b10a88ac7c61f4cfefc5a6909e55bb239abf1a1703065e1",
+      "f1c5fb132f7907a15749fab6ec2d146615218e2881755c7795c9d7e9449a5473",
+      "f410ad6ad5622373a6ebff6672d2a23447b502c2c5e21db7f138c08fc0a2f1e3",
+      "f576a6f15d4ee1e9e9f622f85882e8bbfd109ae711993caafbc4c3944e36436e",
+      "f620c248ce3e8fd31ecaab8d4900122fc996f24a1c4b574f3b8da6a187a7d595",
+      "f7492c4398430bba7dd85c7f906dfcc158ea78df6b254a47f6005402b34aac5b",
+      "f8bf2d17c134d6a513f5806c68d1e982dee0a0d1a851814524c7bce90f3a84ce"
+    ],
+    "sha256": {
+      "candidate_registry.json": "fc6074eaf38904efd363f30415d38ce1a64155cccb3a791d7d31f41bd001f498",
+      "classification_evidence.json": "56640fa69b4d2bd413b366c4e9f85451e3dfd7bbfd739dc6b30cc489f5d44789",
+      "exclusions.csv": "9c8e7fdeb265160cfac6812c832257c3e06952633014286e4c90f60449b4ae54",
+      "features.csv": "0fdf7ff0a687c8cc9dbe62427bf719baef487ef5ae573ed5af73c73424cb8b2d",
+      "identity_snapshot.csv": "1c2812d3fa1f60a3388955549e58845f26234b04562b5f4b3b5318767a3e3860",
+      "outcomes.csv": "efaa4bbdfd21b6aa712bf95e59daf2dd6ba1386d305dfcc8afbe21c710e6551e",
+      "price_sources.json": "ee041ecd0c0eb2e835490ea9a7be9087943efcfd80643f050a3ac0b7fa5a458b",
+      "publication_metadata.json": "6059d3a27d7886ee8747bca0a31574756b6f025446d656dd0acfc5a074992e25",
+      "register_sources.json": "0eeab54e7bc9413f979b11cbcc00a6bdb59e8dd1b819c640d8953278e05add8e",
+      "review.json": "cd14302ae43e72f9ae1b230eebfff548dc8724e8a6bbed83dbab8b606801b7c9",
+      "subscription_counts.csv": "bbee7aca34526b763cfb1d388a1d4581ca8f3f03bc04586cfad054d5931fdb03"
+    }
+  }
+}

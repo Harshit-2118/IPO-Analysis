@@ -1,0 +1,2324 @@
+[
+  {
+    "cohort": "evaluation_2026",
+    "symbol": "BHARATCOAL",
+    "isin": "INE05XR01022",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE05XR01022_16JAN2026.pdf",
+    "source_sha256": "9addf3a501f9ca1a2efdab3a8c73fad7fee8b4586d5a0e603d536f43b2e75711",
+    "status": "ambiguous_valid_bid_qualifier"
+  },
+  {
+    "cohort": "evaluation_2026",
+    "symbol": "AMAGI",
+    "isin": "INE121R01077",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE121R01077_20JAN2026.pdf",
+    "source_sha256": "f9a51ad12e0705ac1e45dcdaa6d0ccb59f1784a3a7b1e284eca5b8859f6acbaa",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "evaluation_2026",
+    "symbol": "SHADOWFAX",
+    "isin": "INE12UN01015",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE12UN01015_27JAN2026.pdf",
+    "source_sha256": "ee958c5069caa9dec6cc490b93ca369b3394a672e7d43beb5a3e0d1bc8ba0cac",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "evaluation_2026",
+    "symbol": "AYE",
+    "isin": "INE501X01029",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE501X01029_13FEB2026.pdf",
+    "source_sha256": "a9ffc763f04207019286d09f70ae56adffe780f601824467cd2315f8a04577ba",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "evaluation_2026",
+    "symbol": "FRACTAL",
+    "isin": "INE212S01015",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE212S01015_13FEB2026.pdf",
+    "source_sha256": "4d70c2d9a6e70037bc2986fac2418a22430ba75b26df044b6c30210ede117992",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "evaluation_2026",
+    "symbol": "GAUDIUMIVF",
+    "isin": "INE0P8B01020",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0P8B01020_26FEB2026.pdf",
+    "source_sha256": "9f7f9c1c5b86f7ecc36bdd9bed2cf109d893db7d7aa0b712688a20bbdb8440b9",
+    "status": "ambiguous_valid_bid_qualifier"
+  },
+  {
+    "cohort": "evaluation_2026",
+    "symbol": "CLEANMAX",
+    "isin": "INE647U01026",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE647U01026_27FEB2026.pdf",
+    "source_sha256": "0853e33dfa61d8e9925f5b389c6e212e83c8e40d1bbe5db59adebd42d2d3089d",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "evaluation_2026",
+    "symbol": "OMNI",
+    "isin": "INE0UH301010",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0UH301010_04MAR2026.pdf",
+    "source_sha256": "a88e62bb21551780ec04723b1d2dfea2416a2782ac43a77726f1e10c84577f1c",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "evaluation_2026",
+    "symbol": "SEDEMAC",
+    "isin": "INE00XB01019",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE00XB01019_10MAR2026.pdf",
+    "source_sha256": "b1d6e27674b08fd3eda5bee3a33be902dc5ade8b55ca97542b738bb86e7fcefa",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "evaluation_2026",
+    "symbol": "RSL",
+    "isin": "INE313L01016",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE313L01016_18MAR2026.pdf",
+    "source_sha256": "32d4cd1c092b9017a726e3beae428f2bd1c6f76f4bade6cf63ec0a962bd034a2",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "evaluation_2026",
+    "symbol": "INNOVISION",
+    "isin": "INE0ADB01012",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0ADB01012_20MAR2026.pdf",
+    "source_sha256": "45c8226c523e77e718cb00fa98c6ef30a334b1272fe002480bcd3b1a3144ec50",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "evaluation_2026",
+    "symbol": "GSPCROP",
+    "isin": "INE713R01022",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE713R01022_23MAR2026.pdf",
+    "source_sha256": "ae03c3343d2d59d21e991f13ad6c447f1843b8bf3c11c67ee5d05531fa954493",
+    "status": "ambiguous_valid_bid_qualifier"
+  },
+  {
+    "cohort": "evaluation_2026",
+    "symbol": "CMPDI",
+    "isin": "INE05HV01027",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE05HV01027_27MAR2026.pdf",
+    "source_sha256": "ef9036b3e75c42e145c287150313c4a1bdb19f0ff798f51c8ed96446b576da11",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "evaluation_2026",
+    "symbol": "AEROPLANE",
+    "isin": "INE05TO01019",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE05TO01019_01APR2026.pdf",
+    "source_sha256": "a994eadded67753d11d390ebba5845dbce6beb92beefc4623406fcaf2c02e7aa",
+    "status": "ambiguous_valid_bid_qualifier"
+  },
+  {
+    "cohort": "evaluation_2026",
+    "symbol": "POWERICA",
+    "isin": "INE921L01032",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE921L01032_01APR2026.pdf",
+    "source_sha256": "6d47bea2985462e754bed5db88b3544667df109a6f97207323e87795bae63c5a",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "evaluation_2026",
+    "symbol": "SAIPARENT",
+    "isin": "INE0H9F01037",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0H9F01037_01APR2026.pdf",
+    "source_sha256": "9e449e8fab49bcaf2afcef83350ba77bd5005ec6be7bd1c8fc44c5125bf70893",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "evaluation_2026",
+    "symbol": "OMPOWER",
+    "isin": "INE25E901019",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/IPO_16042026172028_BOA.pdf",
+    "source_sha256": "ce4d1f53f2890863c4836e618606ef49df3faf674453e699a7ca49e2a0bdd68c",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "evaluation_2026",
+    "symbol": "KISSHT",
+    "isin": "INE12F801023",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE12F801023_07MAY2026.pdf",
+    "source_sha256": "50ab3828a2255e40e6df9516937424c7d7c8b837cc58c7227e718b8f66dbca85",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "evaluation_2026",
+    "symbol": "FUSIONCX",
+    "isin": "INE0N2201019",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0N2201019_21OCT2026.pdf",
+    "source_sha256": "bbf9c354d5b8f8af42a63e500665ab93e2bdbf6777b554ac127aed7d9886cf36",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "evaluation_2026",
+    "symbol": "BONFIG",
+    "isin": "INE28SO01013",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/IPO_22102026182959_BasisofAllotment.pdf",
+    "source_sha256": "281eb1fca259ea29dea78ab83cfc6b6bf723ef68eff7d00fe563741cbe46c828",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "evaluation_2026",
+    "symbol": "HDFIRE",
+    "isin": "INE18AK01028",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/IPO_19102026172028_BasisofAllotment.pdf",
+    "source_sha256": "f75dd2fd10cf0b93dd4be89503cd1a1f779ab1db12518fa4b4e99d51f8ba0b19",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "evaluation_2026",
+    "symbol": "TONBO",
+    "isin": "INE0LDG01026",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/IPO_22102026193751_BasisofAllotment.pdf",
+    "source_sha256": "a67dda65744e19f513174b23c5cd5f963ded870e36f04f8a99e7de2732ede6d0",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "evaluation_2026",
+    "symbol": "ZETWERK",
+    "isin": "INE09PO01019",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE09PO01019_22OCT2026.pdf",
+    "source_sha256": "fd6f0997e705608a5941f60373cc6e1382964ffd997392f290233f0bfd181b8f",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "evaluation_2026",
+    "symbol": "EDELALTS",
+    "isin": "INE528L01027",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE528L01027_30OCT2026.pdf",
+    "source_sha256": "03e275602e3bb70e05d73958c4a47dc6d9854654c90a9b8267439a45c640bcee",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "evaluation_2026",
+    "symbol": "SFCTECH",
+    "isin": "INE0PKN01028",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0PKN01028_02NOV2026.pdf",
+    "source_sha256": "0f97e48c63aad54ad8c145954e4026727efc9098243c14b1d54a8cab20a7eba1",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "evaluation_2026",
+    "symbol": "MAHACOAL",
+    "isin": "INE03K401026",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE03K401026_26NOV2026.pdf",
+    "source_sha256": "7c7b52b28737a1238a34e5ac3ba9aa236d08bc9464bb06b63391f76591d3540f",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "ARKADE",
+    "isin": "INE0QRL01017",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0QRL01017_23SEP2024.pdf",
+    "source_sha256": "dcfa09d400c5bf997e73f959ad0f34dfc1f3a44ea60204b8bcc0f7219c59c2cd",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "NORTHARC",
+    "isin": "INE850M01015",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE850M01015_23SEP2024.pdf",
+    "source_sha256": "0d5c0f572067be020d9970878bf2436034f7e39aa7301ca1239184ec57419520",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "WCIL",
+    "isin": "INE0CJF01024",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0CJF01024_23SEP2024.pdf",
+    "source_sha256": "a7f6d617c6614eb7b2d1073cd5f4920817911e60bc329b4b44a9b728d073c563",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "MANBA",
+    "isin": "INE939X01013",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE939X01013_27SEP2024.pdf",
+    "source_sha256": "a1a7a54b597b2066dc7d84470b01717e698972486572547766878de5893c7e7d",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "DIFFNKG",
+    "isin": "INE184O01015",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE184O01015_03OCT2024.pdf",
+    "source_sha256": "455fa4b8ed963f783c8ef2b167232b9f0b00a8664ebb9d8541cf965afd9ffa5c",
+    "status": "ambiguous_valid_bid_qualifier"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "HYUNDAI",
+    "isin": "INE0V6F01027",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0V6F01027_21OCT2024.pdf",
+    "source_sha256": "19a1d4466eeb27a021918b49e51d37b01d8af8d43c7d0b4e8180bcb7d153949c",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "WAAREEENER",
+    "isin": "INE377N01017",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE377N01017_25OCT2024.pdf",
+    "source_sha256": "54963429fdb7830dcb1e282b19b1db3e8b8f65f43e60acf64411ab288e717e74",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "GODAVARIB",
+    "isin": "INE497S01012",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE497S01012_29OCT2024.pdf",
+    "source_sha256": "7d17cb199f7f4a8b6d024379471b56c7b4e180d14e960995e7140c6b595dc722",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "AFCONS",
+    "isin": "INE101I01011",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE101I01011_31OCT2024.pdf",
+    "source_sha256": "bd3ba6ba5c55480c4fa76607899a5de7f556b390d41121d465ac2995159214c8",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "SWIGGY",
+    "isin": "INE00H001014",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE00H001014_12NOV2024.pdf",
+    "source_sha256": "6e9ae96be34766710b46ef00e93a187cc0fb817a1e24e14d7672128e4e8062d3",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "NTPCGREEN",
+    "isin": "INE0ONG01011",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0ONG01011_26NOV2024.pdf",
+    "source_sha256": "dd40f1b99f327a8ecb067289c79088f5c043877cb88e39faee784410bbc9b56f",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "MOBIKWIK",
+    "isin": "INE0HLU01028",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0HLU01028_17DEC2024.pdf",
+    "source_sha256": "91a7f6a2d0a4cda7ee91108c8d2a811ce57944329641c8e7f85972590f6bdb22",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "SAILIFE",
+    "isin": "INE570L01029",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE570L01029_17DEC2024.pdf",
+    "source_sha256": "63c136dc9e1c50387241a316024f613ab57e38632dc51e6e62d0ec80c0f0840d",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "VMM",
+    "isin": "INE01EA01019",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE01EA01019_17DEC2024.pdf",
+    "source_sha256": "b10a5ff9997ab1194107a78ff2e86eb37e15440cdef02407ad58af14299f5b22",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "IKS",
+    "isin": "INE115Q01022",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE115Q01022_18DEC2024.pdf",
+    "source_sha256": "70f8045e9a5a24b8ec23d3bd43f44a5152237f849b1a75ae4f832822f272ab6c",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "CEWATER",
+    "isin": "INE037Z01029",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE037Z01029_26DEC2024.pdf",
+    "source_sha256": "89498c9c5934dd0188d4b3b5ebf1d15e2d70358209ca8f621fece64f7d1f8b02",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "DAMCAPITAL",
+    "isin": "INE284H01025",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE284H01025_26DEC2024.pdf",
+    "source_sha256": "2aa91cecae3a118c00e7cbee62d4e2510858fe57609ff681f6535f0c0d616ae5",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "MAMATA",
+    "isin": "INE0TO701015",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0TO701015_26DEC2024.pdf",
+    "source_sha256": "2562e6b7a5138a683ce2b32031b76b8ad6ff5d14db91320b507844551b2b4b7e",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "SANATHAN",
+    "isin": "INE0JPD01013",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0JPD01013_26DEC2024.pdf",
+    "source_sha256": "b25cb02c53f35578935e928946f2dea3e08ec633b59f5f53738da157c41b1643",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "TRANSRAILL",
+    "isin": "INE454P01035",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE454P01035_26DEC2024.pdf",
+    "source_sha256": "75b9b2114ed62f7e845f39cf7b08edcf2ac451d2ce6797818f4fbfe4ab4e379b",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "CARRARO",
+    "isin": "INE0V7W01012",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0V7W01012_27DEC2024.pdf",
+    "source_sha256": "f6ccc06a04afa8171d8579321efc701aaaa625445aabc3ccb28822f79e67b692",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "SENORES",
+    "isin": "INE0RB801010",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0RB801010_27DEC2024.pdf",
+    "source_sha256": "6f8067ec6ae3862b7b696a4f1b1f7266c7e755caeb4d6445f6134f76779213a6",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "VENTIVE",
+    "isin": "INE781S01027",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE781S01027_27DEC2024.pdf",
+    "source_sha256": "66dabe4fc650350a775d3198a17dca2dd0ca88ec5f663a8c06e530a03127e63c",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "INDOFARM",
+    "isin": "INE622H01018",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE622H01018_06JAN2025.pdf",
+    "source_sha256": "7c00752625115d04bac8c029a237fc49f2f24ab1e222b35f40494bfce0f17995",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "LAXMIDENTL",
+    "isin": "INE0WO601020",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0WO601020_17JAN2025.pdf",
+    "source_sha256": "6c9efa7ac9ef28ab6aa5e764fbc87be746197b52b1516289f87f22905e292a72",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "STALLION",
+    "isin": "INE0RYC01010",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0RYC01010_22JAN2025.pdf",
+    "source_sha256": "458a953fe01ecff8e398d6cb676e7219e1aca1f5f1b386e6d28b056bd943f73b",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "DENTA",
+    "isin": "INE0R4L01018",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0R4L01018_28JAN2025.pdf",
+    "source_sha256": "1529a1262ca6aca249ad2048ba16306fa903631f2dafb56374693d5710e00a27",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "AGARWALEYE",
+    "isin": "INE943P01029",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE943P01029_03FEB2025.pdf",
+    "source_sha256": "ca3a7f140e160e8f6596ff05b7bcd03ec3ae89abd2aef74edb4d2ff75d06f988",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "AJAXENGG",
+    "isin": "INE274Y01021",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE274Y01021_14FEB2025.pdf",
+    "source_sha256": "d59d954ba3f5308420888bbd58a8d06bed7d401a1c443ba8906b2472aa358b72",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "HEXT",
+    "isin": "INE093A01041",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE093A01041_18FEB2025.pdf",
+    "source_sha256": "f2e4d7da5d959b96df81c79cd6929a900059e1c79b5046c65598e5a7e6d2217c",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "QPOWER",
+    "isin": "INE0SII01026",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0SII01026_21FEB2025.pdf",
+    "source_sha256": "b6649fb42a9a89475dd2a9792eb46c30779252ab3d9f20f2f555d3173e0d13db",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "BORANA",
+    "isin": "INE16SF01016",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE16SF01016_26MAY2025.pdf",
+    "source_sha256": "c1ccf1ff64e665ea92b9893f5d038d5e7edd2a9ec65a147d7dd05bb173b30081",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "AEGISVOPAK",
+    "isin": "INE0INX01018",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0INX01018_30MAY2025.pdf",
+    "source_sha256": "e8b0267e4928127455895cf75984075a21115fbf95bdae7bcfda2ee60842029b",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "SCODATUBES",
+    "isin": "INE090501011",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE090501011_03JUN2025.pdf",
+    "source_sha256": "98a46139457eb7b9e14c207efec137afbac9476fb30926131ccd8cf39e6b510d",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "OSWALPUMPS",
+    "isin": "INE0BYP01024",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0BYP01024_19JUN2025.pdf",
+    "source_sha256": "9b1e99997c2c6bcfe7a6a6caba0801f93f24422a3529980764a5e64cd12d1c15",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "ARIS",
+    "isin": "INE0H9P01028",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0H9P01028_24JUN2025.pdf",
+    "source_sha256": "c569a83a8d90109323758f2217779cef7ef50c677e8b886e1e288f310514c81d",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "ELLEN",
+    "isin": "INE236E01022",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE236E01022_30JUN2025.pdf",
+    "source_sha256": "bf978b25d5a1917f920956b9491b02dc103e80b2ee8c26f11190139726e4e2b9",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "HDBFS",
+    "isin": "INE756I01012",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE756I01012_01JUL2025.pdf",
+    "source_sha256": "b400d45a0459e58e6ffdfd89bc780f8b51fbc8f0a4d949b6a4d7fb6499b10162",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "SAMBHV",
+    "isin": "INE12NJ01018",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE12NJ01018_01JUL2025.pdf",
+    "source_sha256": "f6724d4cce2bb1d1cb74f51226c51207767759019cfd136f3399b383f1d52092",
+    "status": "ambiguous_valid_bid_qualifier"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "TRAVELFOOD",
+    "isin": "INE103V01028",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE103V01028_11JUL2025.pdf",
+    "source_sha256": "ab2d32da25db6272739216787d24b75f4d5c450ca917638126d6d1a51ff4854a",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "SMARTWORKS",
+    "isin": "INE0NAZ01010",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0NAZ01010_16JUL2025.pdf",
+    "source_sha256": "97c37dcc23d5a6a615b2346b45760e27e6e8b7a44674da960fba37a3a436ce71",
+    "status": "ambiguous_valid_bid_qualifier"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "ANTHEM",
+    "isin": "INE0CZ201020",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0CZ201020_18JUL2025.pdf",
+    "source_sha256": "76504d0ff00b9e31c697334557cab61e1d62b4b8864533b50fc145aeaf5d023e",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "EBGNG",
+    "isin": "INE18JU01028",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE18JU01028_29JUL2025.pdf",
+    "source_sha256": "088f22abb63c385aa8b79123d2fb7742b1bd5a5e3a1ae0edec0985760539bc87",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "INDIQUBE",
+    "isin": "INE06ST01018",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE06ST01018_29JUL2025.pdf",
+    "source_sha256": "758ede8ec1dee36bc684d60a4cc9efd11ecb2efb9f6100c1b3a3221d31d28e1d",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "BRIGHOTEL",
+    "isin": "INE03NU01014",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE03NU01014_30JUL2025.pdf",
+    "source_sha256": "be031f1b676278d4d0359e039f662afa511ca76e8a9d056ead84063490227a1e",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "SHANTIGOLD",
+    "isin": "INE06ZD01017",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE06ZD01017_31JUL2025.pdf",
+    "source_sha256": "fa03ccf34d1d0a793908adf7060ef383a2d62eebb6f42557c52eef1b6fabb6ab",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "CPPLUS",
+    "isin": "INE819V01029",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE819V01029_04AUG2025.pdf",
+    "source_sha256": "6fc58a05df31ed20334dac57c883fc9625351d7fe2ee1f6fb7304044eb4aa854",
+    "status": "ambiguous_valid_bid_qualifier"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "LAXMIINDIA",
+    "isin": "INE06WU01026",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE06WU01026_04AUG2025.pdf",
+    "source_sha256": "f6eb3e89f719e4a22fb17b6a30eab402e0a2fa6e3e8593ee109c5ea521fc9d7a",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "MBEL",
+    "isin": "INE08N601015",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE08N601015_05AUG2025.pdf",
+    "source_sha256": "b89d95b4cbe353580847d7f0a1872e4330329ca3567673b8b16c9bfb95ecb186",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "LOTUSDEV",
+    "isin": "INE0V9Q01010",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0V9Q01010_05AUG2025.pdf",
+    "source_sha256": "ec50dccd258de75c8ca531a6dbe55eef4ad1054a197093c4fd922ae2822da075",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "ALLTIME",
+    "isin": "INE0GV601021",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0GV601021_13AUG2025.pdf",
+    "source_sha256": "8c913ecc7d975dbbbf2bfbe22d538d146c4888c2c8031e5040c4daf4a00c8f6e",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "JSWCEMENT",
+    "isin": "INE718I01012",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE718I01012_13AUG2025.pdf",
+    "source_sha256": "1317af6e329645c8df69c9ca708bfe667b504e2c5d4d5cd11e2c6f5e8b6a5645",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "GEMAROMA",
+    "isin": "INE06XZ01023",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE06XZ01023_25AUG2025.pdf",
+    "source_sha256": "425f8729c370e46a4136e58262dde27644f67afc838b77c396d4cc50eddd0d6b",
+    "status": "ambiguous_valid_bid_qualifier"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "SHREEJISPG",
+    "isin": "INE1B6101010",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE1B6101010_25AUG2025.pdf",
+    "source_sha256": "e49ac904957e16902100203fa518854741e7d6296fbfd33c2a5ae372355d3a57",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "VIKRAMSOLR",
+    "isin": "INE078V01014",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE078V01014_25AUG2025.pdf",
+    "source_sha256": "645fd920998498c94615844a17b69c43969bcb6d8b46cd99951b24237eb37a30",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "MEIL",
+    "isin": "INE0PKD01011",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0PKD01011_26AUG2025.pdf",
+    "source_sha256": "5f98b85fe2831023b013962335b4dc65a14c64aeeb64d1b4290bd8d59a974ef0",
+    "status": "ambiguous_valid_bid_qualifier"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "VIKRAN",
+    "isin": "INE01R501028",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE01R501028_02SEP2025.pdf",
+    "source_sha256": "62ceccfcc109ea2fdc663bc75a93b8064304de1662ab533746342c866b1a4346",
+    "status": "ambiguous_valid_bid_qualifier"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "DEVX",
+    "isin": "INE0VOV01021",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0VOV01021_16SEP2025.pdf",
+    "source_sha256": "77a8877da6c172484e3787d05054b35273fc5cdb72756d444a0499ac328ba9aa",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "SHRINGARMS",
+    "isin": "INE1B3L01017",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE1B3L01017_16SEP2025.pdf",
+    "source_sha256": "5ccf2f838349bc8d72571ff0570bf824c91468ea3a5a43e0cb62a1ba02647487",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "EUROPRATIK",
+    "isin": "INE198501012",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE198501012_22SEP2025.pdf",
+    "source_sha256": "02c3b0641e4ad22481853a9eb27050d80674b76f7bfcf1cf389245696de64960",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "VMSTMT",
+    "isin": "INE0SJA01013",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0SJA01013_23SEP2025.pdf",
+    "source_sha256": "e456687bcccbea91a9d0ba72daa004c1aba09adc2f55a89fa5e241677c388801",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "IVALUE",
+    "isin": "INE056801025",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE056801025_24SEP2025.pdf",
+    "source_sha256": "a378a0caa175783534ae489be1876ae3c494ae63e093ace9ff3f9fc372777fb6",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "FOODLINK",
+    "isin": "INE0PJD01021",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0PJD01021_02DEC2026.pdf",
+    "source_sha256": "8a91b5138c4247bf684fd2d1e0d1d67ff633318a7c56c374b30fd6d2d908f43b",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "CRYSTALCP",
+    "isin": "INE101P01016",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE101P01016_25NOV2026.pdf",
+    "source_sha256": "7f96ad97686ee80ad5654bc7c08adaf32aa6df691a9c55d609fb29907c4063cb",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "MKJEWELS",
+    "isin": "INE2IXO01012",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE2IXO01012_03NOV2026.pdf",
+    "source_sha256": "4c79315d1e5c3ed6b1ff37531a0052a41dd19038a98fe51d3c70030e540694fb",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "JPL",
+    "isin": "INE0BJO01010",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0BJO01010_27OCT2026.pdf",
+    "source_sha256": "1710e7475d365c0a43ebb99ed031f3d865779bd208ed8c26715df7613e4e87f2",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "SMT",
+    "isin": "INE356Y01018",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE356Y01018_22OCT2026.pdf",
+    "source_sha256": "6f6e7fd834582d35c475380c60ebc19e6c081547fe0cb30e20b6b0272c286a7f",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "NITYAS",
+    "isin": "INE211501023",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE211501023_07OCT2026.pdf",
+    "source_sha256": "a71ee35858d6c6d5b2e6831f925c0ff8bd399aa664b99964ea578214ed867991",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "VNL",
+    "isin": "INE1O5L01025",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE1O5L01025_07OCT2026.pdf",
+    "source_sha256": "1e9110bd4f378bc49be845116639dfdfbc99b0b37efdf938b9c77ec424b28113",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "SRIT",
+    "isin": "INE307K01028",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE307K01028_05OCT2026.pdf",
+    "source_sha256": "ea9a6bb0ddf3bff978c0456dd8b376a597f50dbbdeca5ffdbd73abe8cca9d173",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "ORIENTCABL",
+    "isin": "INE0J1N01028",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0J1N01028_01OCT2026.pdf",
+    "source_sha256": "4863e4e6a8f2a8f0fe301191928fec7673cbf79d48946a15a8a9c574056d2ea4",
+    "status": "ambiguous_valid_bid_qualifier"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "RUNWALENTR",
+    "isin": "INE804W01029",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE804W01029_01OCT2026.pdf",
+    "source_sha256": "9b7a52024442f899e955fdebca1f997f2615229c0587f454230d2084dd64e089",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "AONESTEELS",
+    "isin": "INE0OTC01025",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0OTC01025_30SEP2026.pdf",
+    "source_sha256": "17d17dad89a48ce266eb9b478c7ec9d8191cfb9978315802afa29cc8829c33d5",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "MONEYVIEW",
+    "isin": "INE0PTN01011",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0PTN01011_30SEP2026.pdf",
+    "source_sha256": "ab11b984cedb4e1428b4f70c9b695e5af4c95d757671b8508b3fe2aad0dc7593",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "SWASTIKAIN",
+    "isin": "INE1QJA01015",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE1QJA01015_29SEP2026.pdf",
+    "source_sha256": "1c96a2895304742873332de764df945e3a4062f0d0e22c31759e37f0b7d3c708",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "ARMEE",
+    "isin": "INE0TWE01016",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0TWE01016_29SEP2026.pdf",
+    "source_sha256": "c2c36de45a6759ec8035ba8f881eaf2f0472125b261b8c51d0567b63f451f9af",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "ELEVATE",
+    "isin": "INE147X01013",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE147X01013_29SEP2026.pdf",
+    "source_sha256": "1b0053ae997ac55869c9b57d6a2790ddb69718ac12a155e7f6d499c8a050b2f7",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "ADROITIND",
+    "isin": "INE505M01015",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE505M01015_29SEP2026.pdf",
+    "source_sha256": "bf19a7bb7b9fd069235919fde6babb4ef96bc77f7228a50a3ed736fc174c13bd",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "VARMORA",
+    "isin": "INE0M5301040",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0M5301040_28SEP2026.pdf",
+    "source_sha256": "3450ba8930354990475408bde0feecf8b661df4d7758ae4c58d02397f7043fb6",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "JSIPL",
+    "isin": "INE1DLO01028",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE1DLO01028_22SEP2026.pdf",
+    "source_sha256": "73234eb3c7c8112a18cb78e9ff971f9d65896ce2bc99133450957b021bb6bcce",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "SSRETAIL",
+    "isin": "INE1EQW01028",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE1EQW01028_22SEP2026.pdf",
+    "source_sha256": "1f6c474d1756a0b1b4a7193b22e685dfc5d1c5d2f670fb9b7958cd75d731eda4",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "MANIKA",
+    "isin": "INE0KWF01020",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0KWF01020_18SEP2026.pdf",
+    "source_sha256": "234cca945eeb2844b0ae7d36260b96d613a5b9da158da2b295a7b4da9337ad7b",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "VEEGALAND",
+    "isin": "INE1JTV01015",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE1JTV01015_17SEP2026.pdf",
+    "source_sha256": "caa2fdd738e9071a8a04fe9413a6f253936783399ba8ca55be669c7a8fae75d0",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "ARCIL",
+    "isin": "INE148G01016",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE148G01016_16SEP2026.pdf",
+    "source_sha256": "7c58e7ac21bac10f2b6703858385b345c767fb700c3210f594a9be2b51ef5f99",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "STEAMHOUSE",
+    "isin": "INE0FRO01022",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0FRO01022_16SEP2026.pdf",
+    "source_sha256": "84cf952ec1bdf466d2dcf86618bca3bbaa3a2402f460d43c5f0e49d2828bee3c",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "RENTOMOJO",
+    "isin": "INE08T701025",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE08T701025_16SEP2026.pdf",
+    "source_sha256": "efc67da6da33a860461e247789fc70a80da4127d71678f85a587362b7fac19e6",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "LCCPROJECT",
+    "isin": "INE1FPN01026",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE1FPN01026_16SEP2026.pdf",
+    "source_sha256": "17f37522a8fd96ddb1a5a4389244db0deb1625b63c5c5cbf6b560b322d5a5eb0",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "MPIMANIPAL",
+    "isin": "INE241U01028",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE241U01028_16SEP2026.pdf",
+    "source_sha256": "00d9a7c5f758642eb3d4367c08c9a4de22baa3e8cb3462bb1cfdada7ea8222a5",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "KARAMTARA",
+    "isin": "INE590T01012",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE590T01012_16SEP2026.pdf",
+    "source_sha256": "021ffbd4d0f29871b5e352b24cb6ce7381ccd4d83ea406b9df0031cc2d74892e",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "PRASOLCHEM",
+    "isin": "INE455U01024",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE455U01024_15SEP2026.pdf",
+    "source_sha256": "4b5cc53c82772c02c014e57d5e9aa3f276a2e8bea874fa26a8707cbd63d0d9ad",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "GLASSWALL",
+    "isin": "INE644Q01039",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE644Q01039_15SEP2026.pdf",
+    "source_sha256": "ea3bb2685c7774d38b7962cb8a8e63b858c01ae6177e2e132b04e7ba29203989",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "KANOHAR",
+    "isin": "INE877D01025",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE877D01025_15SEP2026.pdf",
+    "source_sha256": "25e0ff1b9275ef688f0e62282aabdb18633ac8747734e45e59447c4fdba2df69",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "PRANAV",
+    "isin": "INE0H4201019",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0H4201019_11SEP2026.pdf",
+    "source_sha256": "414c827f006fc2418ec8c53fb374a39199bb67946bc014b835ed07b461f09a15",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "DEEPA",
+    "isin": "INE1M2N01020",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE1M2N01020_07SEP2026.pdf",
+    "source_sha256": "f33d7636f08eab5563c5f9b23114d1239a3bc731c316aec9dd2c26ccb1bec40a",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "PERNIASPOP",
+    "isin": "INE0I1B01016",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0I1B01016_04SEP2026.pdf",
+    "source_sha256": "d37dbefabf9b82ee17e607fb494b564ab3328f82bc0b0a2d9d4610eed002bb50",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "ESDS",
+    "isin": "INE0DRI01029",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0DRI01029_03SEP2026.pdf",
+    "source_sha256": "5e99ee9c0bbdc54e45c3ed6136b4d01ec29a57013da2512627d8af0a1ef34e42",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "PRIORITY",
+    "isin": "INE15EH01014",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE15EH01014_03SEP2026.pdf",
+    "source_sha256": "5efd2b657a41d3f079abe392b1498c7b874669bca7825816665106f19230761f",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "ANNU",
+    "isin": "INE103001017",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE103001017_01SEP2026.pdf",
+    "source_sha256": "8cf1da08b1aa022fccfd9e44bca8f0928db11145dd42719b4ce632d6e316c32e",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "SKYWAYS",
+    "isin": "INE0PX301025",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0PX301025_31AUG2026.pdf",
+    "source_sha256": "ad376ef59255a904036b892e7bc5d349eb7ba76326149ab628e4add987ffbb43",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "SYMBIOTEC",
+    "isin": "INE899I01028",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE899I01028_31AUG2026.pdf",
+    "source_sha256": "26ba52d02da247fb8798507687231b7f586a3677ee997beff8782dd9e50e94fa",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "AUGMONT",
+    "isin": "INE16W401027",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE16W401027_28AUG2026.pdf",
+    "source_sha256": "b3a4e282f2d40abca5a2651b28d9192dabd8d3cd6b47da19a2d54f167f79c4d7",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "TEMPSENS",
+    "isin": "INE1KZI01025",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE1KZI01025_27AUG2026.pdf",
+    "source_sha256": "00509f088779ab84c8b5d563f26dc188845058d310b84b7c32742bf6c33acb84",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "GAJA",
+    "isin": "INE18UN01038",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE18UN01038_25AUG2026.pdf",
+    "source_sha256": "1b723e10e37f85949f00f3d2b0472e4503fb6afc61829da1aec1543943934e08",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "SUNSHINE",
+    "isin": "INE1B3O01011",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE1B3O01011_24AUG2026.pdf",
+    "source_sha256": "6669209a58a46ab8fa8fa204ec5c1b537a4700366bac9089ddb64c564ad47e3f",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "SHANKESH",
+    "isin": "INE1WFC01025",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE1WFC01025_24AUG2026.pdf",
+    "source_sha256": "7b9c5588ccca86fafeced4e7f0a4f2dce470536ba5669205162d27b760138897",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "HORIZONIND",
+    "isin": "INE685T01010",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE685T01010_21AUG2026.pdf",
+    "source_sha256": "5444d320eb6b7c566e8da7400c75f04f989e67ca89a4033145f8cfe10cca86fa",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "LALITHAA",
+    "isin": "INE0K9O01026",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0K9O01026_21AUG2026.pdf",
+    "source_sha256": "5fa6a01bba5ea1083d9bc860a6e68e3c30569c06d6af188e10321076b5a076f2",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "SHIPROCKET",
+    "isin": "INE0FOO01011",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0FOO01011_18AUG2026.pdf",
+    "source_sha256": "b71a5303ffacef90c34458f6f129369dfcb6a5b099fe99c4ad97fd88ce0dff79",
+    "status": "ambiguous_valid_bid_qualifier"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "MILKYMIST",
+    "isin": "INE00IT01020",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE00IT01020_17AUG2026.pdf",
+    "source_sha256": "4ceedf9921164d0109f61501ab9b5cd2c84a1a83585b98b6a17bdb77318fb46d",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "MOLBIO",
+    "isin": "INE869T01028",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE869T01028_14AUG2026.pdf",
+    "source_sha256": "f4eeb6468ef7cb0cef56c7b3939eba5bb5a0e79be01dfe928862560a84c822c1",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "TECHNOCRAF",
+    "isin": "INE1D0W01018",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE1D0W01018_13AUG2026.pdf",
+    "source_sha256": "44c8257f5207f41936f30290b95ba425cf29e4a4d0c93fe612d6e722e779130b",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "ARDEE",
+    "isin": "INE0XNF01022",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0XNF01022_11AUG2026.pdf",
+    "source_sha256": "5d11a8b0e11a78210b17147a713d1b4bfc0273ee36517b69fa8e2004357a46d9",
+    "status": "ambiguous_valid_bid_qualifier"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "JNPR",
+    "isin": "INE05C901015",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE05C901015_05AUG2026.pdf",
+    "source_sha256": "023fd0cfae0c6a4d264aebbf0d3a2020bcc10483b8ccbc55b0be5059e3011a2c",
+    "status": "ambiguous_valid_bid_qualifier"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "MANIPALHOS",
+    "isin": "INE459N01021",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE459N01021_04AUG2026.pdf",
+    "source_sha256": "b9050801294ad0cb75fd294d34a6968ed6eb4b23895fe393313b2b1d70a8820c",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "INDOMIM",
+    "isin": "INE084101034",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE084101034_29JUL2026.pdf",
+    "source_sha256": "9225510be623a4b27a73fb638598800540d239034f450fe6de7f7461c35487a8",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "LCL",
+    "isin": "INE0QJW01029",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0QJW01029_29JUL2026.pdf",
+    "source_sha256": "4b5969603ea2437596f3b3f3c8176ec6d8fd1d28f8cca60888d8b39176a2fb75",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "SBIFUNDS",
+    "isin": "INE640G01020",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE640G01020_20JUL2026.pdf",
+    "source_sha256": "91f9b494787216f32d47f96644c7f786be58fd4ee2b7a330b2199ed685a4817c",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "ALPINETEX",
+    "isin": "INE1JCQ01037",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE1JCQ01037_20JUL2026.pdf",
+    "source_sha256": "d7117fd7f38dfdd8e0edfb93f28e0e8f1bd69ab81734edaca574be0cd9283fdd",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "LASERPOWER",
+    "isin": "INE17IR01028",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE17IR01028_15JUL2026.pdf",
+    "source_sha256": "b80abdb13173dae750aca763155c6d453eb695d4cce09a7727c6f9bb5ffb2ddb",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "KUSUMGAR",
+    "isin": "INE0ISX01025",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0ISX01025_14JUL2026.pdf",
+    "source_sha256": "b74c54d5650cbf693a4c2c4083ab07e7116526f20b8caafe37b66134fb4f51c2",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "KNACK",
+    "isin": "INE17QZ01016",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE17QZ01016_07JUL2026.pdf",
+    "source_sha256": "542ea261d88e24edff59f20274f321486b8fea9fd964085d65a63c82d03528fb",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "CSM",
+    "isin": "INE0ZK601013",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0ZK601013_01JUL2026.pdf",
+    "source_sha256": "592514cfeb8070f63be030d430ebc3ae803d438b808cb8f9b3699036bb419a21",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "RAMBHAJO",
+    "isin": "INE1SJO01012",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE1SJO01012_30JUN2026.pdf",
+    "source_sha256": "9e8b8559f9a90a612db4d98e6d8e2ca769d1d1d22b523dd1a657e0a4f9cad81c",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "TURTLEMINT",
+    "isin": "INE0OC301013",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0OC301013_25JUN2026.pdf",
+    "source_sha256": "a2293bf9ecfe838b116f0d9355c08c5567e4c0daf58a89b01d8b671e36ee1565",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "HEXAGON",
+    "isin": "INE0JUI01012",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0JUI01012_11JUN2026.pdf",
+    "source_sha256": "30714196e6fab60967b2db56023dbe0cf5472e927ddce709e1a200c5628db2b8",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "CMRGREEN",
+    "isin": "INE00WV01027",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE00WV01027_09JUN2026.pdf",
+    "source_sha256": "173d71c14cab6d8a81e4a16b9eb9bb8b04689a0a961a7d7000b6beffea5f3251",
+    "status": "ambiguous_valid_bid_qualifier"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "LEAPIND",
+    "isin": "INE00GO01025",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_13082026191639_BOA.pdf",
+    "source_sha256": "58a93db4d58b001f62066203bb8598395b348fcb62d4dff513f0e9cffe06613e",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "PARASHLTH",
+    "isin": "INE661T01029",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_27102026180507_BOAAd.pdf",
+    "source_sha256": "cb1cf2ed7d7e5ec807ac600c86dc428656b7065c6d5e7bef06d5f8aaa35f5091",
+    "status": "ambiguous_valid_bid_qualifier"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "HEROMOTORS",
+    "isin": "INE012G01022",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_22092026190727_BOA.pdf",
+    "source_sha256": "c4869c0a6b937eb3313337fa2c5d06aedffc21249bed6eeda034d64da060c706",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "LUMINO",
+    "isin": "INE185Q01025",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_02092026180309_BOA.pdf",
+    "source_sha256": "fd203976fc410fa2a3387b02d209119e95ab7f75ab31a9ceb8e5bdb4d60581dd",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "DHOOTTRANS",
+    "isin": "INE01NH01023",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_14082026184810_BOA.pdf",
+    "source_sha256": "af8a74d0e97e3c533ec19b52761faa529c1e8412c96d79466b04c59e310a499c",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "MVELECTRO",
+    "isin": "INE0OWZ01020",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_05082026162344_BOA.pdf",
+    "source_sha256": "c6ccf8b6443a79466a7b3f527371550e5f64a2dfac711b39fda195a8ff84f6df",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "BLSPOLY",
+    "isin": "INE0ZCQ01019",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_02112026171955_BasisofAllotmentAd.pdf",
+    "source_sha256": "ee6b1145dff8c8daae6e79ba55ef1cd294ba0ae0758de8c4ba3b9856d1327ccd",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "CMLL",
+    "isin": "INE11XY01018",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_23072026180334_BasisofallotmentAdCaliberIPO.pdf",
+    "source_sha256": "72fb7146ea768e2dd0afbf0cf5f3c9786b17c053ddb4626c34a318e3ce150d1d",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "BCSSL",
+    "isin": "INE0XFY01011",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0XFY01011_04NOV2026.pdf",
+    "source_sha256": "829653967e1e2a6d43c89f71a0ed8dc7be842b09b8614b4b7193756ea0d49dbe",
+    "status": "manual_scan_review"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "BLEL",
+    "isin": "INE1EEM01017",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_18082026191745_BOA.pdf",
+    "source_sha256": "596ed13fd0e25fb4fbff5570cc2ae243512e1ea41e6f78729cb1b2a83e7bd65a",
+    "status": "manual_scan_review"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "PNGSREVA",
+    "isin": "INE1RDG01013",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE1RDG01013_02MAR2026.pdf",
+    "source_sha256": "0dcc796a78f65181e3836e0305c8ce582668d2fed8b13aac45b9e6fd11fb8650",
+    "status": "manual_scan_review"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "HTEL",
+    "isin": "INE0LEG01024",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_31082026185129_BOAAdNewsPaperClipping.zip",
+    "source_sha256": "3ace541a83f8b082a96770b5cf847f2310751c0f4e954251ec0443b78b29c2a4",
+    "status": "manual_scan_review"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "SHAHINVEST",
+    "isin": "INE029N01014",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_05102026194259_BOA.pdf",
+    "source_sha256": "394aecfbe1ac06822cb08c75678c59b3d9d4f034e54ce969dcf9e6709a9bd527",
+    "status": "manual_scan_review"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "AASTHA",
+    "isin": "INE2FMX01012",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_03072026154136_BasisofAllotment.pdf",
+    "source_sha256": "f131f0f49b5b8bf48d261628b6d800ff03be92e123cb7886ae3ba6ec7b173208",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "CORDELIA",
+    "isin": "INE0LZF01013",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_30062026173715_BasisofAllotment.pdf",
+    "source_sha256": "1e5638b61dd585e37d61b2c0c40e36db0e2c3114645e1c2ac2e7321033ccd508",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "MANKIND",
+    "isin": "INE634S01028",
+    "year": 2023,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE634S01028_08MAY2023.pdf",
+    "source_sha256": "3d3a307ca55777014fc540538e7c5cc0e1dcc1fd1ef5568d9a99d2d899289b67",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "IDEAFORGE",
+    "isin": "INE349Y01013",
+    "year": 2023,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE349Y01013_06JUL2023.pdf",
+    "source_sha256": "03353ad1207dbd1c2b4e6add786f6a16efd065458b6b3b691becc47dd564cb4e",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "CYIENTDLM",
+    "isin": "INE055S01018",
+    "year": 2023,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE055S01018_07JUL2023.pdf",
+    "source_sha256": "45e2e47a8d7df6d896e4a877d0d02dd4c4821d29ecf0cd3ce55fb46142372559",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "UTKARSHBNK",
+    "isin": "INE735W01017",
+    "year": 2023,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE735W01017_20JUL2023.pdf",
+    "source_sha256": "e4d6a0bd2e5402acee971fb31dfc65fc9730c1cf8b231f7f09cc3d79096e990a",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "NETWEB",
+    "isin": "INE0NT901020",
+    "year": 2023,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0NT901020_26JUL2023.pdf",
+    "source_sha256": "7071e8833ec16d8c2984c95a795f404da719f29e0c9cc0ebd315a9cff44c4593",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "YATHARTH",
+    "isin": "INE0JO301016",
+    "year": 2023,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0JO301016_04AUG2023.pdf",
+    "source_sha256": "a0e91371a306f04bf1a7b79e3c92b104c967032008184810f2902653a9baa95e",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "SBFC",
+    "isin": "INE423Y01016",
+    "year": 2023,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE423Y01016_14AUG2023.pdf",
+    "source_sha256": "624a38d954e89672c7a50d183236e58387aa53067e1296456eede99829be5794",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "CONCORDBIO",
+    "isin": "INE338H01029",
+    "year": 2023,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE338H01029_17AUG2023.pdf",
+    "source_sha256": "11e048ccbfe22d7ec07783b4424ec4692ef242de9e698481c4fe2f94733d600c",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "TVSSCS",
+    "isin": "INE395N01027",
+    "year": 2023,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE395N01027_22AUG2023.pdf",
+    "source_sha256": "39f54284981b9a71d5a748a91932e3ef3da1da40edc19e70018d8678d5feca59",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "RISHABH",
+    "isin": "INE0N2P01017",
+    "year": 2023,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0N2P01017_08SEP2023.pdf",
+    "source_sha256": "71551dd28335632c78357b942f25d2fdf2efaecc4071898133cc7dc3dea8c008",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "RRKABEL",
+    "isin": "INE777K01022",
+    "year": 2023,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE777K01022_18SEP2023.pdf",
+    "source_sha256": "4d92d1ca35958d043fedfbc742389b610ef926d69fb2ff480dd67a83210a9857",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "ZAGGLE",
+    "isin": "INE07K301024",
+    "year": 2023,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE07K301024_21SEP2023.pdf",
+    "source_sha256": "054d517c88f87459a4a188acaaea4e64149b56a33d07ffaedc39b6838b3d458c",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "KALAMANDIR",
+    "isin": "INE438K01021",
+    "year": 2023,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE438K01021_26SEP2023.pdf",
+    "source_sha256": "e689dca52131b81a3eeb25594b4071f10b83c584d5603ff74be7e8be081beb79",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "SIGNATURE",
+    "isin": "INE903U01023",
+    "year": 2023,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE903U01023_26SEP2023.pdf",
+    "source_sha256": "1d91f8872f7567ea237c1885a8eb0f24849a985bf67d688a666969fe14b57cf2",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "YATRA",
+    "isin": "INE0JR601024",
+    "year": 2023,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0JR601024_27SEP2023.pdf",
+    "source_sha256": "711ee03fcb85546c4d22bef3fda4da6c8a247050232fd09890d2950d03646127",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "JSWINFRA",
+    "isin": "INE880J01026",
+    "year": 2023,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE880J01026_29SEP2023.pdf",
+    "source_sha256": "8b537034040139f83bc24c658659d68e0b95ea2362447e92471861d52e35db6b",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "UDS",
+    "isin": "INE851I01011",
+    "year": 2023,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE851I01011_03OCT2023.pdf",
+    "source_sha256": "6622329a4818b83fca6a1b939e7ec672af59b33bd4a74665d6b5ee0b6839514c",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "PLAZACABLE",
+    "isin": "INE0INJ01017",
+    "year": 2023,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0INJ01017_11OCT2023.pdf",
+    "source_sha256": "18577da6510e97fe02fe43536d7f40cbeadd3b77dfa197f4d20d6d6875d103b2",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "IRMENERGY",
+    "isin": "INE07U701015",
+    "year": 2023,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE07U701015_25OCT2023.pdf",
+    "source_sha256": "0b9c25c68c6daadfc81de4f9bab2f7e0d93ada80d1befa9cec2e85c84f5713ab",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "BLUEJET",
+    "isin": "INE0KBH01020",
+    "year": 2023,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0KBH01020_31OCT2023.pdf",
+    "source_sha256": "30bd312b433e62afe5f6a10be5a6472f35af0b36159d587e2ac7153017eb63e3",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "CELLO",
+    "isin": "INE0LMW01024",
+    "year": 2023,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0LMW01024_03NOV2023.pdf",
+    "source_sha256": "75c3641672ddcf18d9f6e76e5686d018af0c98502e29f6cf178d28b821131fd9",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "HONASA",
+    "isin": "INE0J5401028",
+    "year": 2023,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0J5401028_06NOV2023.pdf",
+    "source_sha256": "0ffa3e9dbffcfffb5b92046a3dc2f385a5088c847c9d5eb32288db2a37d27296",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "ASKAUTOLTD",
+    "isin": "INE491J01022",
+    "year": 2023,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE491J01022_13NOV2023.pdf",
+    "source_sha256": "9e9bcb975867c59587370f04daa1997e3d6ea7d70afef95dd99c69201dcc5448",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "FEDFINA",
+    "isin": "INE007N01010",
+    "year": 2023,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE007N01010_29NOV2023.pdf",
+    "source_sha256": "f410ad6ad5622373a6ebff6672d2a23447b502c2c5e21db7f138c08fc0a2f1e3",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "GANDHAR",
+    "isin": "INE717W01049",
+    "year": 2023,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE717W01049_29NOV2023.pdf",
+    "source_sha256": "732842bdaec1ee488228f5bdec9032ce21e3ca5ee84c7f6623b4c5b770d723d5",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "TATATECH",
+    "isin": "INE142M01025",
+    "year": 2023,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE142M01025_29NOV2023.pdf",
+    "source_sha256": "ebd6c22554a2f03f2ce808195ca64b419bdf9c4975df924be826aa6d82e02054",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "FLAIR",
+    "isin": "INE00Y201027",
+    "year": 2023,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE00Y201027_30NOV2023.pdf",
+    "source_sha256": "f7492c4398430bba7dd85c7f906dfcc158ea78df6b254a47f6005402b34aac5b",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "DOMS",
+    "isin": "INE321T01012",
+    "year": 2023,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE321T01012_19DEC2023.pdf",
+    "source_sha256": "2bde304f27b607e6e0c103610222f1501eba335dd39160d0a7982308d0b8a1ab",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "INDIASHLTR",
+    "isin": "INE922K01024",
+    "year": 2023,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE922K01024_19DEC2023.pdf",
+    "source_sha256": "69855f02dc068711ce0978607e8cdc04b9283a9d9fe6f08e9a3b5e03bb2cf9a2",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "INOXINDIA",
+    "isin": "INE616N01034",
+    "year": 2023,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE616N01034_20DEC2023.pdf",
+    "source_sha256": "74fa24e35dce43fb0d2a12cafaca0c4aa562fc6798e2a76349c631387013e0d3",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "MUTHOOTMF",
+    "isin": "INE046W01019",
+    "year": 2023,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE046W01019_22DEC2023.pdf",
+    "source_sha256": "e311faee6d91e49c1ef3e0d9235d9aa937158068b2ee9e8f9fc467cfec3bb27e",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "RBZJEWEL",
+    "isin": "INE0PEQ01016",
+    "year": 2023,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0PEQ01016_26DEC2023.pdf",
+    "source_sha256": "043c37f167c8696c50338dadd8649006427d29be77a87ee9327015bc4c0901f2",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "AZAD",
+    "isin": "INE02IJ01035",
+    "year": 2023,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE02IJ01035_27DEC2023.pdf",
+    "source_sha256": "86b63f77df61b6aaa04011adbf5cd022926ec65da43e158041478c96cc3467a0",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "INNOVACAP",
+    "isin": "INE0DUT01020",
+    "year": 2023,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0DUT01020_28DEC2023.pdf",
+    "source_sha256": "f620c248ce3e8fd31ecaab8d4900122fc996f24a1c4b574f3b8da6a187a7d595",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "JYOTICNC",
+    "isin": "INE980O01024",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE980O01024_15JAN2024.pdf",
+    "source_sha256": "84827c7b10ff97b2205e540f87dbf532ad1ec25688db34759017526ea516cb2a",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "MEDIASSIST",
+    "isin": "INE456Z01021",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE456Z01021_19JAN2024.pdf",
+    "source_sha256": "2f1f9c898387f98502a34828cade78342644080eb23779950040324532e52995",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "EPACK",
+    "isin": "INE0G5901015",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0G5901015_29JAN2024.pdf",
+    "source_sha256": "611a9e889245c07828219780042df8079b13e6110767e685f7f4401ec7a1b3a7",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "CAPITALSFB",
+    "isin": "INE646H01017",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE646H01017_13FEB2024.pdf",
+    "source_sha256": "3f235f1e23402ce263eaed1a401ed912baba64185edfb87e66d326e507214d7c",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "JSFB",
+    "isin": "INE953L01027",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE953L01027_13FEB2024.pdf",
+    "source_sha256": "7f41c75d8ad0c33db5de92f1b485701010656444d32995cdfdc20cbe6dc1de80",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "RPTECH",
+    "isin": "INE0J1F01024",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0J1F01024_13FEB2024.pdf",
+    "source_sha256": "eb657b9919f2250e1a63155574eb1ada5bf3067f51f5c7b72b31dc235210bd03",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "ENTERO",
+    "isin": "INE010601016",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE010601016_15FEB2024.pdf",
+    "source_sha256": "dbd10d43170cc23c89a3aafdd056c5d5faef2380cdb66ca6a7ae629ca5595d80",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "JUNIPER",
+    "isin": "INE696F01016",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE696F01016_27FEB2024.pdf",
+    "source_sha256": "3ecf76450d3c166b2094ca71375062f47f011f23320234ce16a461b1c0db205e",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "GPTHEALTH",
+    "isin": "INE486R01017",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE486R01017_28FEB2024.pdf",
+    "source_sha256": "7140e2709d05b0c17da7b9be63b0d8df23cc2becf3a96c179fb83b5db0524beb",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "RKSWAMY",
+    "isin": "INE0NQ801033",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0NQ801033_11MAR2024.pdf",
+    "source_sha256": "1c08896edc816c32de69cc50d0b24459e17928c721192c044ede1b7f7dbfe179",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "JGCHEM",
+    "isin": "INE0MB501011",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0MB501011_12MAR2024.pdf",
+    "source_sha256": "4226a45569f84705c293a2d5f562d4283d4de92ac445cb004dbb18319d51a19b",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "GOPAL",
+    "isin": "INE0L9R01028",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0L9R01028_13MAR2024.pdf",
+    "source_sha256": "1dfc49a64e4fa3d607dbb981ad634094e479215e887f5bee3f77b7339cbc6eb8",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "PVSL",
+    "isin": "INE772T01024",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE772T01024_18MAR2024.pdf",
+    "source_sha256": "9c5e0f39fbb91f1ce87cefd852e9ee59a195454314115175925b9cca0e087718",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "KRYSTAL",
+    "isin": "INE0QN801017",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0QN801017_20MAR2024.pdf",
+    "source_sha256": "a162dcf36a69af10fb94b0e43190ba98c4ede4a781637e3dc18757551ebe6b96",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "BHARTIHEXA",
+    "isin": "INE343G01021",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE343G01021_10APR2024.pdf",
+    "source_sha256": "d45e5273992e4dce23b3576c8498e219346c8ab69b6771e66173c6cee76e1c3a",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "INDGN",
+    "isin": "INE065X01017",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE065X01017_10MAY2024.pdf",
+    "source_sha256": "6d17d4d0d8c35795c8138e52eff27cfd9cada7274c71af8f1f068171e3bdc74e",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "AADHARHFC",
+    "isin": "INE883F01010",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE883F01010_14MAY2024.pdf",
+    "source_sha256": "0bfe9b0461db4044d669e9ac3dc2b6f0731e9ee064203fad28a3558cbe56db66",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "GODIGIT",
+    "isin": "INE03JT01014",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE03JT01014_22MAY2024.pdf",
+    "source_sha256": "dab496cae3faf6d165956124e7d77bbb2032c2c26965611be2b40bc31bfc7d7b",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "KRONOX",
+    "isin": "INE0ATZ01017",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0ATZ01017_07JUN2024.pdf",
+    "source_sha256": "3111de158efeba648349e16188895a7403959bb4eb4f80dfc388f3d3d0ede27f",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "STANLEY",
+    "isin": "INE01A001028",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE01A001028_27JUN2024.pdf",
+    "source_sha256": "e8621db764d8e922c3df6236f80bff12b79315344e5845d0e527b25cc73e188a",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "KRN",
+    "isin": "INE0Q3J01015",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0Q3J01015_01OCT2024.pdf",
+    "source_sha256": "9b8b820fddb79fdbab708a685cce72dfa7c3e3a7fba72b188bde76438ee4f2b3",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "SAGILITY",
+    "isin": "INE0W2G01015",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0W2G01015_11NOV2024.pdf",
+    "source_sha256": "84aca9fde185c657db7a86d094e747843a2d859ec41c684381a82782c646e346",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "NIVABUPA",
+    "isin": "INE995S01015",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE995S01015_13NOV2024.pdf",
+    "source_sha256": "e54db94e155b8bc31511b71d5beefffc3ab387ea23aebc174394f3ad11e39de4",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "BLACKBUCK",
+    "isin": "INE0UIZ01018",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0UIZ01018_21NOV2024.pdf",
+    "source_sha256": "591451e2af01348974fb80c57a290c80438bf8e06358b6258f8595abc269947d",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "UNIMECH",
+    "isin": "INE0U3I01011",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0U3I01011_30DEC2024.pdf",
+    "source_sha256": "8ff304a16ae61a01b690bb340bfe2d2c926f1018b11fb579c366e2a47859021f",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "KALPATARU",
+    "isin": "INE227J01012",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_30062025131701_BasisofAllotment.pdf",
+    "source_sha256": "12a1db223513238e7d719ed5e3338e9fd568572ad92177788246b6b9e260f4fc",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "GKENERGY",
+    "isin": "INE1AG301022",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_25092025183617_BasisOfAllotment.pdf",
+    "source_sha256": "899a94243090074d16e5d2860a1edda8a8d99e4e3ab04423ef0622eddf3b1ae8",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "ATLANTAELE",
+    "isin": "INE0Z4F01028",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_26092025182751_BOA.pdf",
+    "source_sha256": "5b30c259edcb526b38d9423f378f9f8e47f07cc366920b52cfdda72f15e0ca19",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "GANESHCP",
+    "isin": "INE652V01016",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_26092025183130_BOA.pdf",
+    "source_sha256": "3076c83872a3072ddf33002eab470ab369803967cb35913cee765ce8d7a0f1ea",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "ARSSBL",
+    "isin": "INE549H01021",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_29092025185326_BOA.pdf",
+    "source_sha256": "b7e36f4bda7947685ca005dab76e104e6157f996ea2d8e557c4bcb350c93dceb",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "JARO",
+    "isin": "INE00YJ01010",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_29092025181308_BOA.pdf",
+    "source_sha256": "d5940e35f9821872ec9957eea1d864e699f6650d64a50aedad54f85851ff692a",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "STYL",
+    "isin": "INE04VU01023",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_29092025200022_BOA.pdf",
+    "source_sha256": "f576a6f15d4ee1e9e9f622f85882e8bbfd109ae711993caafbc4c3944e36436e",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "BMWVENTLTD",
+    "isin": "INE965W01036",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_30092025200837_BasisOfAllotment-BMW.pdf",
+    "source_sha256": "80bf4a8b1073b7081ee2742678986bc5f779dcb0bf1b362c4cc12d21ba12af7b",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "EPACKPEB",
+    "isin": "INE0MLS01022",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_30092025183422_BOA.pdf",
+    "source_sha256": "f8bf2d17c134d6a513f5806c68d1e982dee0a0d1a851814524c7bce90f3a84ce",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "JAINREC",
+    "isin": "INE0YD401026",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_30092025182528_BOA.pdf",
+    "source_sha256": "751d8410d65e07924c5f964751f7f62505a9d606b0bc3e33b4593ba02cb4ed8c",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "TRUALT",
+    "isin": "INE0MWH01014",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_01102025184537_BOA.pdf",
+    "source_sha256": "83b977d6946c8eb8eedb5b2465ae0e3a6e2d4dbc9026b6481fa864e9e7786ebf",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "GLOTTIS",
+    "isin": "INE0TQE01026",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_06102025173822_BasisofAllotment.pdf",
+    "source_sha256": "ef4829c819c126e01b10a88ac7c61f4cfefc5a6909e55bb239abf1a1703065e1",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "ADVANCE",
+    "isin": "INE1B0W01010",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_07102025182913_BOA.pdf",
+    "source_sha256": "88f4cd67e4d10995e7647f19b089d3d2334ab52f8a95b9787606e73055dbccb5",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "WEWORK",
+    "isin": "INE085001019",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_09102025182422_BOA.pdf",
+    "source_sha256": "2eb4484503b7cb9b8454384461075aa7459eba1badee6f3c8ca9a1f0f47227fe",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "TATACAP",
+    "isin": "INE976I01016",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_10102025181311_BOA.pdf",
+    "source_sha256": "c6030be21c1f48162af70cb31c21921d5d17b24854ed97676e5cbf0b4dbefcb0",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "LGEINDIA",
+    "isin": "INE324D01010",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_13102025210251_BasisOfAllotment.pdf",
+    "source_sha256": "7b0f2b29b33c8a7969dc96fa0aa9e39ce3ae2c1d680208b21f83c3d669a434e1",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "CRAMC",
+    "isin": "INE218I01013",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_15102025184722_BasisofAllotment.pdf",
+    "source_sha256": "6dece5256ca5fbc8ae2ab3d959ed7cd60dc1549e3b5a3c910fd4e3d2523f1d88",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "RUBICON",
+    "isin": "INE506V01022",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_15102025201201_BasisofallotmentADRubiconIPO.pdf",
+    "source_sha256": "870d0e0077e6e78c188ef420e971c0fcfeb87e98fdb87fc777f46a444f97d5c5",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "MIDWESTLTD",
+    "isin": "INE0XAD01024",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_23102025162411_BOA.pdf",
+    "source_sha256": "218f1bec8f84db9be234726357aca06f9ae4df48bcd60a74f438c2eb44afec57",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "GROWW",
+    "isin": "INE0HOQ01053",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_11112025172836_BasisofAllotment.pdf",
+    "source_sha256": "f1c5fb132f7907a15749fab6ec2d146615218e2881755c7795c9d7e9449a5473",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "EMMVEE",
+    "isin": "INE1C6T01020",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_17112025181024_BasisofAllotmentADEMMVEEIPO.pdf",
+    "source_sha256": "1a47529289f57f2cae04436a874fb86997f8e8b90e44e6508d2a88afac460370",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "UTLSOLAR",
+    "isin": "INE12UR01024",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_19112025175815_BasisOfAllotmentFujiyamaIPO.pdf",
+    "source_sha256": "1c198ab0aafc445cfe3bf6f8eadb273d68ee827872316f1ad53a41a42f355a1f",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "CAPILLARY",
+    "isin": "INE0ILV01024",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_20112025162131_BasisofAllotmentCapillaryIPO.pdf",
+    "source_sha256": "a68d7f9cbe9d0030631e18eb5da96b5849aedc2037710c3e151b272c3bb7f776",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "SUDEEPPHRM",
+    "isin": "INE0QPI01025",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_27112025165033_BasisOfAllotment.pdf",
+    "source_sha256": "36ab44023c000e505a271ed1d34409034bfddb674bdba87a2cb764e8ea50404e",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "AEQUS",
+    "isin": "INE947N01017",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_09122025183019_BasisofAllotment.pdf",
+    "source_sha256": "725845460fe96782d69fc794a927c4653bbf1707bec567c3a4698b28a952ba1e",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "MEESHO",
+    "isin": "INE0VDM01015",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0VDM01015_09DEC2025.pdf",
+    "source_sha256": "dec09279925fcbb9fdafa175aa811568894b96bc85c6dd625d8febf88621b8f4",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "VIDYAWIRES",
+    "isin": "INE14UN01029",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_09122025181705_BasisofAllotment.pdf",
+    "source_sha256": "ab34ef2cb16b7d790e050381690f2b7fdfe67121589305b5481a6cf52a5e5610",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "CORONA",
+    "isin": "INE02ZQ01018",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_12122025191205_BasisofAllotment.pdf",
+    "source_sha256": "79a3ffa0a5a1ff4e2596abe2567c07bcdb36f4d85c5e04dcf566beb199bee3aa",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "WAKEFIT",
+    "isin": "INE0E7301029",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_12122025182735_BasisofAllotment.pdf",
+    "source_sha256": "34be8140c4b4604ffca17ffec98a7dc72aefe097aafa9efbc96ae0f6c0d78353",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "NEPHROPLUS",
+    "isin": "INE428V01029",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_16122025185044_BasisofAllotment.pdf",
+    "source_sha256": "89600cf4fac7521e9916e80044cc8bb467f5a1335c3a080b299f6377270a1ca2",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "ICICIAMC",
+    "isin": "INE346A01027",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_18122025190537_BasisOfAllotment.pdf",
+    "source_sha256": "b0c9c6fe5c925a6d9378fd4d0bc0ed3670f017b54acd7623484b365cbf3933a9",
+    "status": "no_ambiguous_qualifier_detected"
+  },
+  {
+    "cohort": "verified_training",
+    "symbol": "GKSL",
+    "isin": "INE0V0W01025",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_29122025165257_BOA.pdf",
+    "source_sha256": "2b6d6ad57680cbd1af4579982ae5ca1c5e3d7dd14f25fd813b22bf63d31dd7f4",
+    "status": "no_ambiguous_qualifier_detected"
+  }
+]

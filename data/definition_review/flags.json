@@ -1,0 +1,274 @@
+[
+  {
+    "cohort": "evaluation_2026",
+    "symbol": "BHARATCOAL",
+    "isin": "INE05XR01022",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE05XR01022_16JAN2026.pdf",
+    "source_sha256": "9addf3a501f9ca1a2efdab3a8c73fad7fee8b4586d5a0e603d536f43b2e75711",
+    "status": "ambiguous_valid_bid_qualifier",
+    "evidence": [
+      {
+        "source_page": 2,
+        "phrase": "prior to rejections considering only valid bids"
+      }
+    ],
+    "reason": "Pre-rejection summary qualified as considering only valid bids; gross-definition ambiguity, not proof of an erroneous count"
+  },
+  {
+    "cohort": "evaluation_2026",
+    "symbol": "GAUDIUMIVF",
+    "isin": "INE0P8B01020",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0P8B01020_26FEB2026.pdf",
+    "source_sha256": "9f7f9c1c5b86f7ecc36bdd9bed2cf109d893db7d7aa0b712688a20bbdb8440b9",
+    "status": "ambiguous_valid_bid_qualifier",
+    "evidence": [
+      {
+        "source_page": 2,
+        "phrase": "prior to rejections considering only valid bids"
+      }
+    ],
+    "reason": "Pre-rejection summary qualified as considering only valid bids; gross-definition ambiguity, not proof of an erroneous count"
+  },
+  {
+    "cohort": "evaluation_2026",
+    "symbol": "GSPCROP",
+    "isin": "INE713R01022",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE713R01022_23MAR2026.pdf",
+    "source_sha256": "ae03c3343d2d59d21e991f13ad6c447f1843b8bf3c11c67ee5d05531fa954493",
+    "status": "ambiguous_valid_bid_qualifier",
+    "evidence": [
+      {
+        "source_page": 2,
+        "phrase": "prior to rejections considering only valid bids"
+      }
+    ],
+    "reason": "Pre-rejection summary qualified as considering only valid bids; gross-definition ambiguity, not proof of an erroneous count"
+  },
+  {
+    "cohort": "evaluation_2026",
+    "symbol": "AEROPLANE",
+    "isin": "INE05TO01019",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE05TO01019_01APR2026.pdf",
+    "source_sha256": "a994eadded67753d11d390ebba5845dbce6beb92beefc4623406fcaf2c02e7aa",
+    "status": "ambiguous_valid_bid_qualifier",
+    "evidence": [
+      {
+        "source_page": 2,
+        "phrase": "prior to rejections considering only valid bids"
+      }
+    ],
+    "reason": "Pre-rejection summary qualified as considering only valid bids; gross-definition ambiguity, not proof of an erroneous count"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "DIFFNKG",
+    "isin": "INE184O01015",
+    "year": 2024,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE184O01015_03OCT2024.pdf",
+    "source_sha256": "455fa4b8ed963f783c8ef2b167232b9f0b00a8664ebb9d8541cf965afd9ffa5c",
+    "status": "ambiguous_valid_bid_qualifier",
+    "evidence": [
+      {
+        "source_page": 2,
+        "phrase": "prior to rejections considering only valid bids"
+      }
+    ],
+    "reason": "Pre-rejection summary qualified as considering only valid bids; gross-definition ambiguity, not proof of an erroneous count"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "SAMBHV",
+    "isin": "INE12NJ01018",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE12NJ01018_01JUL2025.pdf",
+    "source_sha256": "f6724d4cce2bb1d1cb74f51226c51207767759019cfd136f3399b383f1d52092",
+    "status": "ambiguous_valid_bid_qualifier",
+    "evidence": [
+      {
+        "source_page": 2,
+        "phrase": "prior to rejections considering only valid bids"
+      }
+    ],
+    "reason": "Pre-rejection summary qualified as considering only valid bids; gross-definition ambiguity, not proof of an erroneous count"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "SMARTWORKS",
+    "isin": "INE0NAZ01010",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0NAZ01010_16JUL2025.pdf",
+    "source_sha256": "97c37dcc23d5a6a615b2346b45760e27e6e8b7a44674da960fba37a3a436ce71",
+    "status": "ambiguous_valid_bid_qualifier",
+    "evidence": [
+      {
+        "source_page": 2,
+        "phrase": "prior to rejections considering only valid bids"
+      }
+    ],
+    "reason": "Pre-rejection summary qualified as considering only valid bids; gross-definition ambiguity, not proof of an erroneous count"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "CPPLUS",
+    "isin": "INE819V01029",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE819V01029_04AUG2025.pdf",
+    "source_sha256": "6fc58a05df31ed20334dac57c883fc9625351d7fe2ee1f6fb7304044eb4aa854",
+    "status": "ambiguous_valid_bid_qualifier",
+    "evidence": [
+      {
+        "source_page": 2,
+        "phrase": "prior to rejections considering only valid bids"
+      }
+    ],
+    "reason": "Pre-rejection summary qualified as considering only valid bids; gross-definition ambiguity, not proof of an erroneous count"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "GEMAROMA",
+    "isin": "INE06XZ01023",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE06XZ01023_25AUG2025.pdf",
+    "source_sha256": "425f8729c370e46a4136e58262dde27644f67afc838b77c396d4cc50eddd0d6b",
+    "status": "ambiguous_valid_bid_qualifier",
+    "evidence": [
+      {
+        "source_page": 1,
+        "phrase": "prior to technical rejections considering only valid bids"
+      }
+    ],
+    "reason": "Pre-rejection summary qualified as considering only valid bids; gross-definition ambiguity, not proof of an erroneous count"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "MEIL",
+    "isin": "INE0PKD01011",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0PKD01011_26AUG2025.pdf",
+    "source_sha256": "5f98b85fe2831023b013962335b4dc65a14c64aeeb64d1b4290bd8d59a974ef0",
+    "status": "ambiguous_valid_bid_qualifier",
+    "evidence": [
+      {
+        "source_page": 1,
+        "phrase": "prior to technical rejections considering only valid bids"
+      }
+    ],
+    "reason": "Pre-rejection summary qualified as considering only valid bids; gross-definition ambiguity, not proof of an erroneous count"
+  },
+  {
+    "cohort": "verified_extension",
+    "symbol": "VIKRAN",
+    "isin": "INE01R501028",
+    "year": 2025,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE01R501028_02SEP2025.pdf",
+    "source_sha256": "62ceccfcc109ea2fdc663bc75a93b8064304de1662ab533746342c866b1a4346",
+    "status": "ambiguous_valid_bid_qualifier",
+    "evidence": [
+      {
+        "source_page": 2,
+        "phrase": "prior to technical rejections considering only valid bids"
+      }
+    ],
+    "reason": "Pre-rejection summary qualified as considering only valid bids; gross-definition ambiguity, not proof of an erroneous count"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "ORIENTCABL",
+    "isin": "INE0J1N01028",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0J1N01028_01OCT2026.pdf",
+    "source_sha256": "4863e4e6a8f2a8f0fe301191928fec7673cbf79d48946a15a8a9c574056d2ea4",
+    "status": "ambiguous_valid_bid_qualifier",
+    "evidence": [
+      {
+        "source_page": 2,
+        "phrase": "prior to rejections considering only valid bids"
+      }
+    ],
+    "reason": "Pre-rejection summary qualified as considering only valid bids; gross-definition ambiguity, not proof of an erroneous count"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "SHIPROCKET",
+    "isin": "INE0FOO01011",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0FOO01011_18AUG2026.pdf",
+    "source_sha256": "b71a5303ffacef90c34458f6f129369dfcb6a5b099fe99c4ad97fd88ce0dff79",
+    "status": "ambiguous_valid_bid_qualifier",
+    "evidence": [
+      {
+        "source_page": 2,
+        "phrase": "prior to rejections considering only valid bids"
+      }
+    ],
+    "reason": "Pre-rejection summary qualified as considering only valid bids; gross-definition ambiguity, not proof of an erroneous count"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "ARDEE",
+    "isin": "INE0XNF01022",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE0XNF01022_11AUG2026.pdf",
+    "source_sha256": "5d11a8b0e11a78210b17147a713d1b4bfc0273ee36517b69fa8e2004357a46d9",
+    "status": "ambiguous_valid_bid_qualifier",
+    "evidence": [
+      {
+        "source_page": 2,
+        "phrase": "prior to rejections considering only valid bids"
+      }
+    ],
+    "reason": "Pre-rejection summary qualified as considering only valid bids; gross-definition ambiguity, not proof of an erroneous count"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "JNPR",
+    "isin": "INE05C901015",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE05C901015_05AUG2026.pdf",
+    "source_sha256": "023fd0cfae0c6a4d264aebbf0d3a2020bcc10483b8ccbc55b0be5059e3011a2c",
+    "status": "ambiguous_valid_bid_qualifier",
+    "evidence": [
+      {
+        "source_page": 2,
+        "phrase": "prior to rejections considering only valid bids"
+      }
+    ],
+    "reason": "Pre-rejection summary qualified as considering only valid bids; gross-definition ambiguity, not proof of an erroneous count"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "CMRGREEN",
+    "isin": "INE00WV01027",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.com/corporate/ADV_INE00WV01027_09JUN2026.pdf",
+    "source_sha256": "173d71c14cab6d8a81e4a16b9eb9bb8b04689a0a961a7d7000b6beffea5f3251",
+    "status": "ambiguous_valid_bid_qualifier",
+    "evidence": [
+      {
+        "source_page": 2,
+        "phrase": "prior to rejections considering only valid bids"
+      }
+    ],
+    "reason": "Pre-rejection summary qualified as considering only valid bids; gross-definition ambiguity, not proof of an erroneous count"
+  },
+  {
+    "cohort": "coverage_2026",
+    "symbol": "PARASHLTH",
+    "isin": "INE661T01029",
+    "year": 2026,
+    "source_url": "https://nsearchives.nseindia.in/corporate/IPO_27102026180507_BOAAd.pdf",
+    "source_sha256": "cb1cf2ed7d7e5ec807ac600c86dc428656b7065c6d5e7bef06d5f8aaa35f5091",
+    "status": "ambiguous_valid_bid_qualifier",
+    "evidence": [
+      {
+        "source_page": 2,
+        "phrase": "prior to rejections considering only valid bids"
+      }
+    ],
+    "reason": "Pre-rejection summary qualified as considering only valid bids; gross-definition ambiguity, not proof of an erroneous count"
+  }
+]

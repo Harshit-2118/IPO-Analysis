@@ -1,0 +1,18 @@
+[
+  {
+    "sha256": "7b4be2d0246ea57a74542fbc97e48ea6a5dfcd973c6f9662d79edd17d0f1716a",
+    "status": "downloaded",
+    "url": "https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv",
+    "name": "equity-master.csv",
+    "last_modified": "Wed, 09 Dec 2026 21:35:03 GMT",
+    "checked_utc": "2026-12-10T10:45:30.0732224Z"
+  },
+  {
+    "sha256": "31fc6477aa73f3bb37565542741c9c2519fe0f66bfbf1e7ac4d325549e1e0001",
+    "status": "downloaded",
+    "url": "https://www.nseindia.com/api/public-issue-advertisement?from_date=01-01-2020&to_date=10-12-2026",
+    "name": "advertisements.json",
+    "last_modified": "",
+    "checked_utc": "2026-12-10T10:45:32.6929077Z"
+  }
+]

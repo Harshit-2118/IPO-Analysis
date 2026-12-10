@@ -1,4 +1,4 @@
-# IPO Atlas v2.2 — coverage and prospective-study release
+# IPO Atlas v2.4 — expanded evidence and retrospective challenger
 
 This release turns the existing research into a working, inspectable application. It is not completion of every research objective in the [PRD](PRD.md). The application contains real repository evidence, a saved research model and an operational local ledger. It adds chronologically calibrated research intervals; it does not invent prospective forecasts or certified source histories. [See the full uncertainty design and measured coverage](../uncertainty/README.md).
 
@@ -18,6 +18,8 @@ python -m ipo_platform.cli serve
 
 Open `http://127.0.0.1:8765`. The app can also be served by any static server from `web/`; only the optional local Python API requires the CLI server. The hosted demo serves a read-only generated snapshot, not a persistent Python service.
 
+The v2.4 revision adds 91 reviewed historical IPOs, recovers seven further 2026 exclusions and introduces a research challenger with 2024 quarterly selection, 2025 calibration and retrospective 2026 evaluation. Seventeen older records have later-identified definition caveats and are excluded from the challenger. Its final split is 81 fitting / 65 calibration / 95 evaluation records. The registered prospective artifact remains unchanged. [Measured tradeoffs and reproduction](../challenger/README.md).
+
 ## Implemented
 
 | Capability | Behavior |
@@ -35,7 +37,7 @@ Open `http://127.0.0.1:8765`. The app can also be served by any static server fr
 
 ## Research boundaries
 
-The 747 legacy records and 153 primary-source-reviewed records remain separate. Four implausible legacy date rows are excluded from modeling. Original export provenance and full legacy subscription semantics remain unresolved. Historical archive Last-Modified metadata is not relabelled as contemporaneous observation.
+The 747 legacy records and 258 primary-source-reviewed records remain separate. Four implausible legacy date rows are excluded from modeling. Original export provenance and full legacy subscription semantics remain unresolved. Historical archive Last-Modified metadata is not relabelled as contemporaneous observation.
 
 The older artifact retains the legacy-trained conservative Huber blend as a **research-only** reference. The default CLI/API and scenario calculator now use a separate verified Ridge artifact with 2025 split calibration; it also remains research-only. It reproduces the 26 recorded estimates. The portable JSON includes preprocessing, missing-value indicators, scaling and coefficients. Python, HTTP and browser inference are checked for agreement. It cannot issue official forecasts. No unsafe executable model pickle is distributed.
 
