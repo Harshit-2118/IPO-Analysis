@@ -35,5 +35,5 @@ for(const row of added){
     assert.ok(Math.abs(selected.upper_pp-band.upper_pp)<1e-8);
   }
 }
-assert.equal(added.length,72);
+assert.equal(added.length,79);
 console.log(`Passed ${added.length} additional coverage-cohort point/bound parity cases`);

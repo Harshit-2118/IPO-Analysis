@@ -1,5 +1,7 @@
 # 2026 source and model verification
 
+> **Later source audit (10 December 2026):** four of these 26 frozen evaluation notices qualify pre-rejection counts as considering only valid bids. Their historical facts and results remain unchanged with this caveat. The stricter challenger excludes them from evaluation, and separately excludes flagged development records from its fitting and calibration phases. See the [current audit and challenger](docs/challenger/README.md).
+
 The frozen conservative Huber blend achieves **13.01 percentage points MAE** on 26 independently sourced 2026 IPOs, compared with **16.81** for the historical median and **11.01** for the annual booster. This is a retrospective transport evaluation on a document-availability sample. It does not establish full-year performance or prospective trading returns.
 
 ## Results

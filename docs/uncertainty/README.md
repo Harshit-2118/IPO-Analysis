@@ -1,5 +1,7 @@
 # Primary-source expansion and calibrated uncertainty
 
+> **Later source audit (10 December 2026):** the original frozen facts and results below are retained for audit history. The whole-document review identifies ambiguous valid-bid qualifiers in one original fitting record, six calibration records and four frozen evaluation records. The stricter challenger excludes all flagged identities from every phase. See the [current audit and challenger](../challenger/README.md).
+
 V2.1 adds 62 reviewed NSE records and a separate model fitted and calibrated under one gross-bid definition. The app now contains 88 reviewed IPOs alongside the separate 747-row legacy track. This improves evidence quality and communicates uncertainty; it does not establish a complete dataset or better point accuracy than every earlier model.
 
 ## Fixed chronological design

@@ -1,13 +1,6 @@
 symbol,company,isin,listing_date,reason
-BCSSL,Bombay Coated and Special Steels Limited,INE0XFY01011,2026-11-05,Official company identity is absent from source document
-SHAHINVEST,Shah Investor's Home Limited,INE029N01014,2026-10-06,Expected one identifiable primary subscription summary; found 0
-ACEVECTOR,AceVector Limited,INE580P01029,2026-10-05,Final offer price unavailable
-GERMAN,German Green Steel and Power Limited,INE0D4501011,2026-10-05,Separate anchor component could not be reconciled
-SONA,Sonaselection India Limited,INE0LLZ01011,2026-09-24,Printed subscription ratio contradicts primary counts
-HTEL,Hy-Tech Engineers Limited,INE0LEG01024,2026-09-01,Unexpected EOF
-BLEL,Behari Lal Engineering Limited,INE1EEM01017,2026-08-19,Official company identity is absent from source document
-XTRANET,Xtranet Technologies Limited,INE0NG701011,2026-07-30,Separate anchor component could not be reconciled
-AASTHA,Aastha Spintex Limited,INE2FMX01012,2026-07-06,Initial-offer description unavailable
-CORDELIA,Waterways Leisure Tourism Limited,INE0LZF01039,2026-07-01,Missing or ambiguous official price: CORDELIA
-PNGSREVA,PNGS Reva Diamond Jewellery Limited,INE1RDG01013,2026-03-04,Official company identity is absent from source document
-SRTL,Shree Ram Twistex Limited,INE19GK01015,2026-03-02,Printed subscription ratio contradicts primary counts
+ACEVECTOR,AceVector Limited,INE580P01029,2026-10-05,"Final price is visible in rendered notice, but summary qualifies counts as considering only valid bids; gross-definition ambiguity remains"
+GERMAN,German Green Steel and Power Limited,INE0D4501011,2026-10-05,Official basis notice provides anchor allocation but not independently reconciled gross anchor demand
+SONA,Sonaselection India Limited,INE0LLZ01011,2026-09-24,"Small NII reserved count printed as 715,00 conflicts with ratio and category sum; 715,000 is arithmetically implied but lacks independently verified official correction"
+XTRANET,Xtranet Technologies Limited,INE0NG701011,2026-07-30,Official basis notice provides anchor allocation but not independently reconciled gross anchor demand
+SRTL,Shree Ram Twistex Limited,INE19GK01015,2026-03-02,Several printed gross category ratios contradict applied/reserved counts; independent corrected primary notice required

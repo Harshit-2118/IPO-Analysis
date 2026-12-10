@@ -459,3 +459,45 @@ CMLL,nii,329663915,1061321,310.62,2,
 CMLL,qib,536994885,2122641,252.98,2,
 CMLL,anchor,3184055,3183961,1.0,2,
 CMLL,total,1154179880,10613206,108.75,2,
+BCSSL,retail,278139316,7813442,35.6,2,reviewed scan transcription
+BCSSL,nii,127655892,1116206,114.37,2,reviewed scan transcription
+BCSSL,nii,432689530,2232412,193.82,2,reviewed scan transcription
+BCSSL,qib,168716002,4564560,36.96,2,reviewed scan transcription
+BCSSL,anchor,9037028,6597500,1.37,2,reviewed scan transcription
+BCSSL,total,1016237768,22324120,45.52,2,reviewed scan transcription
+BLEL,retail,204045192,3704106,55.09,2,reviewed scan transcription
+BLEL,nii,96218304,529158,181.83,2,reviewed scan transcription
+BLEL,nii,172644992,1058316,163.13,2,reviewed scan transcription
+BLEL,qib,335662912,2116632,158.58,2,reviewed scan transcription
+BLEL,anchor,4456348,3174946,1.4,2,reviewed scan transcription
+BLEL,total,813027748,10583158,76.82,2,reviewed scan transcription
+PNGSREVA,retail,1409728,977216,1.44,2,reviewed scan transcription
+PNGSREVA,nii,714464,485333,1.47,2,reviewed scan transcription
+PNGSREVA,nii,1677688,970667,1.73,2,reviewed scan transcription
+PNGSREVA,qib,3238848,2969600,1.09,2,reviewed scan transcription
+PNGSREVA,anchor,5764352,4419200,1.3,2,reviewed scan transcription
+PNGSREVA,other,57568,9984,5.77,2,reviewed scan transcription
+PNGSREVA,total,12862648,9832000,1.31,2,reviewed scan transcription
+HTEL,retail,1586194341,8963572,176.96,2,reviewed scan transcription
+HTEL,nii,723323096,1280510,564.87,2,reviewed scan transcription
+HTEL,nii,880053307,2561021,343.63,2,reviewed scan transcription
+HTEL,qib,1271039032,5122041,248.15,2,reviewed scan transcription
+HTEL,anchor,10324972,7683060,1.34,2,reviewed scan transcription
+HTEL,total,4470934748,25610204,174.58,2,reviewed scan transcription
+SHAHINVEST,anchor,2395300,1619760,1.4788,2,reviewed scan transcription
+SHAHINVEST,qib,30123150,1079840,27.8959,2,reviewed scan transcription
+SHAHINVEST,nii,20688915,269960,76.637,2,reviewed scan transcription
+SHAHINVEST,nii,56936060,539920,105.4528,2,reviewed scan transcription
+SHAHINVEST,retail,36510645,1889720,19.3207,2,reviewed scan transcription
+SHAHINVEST,total,146654070,5399200,27.1622,2,reviewed scan transcription
+AASTHA,retail,12935230,5000000,2.59,2,
+AASTHA,nii,11177430,1666666,6.71,2,
+AASTHA,nii,30465380,3333334,9.14,2,
+AASTHA,qib,8817930,2500000,3.53,2,
+AASTHA,total,63395970,12500000,5.07,2,
+CORDELIA,retail,3245616,724009,4.48,2,
+CORDELIA,nii,669780,362005,1.85,2,
+CORDELIA,nii,680454,724009,0.94,2,
+CORDELIA,qib,2301228,2172031,1.06,2,
+CORDELIA,anchor,3418938,3258045,1.05,2,
+CORDELIA,total,10316016,7240099,1.42,2,

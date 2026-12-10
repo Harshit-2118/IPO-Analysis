@@ -104,6 +104,18 @@ def extract_price(content, row):
         names = [name for name in archive.namelist() if name.lower().endswith(".csv")]
         require(len(names) == 1, "Expected one bhavcopy CSV")
         frame = pd.read_csv(archive.open(names[0]))
+    if 'FinInstrmTp' not in frame.columns:
+        required={'ISIN','SYMBOL','SERIES','PREVCLOSE','OPEN','CLOSE','TIMESTAMP'}
+        require(required<=set(frame.columns),'Unrecognized official bhavcopy schema')
+        match=frame.loc[frame.ISIN.eq(row['ISIN']) & frame.SERIES.isin(['EQ','BE'])]
+        require(len(match)==1,f"Missing or ambiguous official price: {row['symbol']}")
+        result=match.iloc[0]
+        require(pd.to_datetime(result.TIMESTAMP,format='%d-%b-%Y').date().isoformat()==row['Listing Date'],f"Wrong trading date: {row['symbol']}")
+        require(np.isclose(float(result.PREVCLOSE),row['Issue_Price'],rtol=0,atol=.01),f"IPO reference price mismatch: {row['symbol']}")
+        require(np.isfinite([float(result.OPEN),float(result.CLOSE)]).all() and min(float(result.OPEN),float(result.CLOSE))>0,'Invalid official listing price')
+        return {'symbol':row['symbol'],'ISIN':result.ISIN,'trade_date':row['Listing Date'],
+                'exchange_symbol':result.SYMBOL,'series':result.SERIES,'issue_reference_price':float(result.PREVCLOSE),
+                'listing_open':float(result.OPEN),'listing_close':float(result.CLOSE)}
     match = frame.loc[frame.ISIN.eq(row["ISIN"]) & frame.FinInstrmTp.eq("STK") & frame.SctySrs.isin(["EQ", "BE"])]
     require(len(match) == 1, f"Missing or ambiguous official price: {row['symbol']}")
     result = match.iloc[0]

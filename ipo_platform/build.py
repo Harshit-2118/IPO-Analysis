@@ -112,13 +112,21 @@ def build(output, ledger_path=None):
         raise ValueError('Build artifact differs from the registered study model')
     calibrated_model,uncertainty,calibration_rows=calibrated_run(frozen=calibrated_model)
     extension,extension_manifest=load_extension()
+    from .verified_data import load_training
+    historical_expansion,historical_manifest=load_training()
+    from .challenger import run as challenger_run
+    challenger_model,challenger_report=challenger_run()
+    write(ROOT/'platform_data/challenger.json',challenger_model)
+    write(ROOT/'docs/challenger/report.json',challenger_report)
     extension_counts=pd.read_csv(FOLDER/'subscription_counts.csv')
     from .coverage import load_coverage,evaluate_coverage,legacy_provenance,FOLDER as COVERAGE_FOLDER
     coverage_data,coverage_manifest,coverage_census=load_coverage()
     coverage_report=evaluate_coverage()
     coverage_predictions={r['id']:r for r in coverage_report['predictions']}
-    extension=pd.concat([extension,coverage_data],ignore_index=True)
-    extension_counts=pd.concat([extension_counts,pd.read_csv(COVERAGE_FOLDER/'subscription_counts.csv')],ignore_index=True)
+    extension=pd.concat([extension.assign(research_extension=False),coverage_data.assign(research_extension=False),
+                         historical_expansion.assign(research_extension=True)],ignore_index=True)
+    extension_counts=pd.concat([extension_counts,pd.read_csv(COVERAGE_FOLDER/'subscription_counts.csv'),
+                                pd.read_csv(ROOT/'data/verified_training/subscription_counts.csv')],ignore_index=True)
     provenance_rows=legacy_provenance()
     write(ROOT/'docs/coverage/report.json',coverage_report)
     pd.DataFrame(provenance_rows).to_csv(ROOT/'docs/coverage/legacy_provenance.csv',index=False,lineterminator='\n')
@@ -129,6 +137,8 @@ def build(output, ledger_path=None):
     extension_rows=[]
     for row in extension.to_dict('records'):
         partition='training' if row['Listing Date'].year==2024 else 'calibration' if row['Listing Date'].year==2025 else 'coverage_audit'
+        if row['research_extension']:
+            partition='challenger_training' if row['Listing Date'].year in [2023,2024] else 'challenger_calibration'
         source={"source_url":row['source_url'],"source_sha256":row['source_sha256'],
                 "published_at":row['source_last_modified_utc'],"observed_at":row['observed_at'],
                 "timing_evidence":"archive_metadata","review_status":"reviewed"}
@@ -152,6 +162,15 @@ def build(output, ledger_path=None):
                                'listing_midnight_utc':midnight.tz_convert('UTC').isoformat(),
                                'hours_before_listing_midnight':(midnight-asof).total_seconds()/3600}})
     calibrated_parity=[]
+    from .definition_review import load_review
+    definition_inventory,definition_flags,definition_manifest=load_review()
+    flags_by_id={r['isin']:r for r in definition_flags}
+    recovery_receipts={r['symbol']:r for r in json.loads((COVERAGE_FOLDER/'source_reviews.json').read_text(encoding='utf-8'))['accepted']}
+    for row in verified+extension_rows:
+        row['definition_caveat']=flags_by_id.get(row['id'])
+        row['source_review']=recovery_receipts.get(row['symbol'])
+    for row in coverage_census:
+        row['definition_caveat']=flags_by_id.get(row.get('isin'))
     for row in verified:
         output_point=predict(calibrated_model,row['features'],0)
         if abs(output_point['prediction_pp']-row['calibrated_prediction']['prediction_pp'])>1e-8:
@@ -175,22 +194,24 @@ def build(output, ledger_path=None):
     from .study_snapshot import load_study_snapshot
     study_status,study_capture,study_publication=load_study_snapshot()
     write(ROOT/"data/prospective/status.json",study_status)
-    payload = {"schema_version": 1, "version": "2.3.0", "evidence_date": "2026-12-05", "contract": contract,
+    payload = {"schema_version": 1, "version": "2.4.0", "evidence_date": "2026-12-10", "contract": contract,
                "legacy": legacy_records, "verified": verified, "exclusions": exclusions, "model": model,
                "benchmarks": benchmarks, "ledger": events,"verified_extension":extension_rows,
                "calibrated_model":calibrated_model,"uncertainty":uncertainty,"extension_audit":extension_manifest,
                "coverage_audit":coverage_report,"coverage_register":coverage_census,
                "coverage_exclusions":records(pd.read_csv(COVERAGE_FOLDER/'exclusions.csv')),
                "coverage_manifest":coverage_manifest,"legacy_provenance":provenance_rows,
+               "challenger_model":challenger_model,"challenger_report":challenger_report,"historical_expansion":historical_manifest,
+               "definition_review":{"manifest":definition_manifest,"flags":definition_flags},
                "study_protocol":json.loads((ROOT/'docs/prospective/PROTOCOL.json').read_text(encoding='utf-8')),
                "study_status":study_status,"study_latest_capture":study_capture,"study_publication":study_publication,
                "study_initial_capture":json.loads((ROOT/'data/prospective/initial_capture.json').read_text(encoding='utf-8')),
                "prospective_status": "Recorded prospective events" if any(e["kind"] == "forecast" for e in events) else "No prospective forecasts published",
                "coverage": {"registered": 28, "accepted": 26, "excluded": 2, "complete_universe": False,
                             "missing_months": [6, 7, 8, 9], "selection": plan["sample_bias"]}}
-    payload['coverage']['all_registered']=sum(r['security_type']=='Equity' for r in coverage_census)+extension_manifest['registered']+extension_manifest['identity_exclusions']
+    payload['coverage']['all_registered']=sum(r['security_type']=='Equity' for r in coverage_census)+extension_manifest['registered']+extension_manifest['identity_exclusions']+historical_manifest['candidate_n']
     payload['coverage']['all_accepted']=len(verified)+len(extension_rows)
-    payload['coverage']['all_excluded']=coverage_report['register_counts']['excluded_source_or_reconciliation']+extension_manifest['excluded']+extension_manifest['identity_exclusions']
+    payload['coverage']['all_excluded']=coverage_report['register_counts']['excluded_source_or_reconciliation']+extension_manifest['excluded']+extension_manifest['identity_exclusions']+historical_manifest['excluded_n']
     payload['coverage']['all_unresolved']=payload['coverage']['all_registered']-payload['coverage']['all_accepted']-payload['coverage']['all_excluded']
     payload["dataset_hash"] = fingerprint({"legacy": legacy_records, "verified": verified,"verified_extension":extension_rows})
     write(output / "data/platform.json", payload)

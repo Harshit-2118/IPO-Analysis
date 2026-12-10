@@ -20,7 +20,7 @@ def load_coverage(folder=FOLDER):
     manifest=json.loads((folder/'manifest.json').read_text(encoding='utf-8'))
     require(manifest['review_status']=='reviewed','Coverage expansion awaits completed rendered-table review')
     required={'features.csv','subscription_counts.csv','outcomes.csv','exclusions.csv','register.json','coverage_register.json',
-              'classification_evidence.json','identity_snapshot.csv','candidate_registry.json','publication_metadata.json','price_sources.json','register_sources.json'}
+              'classification_evidence.json','identity_snapshot.csv','candidate_registry.json','publication_metadata.json','price_sources.json','register_sources.json','source_reviews.json'}
     require(set(manifest['sha256'])==required,'Incomplete coverage evidence manifest')
     for name,digest in manifest['sha256'].items():
         require(hashlib.sha256((folder/name).read_bytes()).hexdigest()==digest,'Coverage evidence changed: '+name)
@@ -28,6 +28,20 @@ def load_coverage(folder=FOLDER):
     require(set(features.source_sha256)==set(manifest['reviewed_source_hashes']),'Rendered review does not cover every source')
     metadata={v['symbol']:v for v in json.loads((folder/'publication_metadata.json').read_text(encoding='utf-8'))}
     validate_features(features,counts,metadata)
+    reviews=json.loads((folder/'source_reviews.json').read_text(encoding='utf-8'))
+    recovered={r['symbol']:r for r in reviews['accepted']}
+    require(len(recovered)==len(reviews['accepted']),'Duplicate recovery receipt')
+    for symbol,receipt in recovered.items():
+        match=features.loc[features.symbol.eq(symbol)]
+        require(len(match)==1 and match.iloc[0].source_sha256==receipt['source_sha256'],'Recovery receipt/source mismatch')
+        if receipt.get('manual_features'):
+            manual=receipt['manual_features']
+            for key,value in manual.items():
+                actual=match.iloc[0][key]
+                require(abs(actual-value)<=1e-8 if isinstance(value,(int,float)) else actual==value,'Manual source feature changed: '+symbol+'/'+key)
+            group=counts.loc[counts.symbol.eq(symbol)]
+            recorded=pd.DataFrame(receipt['manual_counts'])
+            require(group[['role','applied_shares','reserved_shares']].reset_index(drop=True).equals(recorded[['role','applied_shares','reserved_shares']]),'Manual source counts changed: '+symbol)
     identities=pd.read_csv(folder/'identity_snapshot.csv')
     registry=json.loads((folder/'candidate_registry.json').read_text(encoding='utf-8'));excluded=pd.read_csv(folder/'exclusions.csv')
     require(set(features.symbol).isdisjoint(excluded.symbol),'Accepted/excluded source candidates overlap')
@@ -44,13 +58,24 @@ def load_coverage(folder=FOLDER):
         if r['status'].startswith('reviewed_'):
             require(r['classification']=='NSE Main Board IPO' and r['listing_date'] and r['isin'],'Reviewed record lacks census evidence')
     for row in features.to_dict('records'):
-        identity=identities.loc[identities['ISIN NUMBER'].eq(row['ISIN'])]
+        identity_isin=row['ISIN']
+        mapping=recovered.get(row['symbol'],{}).get('identity_mapping')
+        if mapping:
+            require(row['ISIN']==mapping['historical_isin'] and pd.Timestamp(row['Listing Date'])<pd.Timestamp(mapping['effective_date']),'Corporate-action mapping used outside historical interval')
+            required_circulars={'https://nsearchives.nseindia.com/content/circulars/CMPT75889.pdf',
+                                'https://nsearchives.nseindia.com/content/circulars/CML75908.pdf'}
+            require(required_circulars<={s['url'] for s in mapping['official_sources']},'Missing dated identity evidence')
+            require(all(len(s['sha256'])==64 for s in mapping['official_sources']),'Unhashed identity evidence')
+            identity_isin=mapping['current_isin']
+        identity=identities.loc[identities['ISIN NUMBER'].eq(identity_isin)]
         require(len(identity)==1,'Ambiguous source identity')
         official=identity.iloc[0]
         require(normalized_company(official['NAME OF COMPANY'])==normalized_company(row['Company']),'Official source company mismatch')
         require(pd.to_datetime(official['DATE OF LISTING'],format='%d-%b-%Y')==pd.Timestamp(row['Listing Date']),'Official source listing date mismatch')
         matched=[r for r in census if r['isin']==row['ISIN'] and r['status']=='reviewed_coverage_extension']
         require(len(matched)==1,'Source record lacks a unique reviewed register row')
+        if mapping:
+            require(matched[0].get('current_isin')==mapping['current_isin'],'Census corporate-action identity mismatch')
         source=reference[matched[0]['register_row']]
         require(pd.to_datetime(source['ipoStartDate'],format='%d-%b-%Y')==pd.Timestamp(row['Opening Date']),'Register/notice opening date mismatch')
         require(abs(float(source['issuePrice'])-row['Issue_Price'])<=.01,'Register/notice issue-price mismatch')
@@ -68,6 +93,9 @@ def evaluate_coverage():
     new,manifest,census=load_coverage()
     old=validate_outcomes(pd.read_csv(EVIDENCE/'features.csv'),pd.read_csv(EVIDENCE/'outcomes.csv'),json.loads((EVIDENCE/'price_sources.json').read_text(encoding='utf-8')))
     model=load_model(ROOT/'platform_data/verified_model.json')
+    from .definition_review import load_review
+    _,definition_flags,_=load_review()
+    definition_ids={r['isin'] for r in definition_flags if r['year']==2026}
     cohorts=[(f'new_coverage_{len(new)}',new),(f'combined_reviewed_{len(old)+len(new)}',pd.concat([old,new],ignore_index=True))]
     results=[];predictions=[]
     for name,frame in cohorts:
@@ -90,8 +118,11 @@ def evaluate_coverage():
             'classified_dated_mainboard_ipo_n':sum(r['classification']=='NSE Main Board IPO' and bool(r['listing_date']) for r in census),
             'reviewed_2026_n':sum(r['status'].startswith('reviewed_') for r in census),'additional_reviewed_n':len(new),
             'coverage_months':sum(r['reviewed_n']>0 for r in monthly),'monthly':monthly,'metrics':results,'predictions':predictions,
+            'definition_caveat_n':len(definition_ids),'strict_definition_n':len(old)+len(new)-len(definition_ids),
+            'definition_policy':'Historical cohort results preserved; later ambiguous valid-bid qualifiers are flagged and excluded from every challenger phase',
             'universe_complete':False,'scope':manifest['scope'],
             'limitations':['Closing-date query scope; NSE response retention and population completeness are not certified',
+                           'Ten previously reviewed 2026 notices have later-identified gross-definition ambiguity; historical metrics retain them with this caveat',
                            'BSE-only and SME coverage is not included in this mainboard study',
                            'All coverage evaluation is retrospective; nominal coverage is not guaranteed under shift',
                            'Original legacy export provenance and exact first publication remain unverified']}
@@ -106,7 +137,8 @@ def legacy_provenance():
         actual=hashlib.sha256(content).hexdigest();canonical=hashlib.sha256(content.replace(b'\r\n',b'\n')).hexdigest()
         require(row['sha256'] in {actual,canonical},'Legacy raw source changed beyond checkout line endings')
         hashes[Path(row['file']).name]=canonical
-    primary=pd.read_csv(ROOT/'data/verified_extension/features.csv');rows=[]
+    primary=pd.concat([pd.read_csv(ROOT/'data/verified_extension/features.csv'),
+                       pd.read_csv(ROOT/'data/verified_training/features.csv')],ignore_index=True);rows=[]
     primary['key']=primary.Company.map(normalized_company)
     for row in legacy.to_dict('records'):
         match=primary.loc[primary['key'].eq(normalized_company(row['Company']))&primary['Listing Date'].eq(row['Listing Date'])]

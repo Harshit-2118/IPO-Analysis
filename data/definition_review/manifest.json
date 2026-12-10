@@ -1,0 +1,22 @@
+{
+  "review_date": "2026-12-10",
+  "method": "Exact source bytes checked; primary PDF text scanned for the specific valid-bid qualifier; five scan-based recoveries retain manual rendered review",
+  "policy": "Preserve original study inputs and results, flag uncertainty explicitly, exclude flagged identities from every challenger phase",
+  "reviewed_n": 258,
+  "flagged_n": 17,
+  "unflagged_n": 241,
+  "limitations": [
+    "Phrase audit is conservative and is not a complete semantic proof of gross counts",
+    "Absence of this phrase does not independently certify every source definition"
+  ],
+  "feature_sha256": {
+    "evaluation_2026": "43ac51e4cbab8072224faefe5f4d5a0d853fd7dfa0bc41767db81a83780a9e35",
+    "verified_extension": "e7f80b04b592aa1bdc53698cc0d308c5927fa9c626256335d9ee726caca26b68",
+    "coverage_2026": "52b8ace2df9a0dca9acc652f441fdf140e0dab440e3cc9dbab097af819dd96fc",
+    "verified_training": "0fdf7ff0a687c8cc9dbe62427bf719baef487ef5ae573ed5af73c73424cb8b2d"
+  },
+  "sha256": {
+    "inventory.json": "fd349e2e081a26baf7786b6a27d166f78f4a166b77d875a5ef1a06e7f81e51d6",
+    "flags.json": "283c26c76d6d0636687dde2f037ddcb593a15ed0393dc29fba357634e818a5f5"
+  }
+}
