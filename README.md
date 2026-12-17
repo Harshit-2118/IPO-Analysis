@@ -1,18 +1,26 @@
 # IPO Atlas — Indian IPO Research & Forecasting
 
-**Explore IPO outcomes, inspect model estimates and trace the source evidence behind each input.**
+**How well does subscription demand predict listing gains?** In a retrospective backtest on 98 Indian mainboard IPOs from 2026, ridge regression reduced mean absolute error by **28.6%** compared with a forecast fixed at the training median. The model beat the baseline on 62 of 98 listings.
 
 [Open the live Render demo](https://ipo-atlas-harshit.onrender.com) · [Render deployment](docs/v2/RENDER.md) · [V2 release and reproduction](docs/v2/RELEASE.md) · [Architecture](docs/v2/ARCHITECTURE.md) · [Product requirements](docs/v2/PRD.md)
 
-The v2 research app includes a searchable explorer, source and timing drill-downs, separate chronological model comparisons, a saved-model scenario calculator and a prospective ledger. It keeps the 747 legacy records and 160 primary-source-reviewed records across 2024–2026 in distinct evidence tracks. Historical estimates are not relabelled as prospective forecasts.
+## What the backtest covers
 
-The saved model remains research-only. Original legacy provenance, full feature equivalence, population completeness and prospective coverage remain unresolved. No prospective forecasts have been published. [Read the implemented scope and remaining research gates](docs/v2/RELEASE.md).
+The model uses 23 IPOs from 2024 for training and 39 from 2025 for interval calibration. Both stayed fixed when I added 72 listings to the original 2026 sample. The [source audit](docs/coverage/README.md) accounts for 98 of 110 classified, dated mainboard entries in the exchange snapshot. The app keeps 747 legacy records separate from these 160 reviewed records.
 
-**V2.3: source recovery and operating prospective collection.** The platform now includes 98 reviewed 2026 IPOs out of 110 classified, dated mainboard entries in an official NSE register snapshot, covering all twelve months. Adding 72 records leaves the model/calibration unchanged: combined MAE is 15.62 pp versus 21.88 pp for its training-median baseline; 90% nominal coverage is 86/98 (87.8%), with mean width 64.57 pp. [Coverage, exclusions and per-record provenance](docs/coverage/README.md).
+| 2026 cohort | Listings | Ridge MAE | Median baseline MAE | Smaller error with ridge |
+| --- | ---: | ---: | ---: | ---: |
+| [Original sample](docs/uncertainty/report.json) | 26 | 13.41 pp | 26.02 pp | 20 |
+| [Additional listings](docs/coverage/report.json) | 72 | 16.41 pp | 20.38 pp | 42 |
+| Combined | 98 | 15.62 pp | 21.88 pp | 62 |
 
-**Prospective collection has started.** [The successful startup run](https://github.com/Harshit-2118/IPO-Analysis/actions/runs/47412727696) archived 207 observed issue records and eight in-scope candidates awaiting final evidence. Zero forecasts/outcomes are scored so far. Captures and monitoring reports are retained in the [permanent study archive](https://github.com/Harshit-2118/IPO-Analysis/releases/tag/ipo-atlas-prospective-v1); the active twice-daily schedule preserves outages and missing cases.
+MAE is the mean absolute error in percentage points. The nominal 90% intervals covered 86 of 98 outcomes (87.8%) and averaged 64.57 percentage points wide. The error reduction was smaller on the additional listings. These are historical results from a research model.
 
-The [prospective protocol](docs/prospective/README.md) is registered before its 5 December 2026 start. The workflow captures sources, requires manual review, verifies independently timestamped forecast publication and scores official outcomes. Scheduled execution activates after merge to `main`; no prospective performance has been claimed. The production demo runs on Render from merged `main`; this release becomes live after merge and a successful build.
+## Prospective study
+
+The [registered protocol](docs/prospective/README.md) requires a timestamped forecast before the outcome can count. The [initial run](https://github.com/Harshit-2118/IPO-Analysis/actions/runs/47412727696) archived 207 records and identified eight candidates. The [checked-in snapshot](data/prospective/status.json) contains no scored forecasts. See the [study archive](https://github.com/Harshit-2118/IPO-Analysis/releases/tag/ipo-atlas-prospective-v1) for subsequent captures and the [release notes](docs/v2/RELEASE.md) for limitations.
+
+## Run locally
 
 ```bash
 python -m pip install -r requirements-analysis.txt
